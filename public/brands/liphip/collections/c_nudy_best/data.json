@@ -1,0 +1,538 @@
+{
+ "schema": "kv-v2",
+ "brand": "LIPHIP",
+ "kind": "collection",
+ "id": "c_nudy_best",
+ "name": "BEST Nudy Series",
+ "product_type": "bộ sưu tập sắc son Nudy bán chạy (L00 · L01 · L10 · L26)",
+ "use_when": "Thiết kế ảnh/video cho chiến dịch BEST Nudy 3/4 màu bán chạy nhất của LIPHIP (#L00 Origin Nudy, #L01 Nudy Kiss, #L10 Cashmere Nudy và bản bóng #L26 Nude Peach); đọc thêm llmt và glt.",
+ "aliases": [
+  "BEST Nudy",
+  "Nudy Series",
+  "Nudy 3",
+  "Nudy 4",
+  "bộ 3 màu Nudy",
+  "son nude LIPHIP",
+  "베스트 누디",
+  "누디 3종",
+  "누디 4종",
+  "오리진누디",
+  "캐시미어누디",
+  "L00 Origin Nudy",
+  "L01 Nudy Kiss",
+  "L10 Cashmere Nudy",
+  "L26 Nude Peach"
+ ],
+ "applies_to_lines": [
+  "llmt",
+  "glt"
+ ],
+ "shades": [
+  {
+   "code": "L00",
+   "name": "Origin Nudy",
+   "hex": "#D17C72",
+   "hex_from": "LIPHIP HQ (c_nudy_best)"
+  },
+  {
+   "code": "L01",
+   "name": "Nudy Kiss",
+   "hex": "#D98487",
+   "hex_from": "LIPHIP HQ (c_nudy_best)"
+  },
+  {
+   "code": "L10",
+   "name": "Cashmere Nudy",
+   "hex": "#CE6F72",
+   "hex_from": "LIPHIP HQ (c_nudy_best)"
+  },
+  {
+   "code": "L26",
+   "name": "Nude Peach",
+   "hex": "#C9533D",
+   "hex_from": "LIPHIP HQ (c_nudy_best)"
+  }
+ ],
+ "story": "Tuyển tập sắc son Nudy MLBB làm nên sức hút của LIPHIP tại Hàn Quốc & Nhật Bản: từ #L00 Origin Nudy (nude be nguyên bản), #L01 Nudy Kiss (hồng nude nền môi quốc dân), #L10 Cashmere Nudy (hồng đất trầm mềm mịn) tới phiên bản bóng #L26 Nude Peach. Thiết kế ưu tiên sự êm dịu, sang trọng tông đất ấm và các thẻ nhãn bầu dục \"New Color\" mềm mại.",
+ "mood_keywords": [
+  "MLBB hằng ngày",
+  "Hồng đất cashmere",
+  "Be ấm thanh lịch",
+  "Nền môi tự nhiên",
+  "Êm dịu tinh tế"
+ ],
+ "signature": [
+  "Huy hiệu bầu dục viền đôi trắng (Double-Outline Oval Stamp 'New Color') tô màu hồng đất #CB7A71 (#00 Origin Nudy) hoặc #C96877 (#10 Cashmere Nudy)",
+  "Lưới 2×2 'LIPHIP BEST Nudy 4 Shades': phía trên ảnh cận môi thật · phía dưới dải texture son thật nằm ngang làm nền trực tiếp cho chữ tên màu trắng (#00 Origin Nudy, #01 Nudy Kiss, #10 Cashmere Nudy, #26 Nude Peach)",
+  "Tiêu đề đen đậm với từ 'BEST' tô riêng màu hồng đất #D57E84 làm điểm neo thị giác ngay chính giữa"
+ ],
+ "sources": [
+  {
+   "file": "LIPHIP_BRAND_KIT/02_Brand_Introduction_&_Guideline/liphip_brand-intro-global-ko-261218-v8_01.pdf",
+   "what": "Chiến dịch & dữ liệu bán hàng chính thức từ HQ LIPHIP"
+  },
+  {
+   "file": "LIPHIP_BRAND_KIT/Product Descriptions & Displays",
+   "what": "Banner chiến dịch, phối lớp và quy chuẩn quầy kệ"
+  }
+ ],
+ "palette": [
+  {
+   "role": "màu nhấn",
+   "hex": "#CB7A71",
+   "from": "c_nudy_best Oval Badge & #00 Origin Nudy",
+   "use": "Nâu hồng đất nung cho oval viền kép 'New Color' & thẻ #00"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D57E84",
+   "from": "c_nudy_best 'BEST' Title Accent",
+   "use": "Hồng đất cổ điển nhấn chữ BEST giữa LIPHIP BEST NUDY"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "c_nudy_best Clean 2×2 Grid Canvas",
+   "use": "Nền trắng sạch cho bảng so sánh 4 ô môi + vệt chất son"
+  },
+  {
+   "role": "nền",
+   "hex": "#FAF4F3",
+   "from": "c_nudy_best Story Warm Rose-Ivory",
+   "use": "Trắng ánh hồng đất dịu cho Story 9:16"
+  },
+  {
+   "role": "chữ",
+   "hex": "#231F20",
+   "from": "c_nudy_best Main Headline Ink",
+   "use": "Đen mực tạo độ sắc nét tạp chí cho chữ LIPHIP / NUDY"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#D98487",
+   "from": "#01 (Pink) Nudy Kiss Tile Band",
+   "use": "Hồng nude dịu nhẹ MLBB"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#CE6F72",
+   "from": "#10 Cashmere Nudy Tile Band",
+   "use": "Hồng đất cashmere trầm mịn"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#C9533D",
+   "from": "#L26 Nude Peach Glossy Tile Band",
+   "use": "Đào trầm bóng gương tương phản chất bóng với 3 ô lì"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "BEST Nudy MLBB Ribbon",
+   "angle": 90,
+   "stops": [
+    [
+     "#CB7A71",
+     0
+    ],
+    [
+     "#D98487",
+     35
+    ],
+    [
+     "#CE6F72",
+     70
+    ],
+    [
+     "#C9533D",
+     100
+    ]
+   ],
+   "from": "c_nudy_best 4-Shade MLBB Spectrum"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề Editorial Serif (Eyebrow / Point)",
+   "font_original": "Adobe Caslon Pro / Cambria Italic",
+   "font_kit": "SFU Baskerville Book",
+   "font_kit_file": "fonts/SFUBaskervilleBookItalic.TTF; fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 46,
+   "tracking": 15,
+   "leading": 1.15,
+   "case": "title",
+   "color": "#B86E66",
+   "effects": "none",
+   "sample": "Point 01 · BEST Nudy Series"
+  },
+  {
+   "role": "Tiêu đề dòng Display Sans",
+   "font_original": "Paperlogy 7Bold / Gmarket Sans Bold",
+   "font_kit": "SVN-Gilroy Bold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold.otf; fonts/DFVN SVN-Gilroy SemiBold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 64,
+   "tracking": -20,
+   "leading": 1.08,
+   "case": "upper",
+   "color": "#231F20",
+   "effects": "none",
+   "sample": "BEST NUDY SERIES"
+  },
+  {
+   "role": "Headline tiếng Việt & tên màu",
+   "font_original": "Be Vietnam Pro Bold / Pretendard Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf; fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 48,
+   "tracking": -15,
+   "leading": 1.22,
+   "case": "sentence",
+   "color": "#B86E66",
+   "effects": "none",
+   "sample": "Chuẩn mực sắc son MLBB hằng ngày · #L00 · #L01 · #L10"
+  },
+  {
+   "role": "Nội dung mô tả (Body)",
+   "font_original": "Pretendard Regular / Apple SD Gothic Neo",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf; fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": -10,
+   "leading": 1.42,
+   "case": "sentence",
+   "color": "#231F20",
+   "effects": "none",
+   "sample": "Tuyển tập sắc son Nudy MLBB làm nên sức hút của LIPHIP tại Hàn Quốc & Nhật Bản: từ #L00 Origin Nudy (nude be n…"
+  },
+  {
+   "role": "Nhãn badge / Thông số EN",
+   "font_original": "Montserrat Bold / Medium",
+   "font_kit": "Montserrat Medium",
+   "font_kit_file": "fonts/Montserrat-Medium.ttf; fonts/Montserrat-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 24,
+   "tracking": 60,
+   "leading": 1.15,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "DAILY MLBB CURATION"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "c_nudy_best_lockup",
+   "text": "New Color · LIPHIP BEST NUDY",
+   "desc": "Cụm tiêu đề riêng của chiến dịch BEST Nudy: huy hiệu bầu dục viền đôi 'New Color' màu đất #CB7A71 đặt trên dòng tiêu đề đậm 'LIPHIP BEST NUDY' với chữ BEST tô hồng đất #D57E84 — bám sát banner HQ L00/L10 và bảng 4 màu Nudy.",
+   "asset": "assets/c_nudy_best__lettering__title_dark.webp",
+   "svg": "assets/c_nudy_best__lettering__title_dark.svg",
+   "svg_source": "bcpp_spec_vector",
+   "svg_note": "SVG Double-Outline Oval Stamp + Editorial BEST NUDY từ Banner HQ L00/L10",
+   "variants": [
+    "assets/c_nudy_best__lettering__title_white.webp"
+   ],
+   "svg_variants": [
+    "assets/c_nudy_best__lettering__title_white.svg"
+   ],
+   "font_original": "Bold Sans + Double-Ring Oval Badge (Matte L00/L10 Detail HQ)",
+   "recipe": "Huy hiệu bầu dục #CB7A71 viền trắng trong 2px chứa 'New Color' + tiêu đề SVN-Gilroy Bold với chữ 'BEST' tô #D57E84.",
+   "ai_prompt": "Minimalist K-beauty MLBB lip campaign title: dusty rose-terracotta double-outline oval stamp reading 'New Color' above bold uppercase 'LIPHIP BEST NUDY' with 'BEST' highlighted in dusty rose (#D57E84), clean white background.",
+   "when": "Chiến dịch bộ tứ sắc Nudy MLBB (#00, #01, #10, #26)",
+   "dont": [
+    "KHÔNG đổi màu huy hiệu sang đỏ neon làm mất sắc Nudy trầm ấm"
+   ],
+   "ink_tone": "dark",
+   "light_stage_asset": "assets/c_nudy_best__lettering__title_dark.webp",
+   "dark_stage_asset": "assets/c_nudy_best__lettering__title_white.webp"
+  }
+ ],
+ "elements": [
+  {
+   "id": "cnudy_oval",
+   "name": "Nhãn Oval Viền Kép 'New Color'",
+   "type": "badge",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/c_nudy_best__element__new_color_oval.webp",
+   "desc": "Hình bầu dục hồng đất #CB7A71 có viền trắng mảnh bên trong chứa chữ 'New Color' — dấu hiệu nhận diện đợt màu Nudy mới trên Detail KO.",
+   "spec": "Đặt canh giữa ngay trên chữ LIPHIP BEST NUDY.",
+   "when": "Feed 4:5, Story 9:16, ảnh mở bán màu Nudy mới",
+   "placement": "Đỉnh tiêu đề chính",
+   "svg": "assets/c_nudy_best__element__new_color_oval.svg"
+  },
+  {
+   "id": "cnudy_chips",
+   "name": "Thanh 4 Thẻ Màu BEST Nudy (#00 · #01 · #10 · #L26)",
+   "type": "chart",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/c_nudy_best__element__4nudy_chips.webp",
+   "desc": "4 thẻ màu ngang chuẩn mã HEX + mô tả ngắn tiếng Việt cho 4 sắc son Nude kinh điển.",
+   "spec": "Đặt ngang ở chân ảnh so sánh hoặc giữa Story.",
+   "when": "Bảng tóm tắt 4 màu BEST Nudy",
+   "placement": "Chân trang bố cục",
+   "svg": "assets/c_nudy_best__element__4nudy_chips.svg"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "c_nudy_best_feed_4x5",
+   "name": "Bố cục Feed 4:5 (Hero Sản phẩm & Nhãn điểm nhấn)",
+   "format": "4x5",
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "baseline": 8,
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ],
+    "formula": "48 + 12×60 + 11×24 + 48 = 1080 px"
+   },
+   "ref": "templates/feed_4x5.webp",
+   "rules": [
+    "Kế thừa trực tiếp từ dòng gốc (llmt, glt); giữ bảng màu chiến dịch #B86E66 / #F8ECE8",
+    "Đặt cụm tiêu đề chiến dịch + logo LIPHIP thoáng gọn, không che sản phẩm hay ảnh swatch"
+   ],
+   "zones": [
+    {
+     "name": "Nhãn Oval Viền Kép 'New Color' & LIPHIP BEST NUDY",
+     "layer": 3,
+     "x": 0.139,
+     "y": 0.027,
+     "w": 0.722,
+     "h": 0.193,
+     "px": [
+      150,
+      36,
+      780,
+      260
+     ],
+     "grid_cols": "cột 2–11",
+     "content": "c_nudy_best__lettering__title_dark.webp"
+    },
+    {
+     "name": "Lưới 2×2 Môi + Vệt Chất Son 4 Sắc Nudy",
+     "layer": 2,
+     "x": 0.089,
+     "y": 0.228,
+     "w": 0.822,
+     "h": 0.689,
+     "px": [
+      96,
+      308,
+      888,
+      930
+     ],
+     "grid_cols": "cột 2–11",
+     "content": "#01 · #00 · #10 (Matte) & #26 (Glossy)"
+    },
+    {
+     "name": "Chân Trang Logo & Mã 4 Sắc Nudy",
+     "layer": 4,
+     "x": 0.052,
+     "y": 0.936,
+     "w": 0.896,
+     "h": 0.039,
+     "px": [
+      56,
+      1264,
+      968,
+      52
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "#00 ORIGIN NUDY · #01 NUDY KISS · #10 CASHMERE · #26 NUDE PEACH"
+    }
+   ]
+  },
+  {
+   "id": "c_nudy_best_story_9x16",
+   "name": "Bố cục Story / Reels 9:16 (An toàn TikTok & IG)",
+   "format": "9x16",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "baseline": 8,
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ],
+    "formula": "120 + 6×108 + 5×24 + 192 = 1080 px"
+   },
+   "ref": "templates/story_9x16.webp",
+   "rules": [
+    "Giữ toàn bộ tiêu đề chiến dịch, logo và hình ảnh chủ lực trong hộp an toàn x 120–888, y 288–1248"
+   ],
+   "zones": [
+    {
+     "name": "Header & Lettering New Color BEST NUDY",
+     "layer": 3,
+     "x": 0.089,
+     "y": 0.149,
+     "w": 0.822,
+     "h": 0.177,
+     "px": [
+      96,
+      286,
+      888,
+      340
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "c_nudy_best__lettering__title_dark.webp"
+    },
+    {
+     "name": "Cặp Thẻ Dọc #00 Origin Nudy × #10 Cashmere Nudy",
+     "layer": 2,
+     "x": 0.089,
+     "y": 0.339,
+     "w": 0.822,
+     "h": 0.427,
+     "px": [
+      96,
+      650,
+      888,
+      820
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "hq_l00_oval + hq_l10_oval"
+    },
+    {
+     "name": "Thanh Đen Đáy MLBB",
+     "layer": 4,
+     "x": 0.089,
+     "y": 0.777,
+     "w": 0.822,
+     "h": 0.044,
+     "px": [
+      96,
+      1492,
+      888,
+      84
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "Chuẩn mực sắc son Nude hằng ngày MLBB"
+    }
+   ]
+  }
+ ],
+ "graphic_system": {
+  "dna": "Clean MLBB Texture-Grid Editorial: nền trắng sạch làm nổi 4 ô ảnh môi 2×2 có chân dải texture thật, kết hợp huy hiệu bầu dục viền đôi 'New Color' và sắc nhấn hồng đất #CB7A71/#D57E84.",
+  "density": {
+   "9x16": "Tối đa 2–3 element; giữ sạch hộp an toàn x 120–888, y 424–1248.",
+   "4x5": "Ưu tiên hình ảnh bộ sản phẩm/swatch trực quan kết hợp 1 nhãn chiến dịch rõ nét."
+  },
+  "layer_rules": [
+   "L0/L1: Nền chiến dịch #F8ECE8 hoặc ảnh không gian thật.",
+   "L2–L4: Giữ cấu trúc chữ & logo đồng bộ Brand Master LIPHIP."
+  ],
+  "surface_pairing": "Nền sáng #F8ECE8 đi cùng chữ #231F20 & nhấn #B86E66; trên nền ảnh tối đảo logo sang #FFFFFF.",
+  "recommended_combos": [
+   "Feed 4:5: Visual chiến dịch BEST Nudy Series + nhãn DAILY MLBB CURATION."
+  ],
+  "forbidden": [
+   "KHÔNG tách rời khỏi hệ nhận diện gốc của các dòng sản phẩm áp dụng."
+  ]
+ },
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "c_nudy_best__lettering__title_dark.svg"
+   ],
+   "note": "Mẫu Feed 4:5 bám lưới 12 cột 8 px, sẵn sàng thay ảnh & mã màu"
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "c_nudy_best__lettering__title_white.svg"
+   ],
+   "note": "Mẫu Story / Reels 9:16 bám hộp an toàn x 120–888, y 288–1248"
+  }
+ ],
+ "refs": [
+  {
+   "file": "refs/c_nudy_best__ref__hq_4tile_grid.webp",
+   "shows": "HQ Banner chính thức: Lưới 2×2 BEST Nudy 4 màu (ảnh môi + dải texture làm nền chữ trắng)"
+  },
+  {
+   "file": "refs/c_nudy_best__ref__hq_l00_oval.webp",
+   "shows": "HQ Detail #00 Origin Nudy: Huy hiệu bầu dục viền đôi New Color + cận môi & vệt son lì"
+  },
+  {
+   "file": "refs/c_nudy_best__ref__hq_l10_oval.webp",
+   "shows": "HQ Detail #10 Cashmere Nudy: Huy hiệu bầu dục viền đôi New Color màu hồng đất cashmere"
+  },
+  {
+   "file": "refs/c_nudy_best__ref__l00_banner.webp",
+   "shows": "Banner ra mắt HQ #L00 Origin Nudy"
+  },
+  {
+   "file": "refs/c_nudy_best__ref__l10_banner.webp",
+   "shows": "Banner ra mắt HQ #L10 Cashmere Nudy"
+  },
+  {
+   "file": "refs/c_nudy_best__ref__nudy_trio.webp",
+   "shows": "Banner tổng hợp HQ \"립힙 BEST 누디\""
+  },
+  {
+   "file": "refs/c_nudy_best__ref__l01_swatch.webp",
+   "shows": "Swatch cận môi & thỏi #L01 Nudy Kiss"
+  }
+ ],
+ "do": [
+  "Đọc trước LINE.md của các dòng gốc (llmt, glt) rồi áp dụng lớp nhấn chiến dịch từ hồ sơ này",
+  "Giữ đồng bộ bảng màu chiến dịch #B86E66 / #F8ECE8 và logo vector LIPHIP gốc"
+ ],
+ "dont": [
+  "KHÔNG dùng thông tin GWP, giá hoặc thời gian pop-up cũ cho bài evergreen hiện tại",
+  "KHÔNG trộn nhầm màu sắc hay sản phẩm ngoài danh sách áp dụng của chiến dịch"
+ ],
+ "imagery": {
+  "lighting": "Ánh sáng studio sạch sáng đồng nhất với các dòng sản phẩm gốc trong bộ sưu tập.",
+  "composition": "Tập trung bố cục nhóm sản phẩm / phối lớp rõ mạch câu chuyện chiến dịch."
+ },
+ "copy_voice": "Đồng bộ giọng văn trẻ trung, tự tin 'My Looks, My Rules' của LIPHIP, nhấn mạnh giá trị cốt lõi của chiến dịch BEST Nudy Series.",
+ "resolved_decisions": [
+  {
+   "topic": "Liên kết chéo 2 dòng Matte & Glossy",
+   "decision": "BEST Nudy 4 shades cố định gồm #00 Origin Nudy, #01 (Pink) Nudy Kiss, #10 Cashmere Nudy (dòng llmt) và #L26 Nude Peach (dòng glt).",
+   "source": "liphip-longlasting-lip-matte-tint_detail-ko-banner_01.jpg"
+  }
+ ],
+ "open": [],
+ "shades_note": "Tuyển chọn 4 sắc son Nude MLBB bán chạy nhất của LIPHIP kết hợp cả chất lì (#00 Origin Nudy, #01 (Pink) Nudy Kiss, #10 Cashmere Nudy) và chất bóng (#L26 Nude Peach)."
+}

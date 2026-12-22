@@ -1,0 +1,1270 @@
+{
+ "schema": "kv-v2",
+ "brand": "LIPHIP",
+ "kind": "brand",
+ "id": "liphip",
+ "name": "LIPHIP",
+ "aliases": [
+  "LIPHIP",
+  "liphip",
+  "LipHip",
+  "립힙",
+  "LIPHIP Korea",
+  "LIPHIP Vietnam",
+  "LIP & HIP",
+  "My Looks My Rules",
+  "liphip.co.kr",
+  "liphip.jp",
+  "liphip.vn",
+  "Brandlab"
+ ],
+ "applies_to_lines": [],
+ "shades": [],
+ "story": "LIPHIP (립힙 — kết hợp từ LIP & HIP) là thương hiệu trang điểm màu K-Beauty ra đời năm 2019 tại Hàn Quốc bởi Brandlab Co., Ltd. Với tuyên ngôn \"My Looks, My Rules\", LIPHIP khuyến khích mỗi cá nhân tự định nghĩa vẻ đẹp riêng thay vì chạy theo khuôn mẫu. Thương hiệu chinh phục thế hệ Gen Z toàn cầu nhờ vị trí #1 Coupang Matte Lip (7.072+ đánh giá), Qoo10 Mega Debut TOP 10, giải Grand Prize Brand of the Year 2025, hiện diện tại MUSINSA Beauty (Hongdae · Seongsu · Jeju), Olive Young Global, Shinsegae & Incheon Duty Free, SammiShop Việt Nam, SASA, PROSTOR (300+ cửa hàng) và Normal Châu Âu (14 quốc gia).",
+ "mood_keywords": [
+  "My Looks, My Rules",
+  "10 Thế giới KV độc bản theo từng dòng",
+  "Logo cọ vẽ tay LIPHIP 6-path",
+  "Y2K 3D Jelly × Editorial Chic × Derma Lab",
+  "Hồng Berry Magenta (Brand Master)",
+  "Tương phản Than chì & Phấn sáng",
+  "Ready-to-Display toàn cầu"
+ ],
+ "signature": [
+  "Logo cọ vẽ tay LIPHIP độc bản (6 nét vector tách trực tiếp từ liphip_logo_01.ai, tỉ lệ khung 2.411:1) — luôn dùng SVG/WebP bản đen #231F20, trắng #FFFFFF hoặc Berry #B83B63; tuyệt đối không gõ lại bằng font",
+  "Kiến trúc Đa Vũ Trụ theo từng dòng sản phẩm (Multi-World Line DNA): MỖI dòng LIPHIP sở hữu một hệ chữ tiêu đề (lettering), bảng màu và decor mood hoàn toàn riêng biệt từ HQ Detail Page — tuyệt đối KHÔNG dùng chung một khuôn hồng Berry cho cả 10 dòng",
+  "Bản đồ 10 thế giới màu & chữ độc bản: Glossy Tint = Hồng kẹo 3D Balloon Jelly + tim airbrush · Matte Tint = Đen/Đỏ editorial chữ rỗng-đặc + dải nghiêng -18° · Plumping Gloss = Xanh băng Periwinkle + hào quang tròn · Gel Pencil = Nâu Espresso + băng keo đất nung · Liquid Liner = Mực đen-trắng + vòng cọ thư pháp + số san hô · Eyebrow = Nâu Mocha + chữ nền xẻ đôi EYE|BROW · Lash Serum = Xanh Derma & Navy + EVE VEGAN · Concealer = Kem Cát + Xám Đá 3 ngăn · Blur Pact = Tím Lavender mơ màng + cầu thang kem đào 1/2/3 · Sunscreen = San hô mơ nắng + chữ đứng/nghiêng + 2 con dấu tròn",
+  "Khung Brand Master (#B83B63 Berry Magenta · #1E1E1E Charcoal · Arch Portrait Frame · ✦ 4 cánh · thanh LIPHIP COLLECTION) chỉ áp dụng cho tài liệu cấp thương hiệu (Brand Intro, Lookbook tổng, Giveaway, X-Banner, VMD toàn cầu)",
+  "Hệ phông Việt hóa chuẩn: SFU Baskerville Book (Regular/Italic cho Editorial Serif), SVN-Gilroy (Display Sans), Be Vietnam Pro (Body/UI) và Roboto Condensed (mã màu/thông số)"
+ ],
+ "hex_priority_rule": "Thứ tự ưu tiên mã màu LIPHIP: (1) File vector gốc liphip_logo_01.ai (#231F20) & Global Brand Intro v8 (#B83B63, #1E1E1E, #FCEEF2) → (2) Mã màu nhận diện từng dòng trên Showcard chính thức (#F16A79, #A170B0, #70A1BB, #8892B2, #D5776B, #AD7C6B, #654136, #865445) → (3) HEX lấy mẫu trực tiếp từ Nukki texture của từng shade. Mọi chữ trên nền sáng phải đạt tương phản WCAG ≥ 4.5:1.",
+ "sources": [
+  {
+   "file": "LIPHIP_BRAND_KIT/00_Brand_Identity_&_Guidelines/01_Logo/liphip_logo_01.ai",
+   "what": "Vector gốc 6 path (đầu trang đen #231F20, nửa dưới trắng #FFFFFF trên nền đen), tỉ lệ 2.411:1"
+  },
+  {
+   "file": "LIPHIP_BRAND_KIT/02_Brand_Introduction_&_Guideline/liphip_brand-intro-global-ko-261218-v8_01.pdf",
+   "what": "Brand Intro Global v8 (55 trang): lịch sử 2019–2026, màu Berry Magenta #B83B63, KPI, phân phối toàn cầu, thông số SKU & VMD"
+  },
+  {
+   "file": "LIPHIP_BRAND_KIT/02_Brand_Introduction_&_Guideline/liphip_brand-intro-en_01.pdf",
+   "what": "Brand Intro EN (46 trang): bìa chia đôi than chì/mẫu, hệ running header bar, toàn bộ 10 dòng sản phẩm"
+  },
+  {
+   "file": "LIPHIP_BRAND_KIT/05_Print_Collateral/liphip_print-showcard-260929_01.pdf",
+   "what": "Showcard 9 dòng chính thức: hệ font Paperlogy-7Bold / Pretendard, bảng màu định danh từng dòng và 3 vòng tròn điểm nhấn"
+  },
+  {
+   "file": "LIPHIP_BRAND_KIT/05_Print_Collateral/liphip_print-xbanner-en-260309_01.jpg",
+   "what": "X-Banner chính thức: khung vòm chân dung + sao 4 cánh + thanh đen LIPHIP LINE-UP + tem BEST/HOT"
+  },
+  {
+   "file": "LIPHIP_BRAND_KIT/05_Print_Collateral/liphip_print-leaflet-260226_01.pdf",
+   "what": "Leaflet 2 mặt: slogan cong trên khung vòm & câu chuyện thương hiệu kèm 3 chai Glossy xếp chồng"
+  },
+  {
+   "file": "OFFICIAL_WEB/liphip.co.kr · liphip.jp · liphip.vn · Olive Young Global · MUSINSA",
+   "what": "Đối chiếu đầy đủ 10 dòng sản phẩm chính thức, bảng mã màu #L00–#L10, #L21–#L29 và kênh SNS @liphip.co.kr / @liphip.jp"
+  }
+ ],
+ "palette": [
+  {
+   "role": "màu nhấn",
+   "hex": "#B83B63",
+   "from": "Global Brand Intro v8 (Berry Magenta)",
+   "use": "Màu chữ ký chủ đạo: nhấn chiến dịch, KPI, tem BEST, eyebrow và các điểm nhấn thương hiệu"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#F16A79",
+   "from": "Showcard p01 & liphip.vn (#F87A97)",
+   "use": "Hip Coral Pink: năng lượng dòng son bóng, sticker tươi trẻ và gradient hoàng hôn"
+  },
+  {
+   "role": "chữ",
+   "hex": "#231F20",
+   "from": "liphip_logo_01.ai exact vector fill",
+   "use": "Đen mực chuẩn logo cọ, chữ tiêu đề chính và viền lưới sắc nét"
+  },
+  {
+   "role": "nền",
+   "hex": "#1E1E1E",
+   "from": "Brand Intro EN & X-Banner header bar",
+   "use": "Than chì editorial cho bìa tối, dải running header bar và thanh LIPHIP LINE-UP"
+  },
+  {
+   "role": "nền",
+   "hex": "#FCEEF2",
+   "from": "X-Banner arch & Brand Intro blush studio",
+   "use": "Nền hồng phấn dịu (Blush Veil) trong khung vòm chân dung và nền studio nhẹ"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "Showcard & E-commerce main background",
+   "use": "Nền trắng sạch chủ đạo cho catalog, showcard và ảnh sàn TMĐT 1:1"
+  },
+  {
+   "role": "chữ",
+   "hex": "#5A4A50",
+   "from": "Brand Intro v8 body text",
+   "use": "Màu xám tím khói cho đoạn văn dài, thông số kỹ thuật và phụ đề dịu mắt"
+  },
+  {
+   "role": "nền",
+   "hex": "#E6DCC6",
+   "from": "Brand Intro v8 awards & dark slide text",
+   "use": "Vàng champagne ấm dùng cho huy hiệu giải thưởng, Duty Free và chữ phụ trên nền tối"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#A170B0",
+   "from": "Showcard p05 Blur Powder Pact",
+   "use": "Tím oải hương pastel — màu định danh riêng của dòng nền Blur Powder Pact"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#70A1BB",
+   "from": "Showcard p08 Derma Eyelash Serum",
+   "use": "Xanh trời lâm sàng — màu định danh riêng của dòng chăm sóc mi thuần chay"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D5776B",
+   "from": "Showcard p07 Tone Up Glow Sunscreen",
+   "use": "Cam đào bình minh — màu định danh riêng của dòng kem chống nắng nâng tông"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#AD7C6B",
+   "from": "Showcard p02 Magic Cover Concealer",
+   "use": "Be đất ấm — màu định danh riêng của dòng bảng che khuyết điểm 3 ô"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Berry Editorial Signature",
+   "angle": 135,
+   "stops": [
+    [
+     "#B83B63",
+     0
+    ],
+    [
+     "#F16A79",
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Sunset Glossy Aura",
+   "angle": 135,
+   "stops": [
+    [
+     "#F6D0B1",
+     0
+    ],
+    [
+     "#F16A79",
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Blush Arch Veil",
+   "angle": 180,
+   "stops": [
+    [
+     "#FFF8FA",
+     0
+    ],
+    [
+     "#FCEEF2",
+     60
+    ],
+    [
+     "#F7D6E0",
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Charcoal Studio Split",
+   "angle": 180,
+   "stops": [
+    [
+     "#2B2729",
+     0
+    ],
+    [
+     "#1E1E1E",
+     100
+    ]
+   ]
+  }
+ ],
+ "logo": {
+  "ratio": "2.411:1 (510.6 × 216.5 pt — đo trực tiếp từ vector liphip_logo_01.ai)",
+  "clearspace": "X = 0.5H mọi phía (H = chiều cao toàn khối chữ cọ từ đỉnh chữ H đến chân nét chữ P cuối); cách tiêu đề tối thiểu 0.6H; cách mép canvas ≥ 48 px @1080.",
+  "min_size": "Digital tối thiểu rộng 96 px @1080 (để giữ sắc nét kết cấu cọ ở hai chữ I và H); In ấn tối thiểu rộng 14 mm; Lockup kèm slogan tối thiểu rộng 220 px @1080.",
+  "versions": [
+   {
+    "file": "assets/liphip__logo__black.webp",
+    "svg": "assets/liphip__logo__black.svg",
+    "colour": "#231F20",
+    "use": "Logo chuẩn mặc định trên nền trắng, kem, hồng phấn và ảnh sáng"
+   },
+   {
+    "file": "assets/liphip__logo__white.webp",
+    "svg": "assets/liphip__logo__white.svg",
+    "colour": "#FFFFFF",
+    "use": "Logo đảo trắng trên nền than chì #1E1E1E, Berry #B83B63 và ảnh chân dung tối"
+   },
+   {
+    "file": "assets/liphip__logo__berry.webp",
+    "svg": "assets/liphip__logo__berry.svg",
+    "colour": "#B83B63",
+    "use": "Bản nhấn Berry Magenta đặc biệt dùng có chọn lọc trên nền trắng/hồng rất nhạt"
+   },
+   {
+    "file": "assets/liphip__logo__lockup_slogan_black.webp",
+    "svg": "assets/liphip__logo__lockup_slogan_black.svg",
+    "colour": "#231F20",
+    "use": "Lockup đứng kèm vạch dọc & slogan \"My Looks, My Rules\" trên bìa sáng / end card"
+   },
+   {
+    "file": "assets/liphip__logo__lockup_slogan_white.webp",
+    "svg": "assets/liphip__logo__lockup_slogan_white.svg",
+    "colour": "#FFFFFF",
+    "use": "Lockup đứng đảo trắng trên bìa tối, end card video 9:16 và backdrop pop-up"
+   },
+   {
+    "file": "assets/liphip__logo__lockup_official_store_black.webp",
+    "svg": "assets/liphip__logo__lockup_official_store_black.svg",
+    "colour": "#231F20",
+    "use": "Cụm nhận diện chính hãng QR | LIPHIP | OFFICIAL STORE cho ảnh sàn TMĐT 1:1"
+   }
+  ]
+ },
+ "logo_placement": [
+  {
+   "format": "1x1",
+   "position": "giữa trên hoặc góc trên trái (trong vùng lưới 3:4)",
+   "width_frac": "0.13",
+   "margin_frac": "0.044",
+   "platform_note": "Feed IG/FB vuông; đặt trong x 136–944 để không bị lưới profile 3:4 cắt cạnh"
+  },
+  {
+   "format": "4x5",
+   "position": "giữa trên hoặc trên trái (x 64, y 48)",
+   "width_frac": "0.13",
+   "margin_frac": "0.044",
+   "platform_note": "Lưới 3:4 cắt 34 px mỗi bên; đặt từ x ≥ 64 px an toàn tuyệt đối"
+  },
+  {
+   "format": "3x4",
+   "position": "giữa trên hoặc trên trái (x 48, y 48)",
+   "width_frac": "0.13",
+   "margin_frac": "0.044",
+   "platform_note": "Hiển thị nguyên vẹn 100% trên lưới profile IG & bài Giveaway Feed"
+  },
+  {
+   "format": "9x16",
+   "position": "giữa trên hoặc trên trái trong content box (y 288–320)",
+   "width_frac": "0.15",
+   "margin_frac": "0.150",
+   "platform_note": "Nằm trọn trong x 120–888, y 288–1248; tuyệt đối tránh 240 px đỉnh/đáy và cột nút TikTok 192 px phải"
+  },
+  {
+   "format": "16x9",
+   "position": "góc trên trái (x 112, y 64) hoặc trái bìa chia đôi",
+   "width_frac": "0.11",
+   "margin_frac": "0.058",
+   "platform_note": "Bám lề an toàn 6%; giữ trống góc dưới phải [1552,896,1920,1080] cho nhãn thời lượng YouTube"
+  },
+  {
+   "format": "ecom_1x1",
+   "position": "lockup OFFICIAL STORE giữa trên (y 48)",
+   "width_frac": "0.52",
+   "margin_frac": "0.044",
+   "platform_note": "Shopee/Lazada giữ đầy đủ QR + LIPHIP + OFFICIAL STORE; TikTok Shop bỏ QR; sản phẩm chiếm ≥ 70% khung"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Logo thương hiệu (wordmark)",
+   "font_original": "Custom hand-brushed wordmark (6 vector paths, liphip_logo_01.ai)",
+   "font_kit": "PNG / SVG only (không gõ font)",
+   "font_kit_file": null,
+   "vi_ok": true,
+   "size_px_at_1080": null,
+   "tracking": null,
+   "leading": null,
+   "case": "upper",
+   "color": "#231F20 / #FFFFFF / #B83B63",
+   "effects": "none",
+   "sample": "LIPHIP",
+   "from": "LIPHIP_BRAND_KIT/00_Brand_Identity_&_Guidelines/01_Logo/liphip_logo_01.ai"
+  },
+  {
+   "role": "Slogan & tiêu đề Editorial Serif",
+   "font_original": "Adobe Caslon Pro / Cambria / Adobe Garamond Pro (Detail PSD & Brand Intro EN/KO)",
+   "font_kit": "SFU Baskerville Book",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF; fonts/SFUBaskervilleBookItalic.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 58,
+   "tracking": 15,
+   "leading": 1.15,
+   "case": "title",
+   "color": "#231F20",
+   "effects": "none",
+   "sample": "My Looks, My Rules · Point 01",
+   "from": "LIPHIP_BRAND_KIT/02_Brand_Introduction_&_Guideline + Blur Powder & Sunscreen HQ PSD/PSB"
+  },
+  {
+   "role": "Tiêu đề chính sản phẩm / Display Sans",
+   "font_original": "Gmarket Sans Bold / Paperlogy 7Bold (HQ Detail & Showcard)",
+   "font_kit": "SVN-Gilroy Bold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold.otf; fonts/DFVN SVN-Gilroy SemiBold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 68,
+   "tracking": -20,
+   "leading": 1.08,
+   "case": "upper",
+   "color": "#231F20",
+   "effects": "none",
+   "sample": "GLOSSY LIP TINT · BỀN MÀU 12H",
+   "from": "LIPHIP_BRAND_KIT/05_Print_Collateral/liphip_print-showcard-260929_01.pdf (Paperlogy-7Bold) + HQ PSD (GmarketSansBold)"
+  },
+  {
+   "role": "Tiêu đề tiếng Việt chuẩn (VN Headline)",
+   "font_original": "Be Vietnam Pro Bold / ExtraBold (đã chuẩn hóa trong PSD Việt hóa chính thức)",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf; fonts/BeVietnamPro-ExtraBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 56,
+   "tracking": -20,
+   "leading": 1.2,
+   "case": "sentence",
+   "color": "#B83B63",
+   "effects": "none",
+   "sample": "Chuẩn mực sắc son hằng ngày tự nhiên",
+   "from": "LIPHIP_BRAND_KIT/Blur Powder Pact & Tone Up Glow Sunscreen detail-vi PSD/PSB"
+  },
+  {
+   "role": "Phụ đề & tên shade (Subheadline / Shade)",
+   "font_original": "Pretendard SemiBold / Apple SD Gothic Neo SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf; fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 34,
+   "tracking": -10,
+   "leading": 1.3,
+   "case": "title",
+   "color": "#231F20",
+   "effects": "none",
+   "sample": "#L24 Instagram Goddess · Hồng cánh hồng",
+   "from": "LIPHIP_BRAND_KIT/05_Print_Collateral/liphip_print-showcard-260929_01.pdf (Pretendard-Bold)"
+  },
+  {
+   "role": "Nội dung chính (Body)",
+   "font_original": "Pretendard Regular / Apple SD Gothic Neo Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf; fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": -10,
+   "leading": 1.42,
+   "case": "sentence",
+   "color": "#5A4A50",
+   "effects": "none",
+   "sample": "Tự do thể hiện cá tính và vẻ đẹp nguyên bản theo quy tắc của riêng bạn.",
+   "from": "LIPHIP_BRAND_KIT/Brand Intro v8 + VN Detail PSDs"
+  },
+  {
+   "role": "Eyebrow / Thông số / KPI",
+   "font_original": "Montserrat Bold / Regular (HQ VN PSD)",
+   "font_kit": "Montserrat Medium",
+   "font_kit_file": "fonts/Montserrat-Medium.ttf; fonts/Montserrat-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 26,
+   "tracking": 60,
+   "leading": 1.2,
+   "case": "upper",
+   "color": "#B83B63",
+   "effects": "none",
+   "sample": "LIPHIP COLLECTION · SPF 50+ PA++++ · 10,000 PPM",
+   "from": "LIPHIP_BRAND_KIT/Blur Powder & Sunscreen detail-vi PSD/PSB"
+  },
+  {
+   "role": "Lockup sàn TMĐT (Official Store)",
+   "font_original": "Roboto Condensed Bold / Regular",
+   "font_kit": "Roboto Condensed Bold",
+   "font_kit_file": "fonts/Roboto-BoldCondensed.ttf; fonts/Roboto-Condensed.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 44,
+   "tracking": 10,
+   "leading": 1.15,
+   "case": "upper",
+   "color": "#231F20",
+   "effects": "none",
+   "sample": "OFFICIAL STORE · CHÍNH HÃNG TỪ HÀN QUỐC",
+   "from": "E-commerce Shopee / Lazada / TikTok Shop standard lockup"
+  },
+  {
+   "role": "Chữ tiếng Hàn gốc (KR Reference)",
+   "font_original": "Pretendard / Noto Sans KR",
+   "font_kit": "Noto Sans CJK KR Regular",
+   "font_kit_file": "fonts/NotoSansCJKkr-Regular.latin-vi.otf",
+   "vi_ok": false,
+   "size_px_at_1080": 30,
+   "tracking": -25,
+   "leading": 1.35,
+   "case": "sentence",
+   "color": "#231F20",
+   "effects": "none",
+   "sample": "나만의 아름다움을 추구하는 립힙(LIPHIP)",
+   "from": "OFFICIAL_WEB/liphip.co.kr & Brand Intro v8"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "liphip_wordmark",
+   "text": "LIPHIP",
+   "desc": "Wordmark chữ cọ viết tay vẽ riêng gồm 6 chữ cái in hoa kiểu biểu đạt đường phố (L nghiêng cao, I ngắn, P vươn mạnh, H gạch ngang phá cách, I ngắn, P nét kết dài). Tỉ lệ khung chuẩn 2.411:1, không có biểu tượng đi kèm, dùng màu đặc #231F20 hoặc #FFFFFF.",
+   "asset": "assets/liphip__logo__black.webp",
+   "svg": "assets/liphip__logo__black.svg",
+   "svg_source": "original_vector",
+   "svg_note": "Trích trực tiếp 6 path vector gốc từ liphip_logo_01.ai (#231F20)",
+   "variants": [
+    "assets/liphip__logo__white.webp",
+    "assets/liphip__logo__berry.webp"
+   ],
+   "svg_variants": [
+    "assets/liphip__logo__white.svg",
+    "assets/liphip__logo__berry.svg"
+   ],
+   "font_original": "Custom hand-brushed lettering (liphip_logo_01.ai)",
+   "recipe": "KHÔNG gõ lại bằng font brush thông thường. Luôn chèn trực tiếp file SVG hoặc WebP alpha tách từ liphip_logo_01.ai; giữ nguyên tỉ lệ 2.411:1.",
+   "ai_prompt": "The official LIPHIP Korean cosmetics hand-brushed expressive uppercase wordmark: dynamic street-chic ink brush lettering spelling LIPHIP with slanted tall L, short i, sweeping bold P and expressive H crossbar, flat solid charcoal black #231F20 on clean white background, aspect ratio 2.41:1, no icon, no outline.",
+   "when": "Mọi ấn phẩm thương hiệu, bao bì, bài SNS, banner sàn TMĐT, Showcard và video cover",
+   "dont": [
+    "Không tự gõ chữ \"LIPHIP\" bằng font thư pháp/brush tải mạng thay cho file vector gốc",
+    "Không kéo giãn lệch tỉ lệ 2.411:1, không thêm viền stroke hay đổ bóng dày"
+   ],
+   "ink_tone": "dark",
+   "dark_stage_asset": "assets/liphip__logo__white.webp",
+   "light_stage_asset": "assets/liphip__logo__black.webp"
+  },
+  {
+   "id": "lockup_my_looks_my_rules",
+   "text": "LIPHIP | My Looks, My Rules",
+   "desc": "Cụm lockup thương hiệu chính thức từ trang bìa Brand Intro EN/KO/JP: logo cọ LIPHIP phía trên, vạch dọc editorial mảnh 1.5 px ở giữa, và slogan \"My Looks, My Rules\" bằng serif thanh lịch căn giữa phía dưới.",
+   "asset": "assets/liphip__logo__lockup_slogan_black.webp",
+   "svg": "assets/liphip__logo__lockup_slogan_black.svg",
+   "svg_source": "original_vector",
+   "svg_note": "Kết hợp vector logo gốc liphip_logo_01.ai cùng khóa bố cục chuẩn Brand Intro Cover/Back Cover",
+   "variants": [
+    "assets/liphip__logo__lockup_slogan_white.webp"
+   ],
+   "svg_variants": [
+    "assets/liphip__logo__lockup_slogan_white.svg"
+   ],
+   "font_original": "liphip_logo_01.ai + Adobe Caslon / Cambria serif",
+   "recipe": "Dùng sẵn file SVG/WebP lockup; kích thước tối thiểu rộng 220 px @1080 để slogan serif luôn sắc nét.",
+   "ai_prompt": "LIPHIP hand-brushed cosmetics wordmark centered above a thin vertical hairline divider and the refined serif slogan \"My Looks, My Rules\", minimalist high-contrast Korean beauty brand lockup.",
+   "when": "Bìa tài liệu, end card video TikTok/Reels, backdrop pop-up và trang giới thiệu thương hiệu",
+   "dont": [
+    "Không dịch slogan \"My Looks, My Rules\" sang tiếng Việt bên trong cụm lockup",
+    "Không thay đổi vạch dọc sang đường gạch ngang hoặc bỏ khoảng thở giữa logo và slogan"
+   ],
+   "ink_tone": "dark",
+   "dark_stage_asset": "assets/liphip__logo__lockup_slogan_white.webp",
+   "light_stage_asset": "assets/liphip__logo__lockup_slogan_black.webp"
+  }
+ ],
+ "elements": [
+  {
+   "id": "official_store_lockup",
+   "name": "Cụm nhận diện QR | LIPHIP | OFFICIAL STORE",
+   "type": "badge",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/liphip__logo__lockup_official_store_black.webp",
+   "svg": "assets/liphip__logo__lockup_official_store_black.svg",
+   "desc": "Nhãn gian hàng chính hãng chuẩn sàn TMĐT gồm mã QR vuông, vector logo LIPHIP đen, vạch dọc 3 px và 2 dòng chữ OFFICIAL STORE / CHÍNH HÃNG TỪ HÀN QUỐC.",
+   "spec": "@1080: đặt giữa trên y=48 px, rộng ~560 px; TikTok Shop lược bỏ ô QR bên trái.",
+   "when": "Ảnh chính Shopee, Lazada, Tiki; TikTok Shop bỏ QR",
+   "placement": "Giữa phía trên ảnh chính 1:1 ở lớp L4"
+  },
+  {
+   "id": "kit_running_header_bar",
+   "name": "Thanh chạy đầu trang Charcoal (Brand Deck Bar)",
+   "type": "header",
+   "origin": "bcpp_designed_kit",
+   "asset": "assets/liphip__element__kit_running_header_bar.webp",
+   "svg": "assets/liphip__element__kit_running_header_bar.svg",
+   "desc": "Dấu ấn nhận diện xuyên suốt bộ Brand Intro 46 trang của LIPHIP: thanh ngang nền than chì #1E1E1E + chỉ chân Berry #B83B63 3 px, logo trắng bên trái, câu tuyên ngôn nghiêng giữa và nhãn LIPHIP COLLECTION bên phải.",
+   "spec": "Cao 64 px @1080, đường nhấn đáy 3 px #B83B63, nhúng đúng vector logo trắng.",
+   "when": "Đỉnh trang slide, lookbook, banner giới thiệu bộ sưu tập hoặc cover showcard",
+   "placement": "Sát mép trên canvas ở lớp L4"
+  },
+  {
+   "id": "kit_arch_sparkle_frame",
+   "name": "Khung vòm ngược & Sao 4 cánh ✦ (X-Banner / Leaflet)",
+   "type": "frame",
+   "origin": "bcpp_designed_kit",
+   "asset": "assets/liphip__element__kit_arch_sparkle_frame.webp",
+   "svg": "assets/liphip__element__kit_arch_sparkle_frame.svg",
+   "desc": "Khung chân dung bo vòm đáy mềm mại nền Blush Veil #FCEEF2 viền mảnh 1.5 px điểm cụm sao 4 cánh ✦ — lấy trực tiếp từ X-Banner & Leaflet chính thức của LIPHIP.",
+   "spec": "Viền ngoài 1.5 px #231F20, đường chấm mảnh trong #B83B63, 3 ngôi sao 4 cánh cân đối 2 bên.",
+   "when": "Cover 9:16 chân dung mẫu, poster giới thiệu thương hiệu, X-banner sự kiện",
+   "placement": "Ôm trọn chân dung mẫu ở lớp L1/L2"
+  },
+  {
+   "id": "kit_3circle_keypoint",
+   "name": "Cụm 3 Vòng Tròn Điểm Nhấn (Showcard Standard)",
+   "type": "badge",
+   "origin": "bcpp_designed_kit",
+   "asset": "assets/liphip__element__kit_3circle_keypoint.webp",
+   "svg": "assets/liphip__element__kit_3circle_keypoint.svg",
+   "desc": "Bộ 3 vòng tròn đồng kích thước viền màu 2.5 px với dải đáy tô đặc chứa từ khóa tiếng Anh — chi tiết nhận diện đồng bộ trên toàn bộ 9 trang Showcard chính thức của LIPHIP.",
+   "spec": "Đổi màu vòng tròn & dải đáy theo đúng màu nhận diện của từng dòng (#B83B63, #F16A79, #A170B0, #70A1BB…).",
+   "when": "Showcard quầy kệ, ảnh tính năng Feed 4:5, Slide thông số và Cover Feature 9:16",
+   "placement": "Hàng ngang phía dưới nội dung mô tả ở lớp L3"
+  },
+  {
+   "id": "kit_shade_pill_tag",
+   "name": "Thanh mã màu viên thuốc kèm chấm Swatch",
+   "type": "bar",
+   "origin": "bcpp_designed_kit",
+   "asset": "assets/liphip__element__kit_shade_pill_tag.webp",
+   "svg": "assets/liphip__element__kit_shade_pill_tag.svg",
+   "desc": "Thanh nhãn bo tròn kiểu K-GenZ đặc trưng LIPHIP: khối mã màu #L24 tô đặc màu nhấn bên trái + tên tiếng Anh/mô tả VN ở giữa + chấm màu thật có viền trắng bên phải.",
+   "spec": "Bo tròn 999 px, viền mảnh 2 px #231F20, đọc rõ ngay trên màn hình di động.",
+   "when": "Chú thích mã màu trên Feed swatch, Cover TikTok/Reels và ảnh so sánh shade",
+   "placement": "Dưới ảnh môi macro hoặc ngang thân son ở lớp L3"
+  },
+  {
+   "id": "kit_before_after_pill",
+   "name": "Cặp nhãn Before → After chuẩn Detail Page",
+   "type": "label",
+   "origin": "bcpp_designed_kit",
+   "asset": "assets/liphip__element__kit_before_after_pill.webp",
+   "svg": "assets/liphip__element__kit_before_after_pill.svg",
+   "desc": "Cặp viên thuốc BEFORE (xám dịu) và AFTER (đen mực #231F20) nối nhau bằng nút tam giác tròn Berry Magenta — chuẩn chi tiết Blur Pact, Sunscreen, Concealer & Eyebrow.",
+   "spec": "Cao 48 px @1080, đặt căn giữa trên đường chia hai ảnh Before/After.",
+   "when": "Mọi ảnh so sánh hiệu quả trước và sau sử dụng",
+   "placement": "Chân hoặc giữa cặp ảnh Before/After ở lớp L3"
+  },
+  {
+   "id": "kit_tone_quadrant_chart",
+   "name": "Biểu đồ tông màu 4 trục (Light / Deep / Warm / Cool)",
+   "type": "chart",
+   "origin": "bcpp_designed_kit",
+   "asset": "assets/liphip__element__kit_tone_quadrant_chart.webp",
+   "svg": "assets/liphip__element__kit_tone_quadrant_chart.svg",
+   "desc": "Sơ đồ trục chữ thập nét đứt 4 chiều Sáng / Trầm / Ấm / Lạnh gắn chấm màu tròn kèm mã #L21–#L29 chuẩn Color Chart Glossy Lip Tint HQ.",
+   "spec": "Nền #FFF9FB, trục nét đứt #B83B63 60% opacity, tiêu đề Light/Deep bằng Serif nghiêng.",
+   "when": "Bài tư vấn chọn màu theo undertone Warm/Cool cho dòng son Matte & Glossy",
+   "placement": "Khối chính giữa bố cục 4:5 hoặc 1:1 ở lớp L1/L2"
+  },
+  {
+   "id": "spec_best_hot_pill",
+   "name": "Tem bầu dục BEST / HOT chuẩn X-Banner",
+   "type": "badge",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/liphip__element__spec_best_hot_pill.webp",
+   "svg": "assets/liphip__element__spec_best_hot_pill.svg",
+   "desc": "Huy hiệu hình viên thuốc viền đôi màu Berry Red (#B83B63 cho BEST) và Vàng đồng ấm (#D48A3B cho HOT) chuẩn X-Banner LIPHIP LINE-UP.",
+   "spec": "Chỉ gắn BEST cho Glossy Tint, Longlasting Matte Tint, Liquid Eyeliner; gắn HOT cho Gel Eyeliner theo đúng X-Banner HQ.",
+   "when": "Gắn cạnh tiêu đề sản phẩm bán chạy trên catalog, X-banner và bài tổng hợp",
+   "placement": "Góc trên phải khung thẻ sản phẩm ở lớp L4"
+  },
+  {
+   "id": "spec_vegan_badge",
+   "name": "Chứng nhận EVE VEGAN chính thức (Vector HQ)",
+   "type": "badge",
+   "origin": "hq_psd",
+   "asset": "assets/liphip__element__spec_vegan_badge.webp",
+   "svg": "assets/liphip__element__spec_vegan_badge.svg",
+   "desc": "Huy hiệu chứng nhận thuần chay EVE VEGAN trích trực tiếp từ file vector gốc .ai của hãng.",
+   "spec": "CHỈ được phép sử dụng cho LIPHIP Derma Long Active Eyelash Serum (SKU duy nhất có chứng nhận EVE VEGAN trong bộ hồ sơ hiện tại).",
+   "when": "Chỉ dùng cho sản phẩm có chứng nhận EVE VEGAN được xác thực (Derma Eyelash Serum)",
+   "placement": "Góc trên phải ảnh SKU hoặc vùng chứng nhận ở lớp L4"
+  },
+  {
+   "id": "kit_3pan_color_wheel",
+   "name": "Biểu đồ 3 ô triệt sắc (Magic Cover Concealer)",
+   "type": "shape",
+   "origin": "bcpp_designed_kit",
+   "asset": "assets/liphip__element__kit_3pan_color_wheel.webp",
+   "svg": "assets/liphip__element__kit_3pan_color_wheel.svg",
+   "desc": "Sơ đồ mặt cắt hình tròn chia 3 góc 120° viền đen mô phỏng hộp Magic Cover Concealer giúp chú thích nhanh công dụng từng ô màu.",
+   "spec": "Đổi 3 màu quạt theo đúng bảng 01 Basic Corrector, 02 Beige Contour hoặc 03 Multi Effect.",
+   "when": "Bài hướng dẫn triệt sắc / che khuyết điểm cho dòng Magic Cover Concealer",
+   "placement": "Cạnh ảnh bản đồ khuôn mặt ở lớp L2"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "deck_split_cover_16x9",
+   "name": "Bìa thương hiệu chia đôi 40/60 (Charcoal × Portrait)",
+   "format": "16x9",
+   "grid": {
+    "id": "16x9",
+    "canvas": [
+     1920,
+     1080
+    ],
+    "baseline": 8,
+    "columns": 12,
+    "col_width": 112,
+    "gutter": 32,
+    "margin": {
+     "top": 64,
+     "right": 112,
+     "bottom": 64,
+     "left": 112
+    },
+    "safe_zone": [
+     112,
+     64,
+     1808,
+     1016
+    ],
+    "keep_clear": [
+     1552,
+     896,
+     1920,
+     1080
+    ],
+    "formula": "112 + 12×112 + 11×32 + 112 = 1920 px"
+   },
+   "ref": "refs/liphip__ref__deck_cover_en.webp",
+   "rules": [
+    "Chia canvas 16:9 thành 2 mảng dứt khoát: trái 40% nền than chì #2E3235 chứa chữ & logo trắng; phải 60% ảnh chân dung mẫu sáng căng tràn viền",
+    "Giữ cụm \"Hey! We are LIPHIP\" (serif nghiêng) → logo cọ LIPHIP trắng → vạch dọc 1.5 px → \"My Looks, My Rules\" căn giữa trục nửa trái",
+    "Giữ trống góc dưới phải [1552,896,1920,1080] khi dùng làm thumbnail YouTube"
+   ],
+   "zones": [
+    {
+     "name": "Nền trái Charcoal",
+     "layer": 0,
+     "x": 0.0,
+     "y": 0.0,
+     "w": 0.4,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      768,
+      1080
+     ],
+     "grid_cols": "cột 1–5",
+     "content": "Mảng màu phẳng #2E3235 / #1E1E1E"
+    },
+    {
+     "name": "Ảnh chân dung mẫu",
+     "layer": 0,
+     "x": 0.4,
+     "y": 0.0,
+     "w": 0.6,
+     "h": 1.0,
+     "px": [
+      768,
+      0,
+      1152,
+      1080
+     ],
+     "grid_cols": "cột 6–12",
+     "content": "Chân dung cận mặt high-key tràn viền"
+    },
+    {
+     "name": "Lockup LIPHIP + Slogan",
+     "layer": 4,
+     "x": 0.058,
+     "y": 0.25,
+     "w": 0.284,
+     "h": 0.44,
+     "px": [
+      112,
+      272,
+      544,
+      472
+     ],
+     "grid_cols": "cột 1–4",
+     "content": "liphip__logo__white.svg + My Looks, My Rules"
+    },
+    {
+     "name": "Dải meta chân trang",
+     "layer": 3,
+     "x": 0.058,
+     "y": 0.85,
+     "w": 0.284,
+     "h": 0.06,
+     "px": [
+      112,
+      920,
+      544,
+      64
+     ],
+     "grid_cols": "cột 1–4",
+     "content": "Cosmetics Brand · LIPHIP | liphip.co.kr"
+    }
+   ]
+  },
+  {
+   "id": "arch_brand_poster_4x5",
+   "name": "Poster khung vòm chân dung + Sao 4 cánh (Feed 4:5)",
+   "format": "4x5",
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "baseline": 8,
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ],
+    "formula": "48 + 12×60 + 11×24 + 48 = 1080 px"
+   },
+   "ref": "refs/liphip__ref__leaflet_front.webp",
+   "rules": [
+    "Ảnh mẫu đặt gọn trong khung vòm bo đáy nền Blush Veil #FCEEF2, chừa khoảng thở trên & dưới bám lưới 8 px",
+    "Slogan \"My Looks, My Rules\" bằng SFU Baskerville Book đặt ngay trên đỉnh hoặc đáy vòm; logo cọ LIPHIP đen đặt chính tâm bên dưới",
+    "Tối đa 2–3 ngôi sao 4 cánh ✦ điểm xuyết hai bên viền vòm, không rải dày"
+   ],
+   "zones": [
+    {
+     "name": "Nền phấn hồng / trắng",
+     "layer": 0,
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1350
+     ],
+     "grid_cols": "full",
+     "content": "Nền #F8F4F6 hoặc #FCEEF2"
+    },
+    {
+     "name": "Khung vòm ảnh mẫu",
+     "layer": 1,
+     "x": 0.089,
+     "y": 0.065,
+     "w": 0.822,
+     "h": 0.652,
+     "px": [
+      96,
+      88,
+      888,
+      880
+     ],
+     "grid_cols": "cột 2–11",
+     "content": "Arch frame + chân dung cận mặt + sao 4 cánh ✦"
+    },
+    {
+     "name": "Slogan Serif",
+     "layer": 3,
+     "x": 0.148,
+     "y": 0.746,
+     "w": 0.704,
+     "h": 0.053,
+     "px": [
+      160,
+      1008,
+      760,
+      72
+     ],
+     "grid_cols": "cột 2–11",
+     "content": "My Looks, My Rules (SFU Baskerville)"
+    },
+    {
+     "name": "Logo LIPHIP đen",
+     "layer": 4,
+     "x": 0.34,
+     "y": 0.818,
+     "w": 0.32,
+     "h": 0.118,
+     "px": [
+      368,
+      1104,
+      344,
+      160
+     ],
+     "grid_cols": "cột 5–8",
+     "content": "liphip__logo__black.svg"
+    }
+   ]
+  },
+  {
+   "id": "showcard_split_3circle",
+   "name": "Thẻ thông số Showcard 50/50 + 3 Vòng Tròn Điểm Nhấn",
+   "format": "1x1",
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "baseline": 8,
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ],
+    "formula": "48 + 12×60 + 11×24 + 48 = 1080 px"
+   },
+   "ref": "refs/liphip__ref__showcard_glossy.webp",
+   "rules": [
+    "Chia khung thành 2 nửa cân bằng: nửa trái nền trắng đặt logo + tên dòng + mô tả ngắn + 3 vòng tròn điểm nhấn; nửa phải ảnh sản phẩm tràn khung",
+    "Màu chữ tiêu đề và màu 3 vòng tròn đồng nhất theo mã màu định danh của từng dòng sản phẩm",
+    "Giữ toàn bộ chữ và vòng tròn trong cột 2–11 (x 136–944) nếu đăng vuông trên Feed IG"
+   ],
+   "zones": [
+    {
+     "name": "Nửa trái thông tin",
+     "layer": 0,
+     "x": 0.0,
+     "y": 0.0,
+     "w": 0.5,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      540,
+      1080
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "Nền trắng #FFFFFF"
+    },
+    {
+     "name": "Nửa phải ảnh sản phẩm",
+     "layer": 2,
+     "x": 0.5,
+     "y": 0.0,
+     "w": 0.5,
+     "h": 1.0,
+     "px": [
+      540,
+      0,
+      540,
+      1080
+     ],
+     "grid_cols": "cột 7–12",
+     "content": "Concept shot tràn viền"
+    },
+    {
+     "name": "Logo & Tiêu đề dòng",
+     "layer": 4,
+     "x": 0.044,
+     "y": 0.089,
+     "w": 0.415,
+     "h": 0.333,
+     "px": [
+      48,
+      96,
+      448,
+      360
+     ],
+     "grid_cols": "cột 1–5",
+     "content": "Logo đen + tên dòng SVN-Gilroy Bold màu nhấn"
+    },
+    {
+     "name": "3 Vòng tròn điểm nhấn",
+     "layer": 3,
+     "x": 0.044,
+     "y": 0.652,
+     "w": 0.415,
+     "h": 0.222,
+     "px": [
+      48,
+      704,
+      448,
+      240
+     ],
+     "grid_cols": "cột 1–5",
+     "content": "kit_3circle_keypoint (3 ưu điểm cốt lõi)"
+    }
+   ]
+  },
+  {
+   "id": "universal_cover_9x16",
+   "name": "Thumbnail dùng chung TikTok & Instagram (1 size 9:16)",
+   "format": "9x16",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "baseline": 8,
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ],
+    "formula": "120 + 6×108 + 5×24 + 192 = 1080 px"
+   },
+   "ref": "templates/short_cover_arch_portrait_9x16.webp",
+   "rules": [
+    "Xuất duy nhất 1 ảnh 1080×1920 dùng chung TikTok & Instagram Reels; không đặt chữ ở dải 240 px trên và 240 px dưới",
+    "Mặt mẫu và sản phẩm nằm trọn trong lưới 3:4 (y 240–1680); logo, tiêu đề và pill mã màu neo gọn trong hộp an toàn x 120–888, y 424–1248",
+    "Chọn 1 trong 4 dạng bìa chuẩn LIPHIP: Arch Portrait, Glossy Swatch Pill, Multi-Shade Stack hoặc Showcard 3-Circle"
+   ],
+   "zones": [
+    {
+     "name": "Ảnh mẫu / sản phẩm tràn khung",
+     "layer": 0,
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "grid_cols": "full",
+     "content": "Ảnh chân dung / swatch full-bleed"
+    },
+    {
+     "name": "Logo LIPHIP",
+     "layer": 4,
+     "x": 0.111,
+     "y": 0.158,
+     "w": 0.163,
+     "h": 0.042,
+     "px": [
+      120,
+      304,
+      176,
+      80
+     ],
+     "grid_cols": "cột 1–2",
+     "content": "liphip__logo__white.svg / black.svg"
+    },
+    {
+     "name": "Cụm tiêu đề & Pill lõi",
+     "layer": 3,
+     "x": 0.111,
+     "y": 0.221,
+     "w": 0.711,
+     "h": 0.429,
+     "px": [
+      120,
+      424,
+      768,
+      824
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "Universal Title & Shade Safe Box"
+    }
+   ]
+  }
+ ],
+ "graphic_system": {
+  "dna": "Brand Master quản trị lớp nhận diện lõi (Logo cọ vẽ tay LIPHIP 6 nét, slogan 'My Looks, My Rules', hệ màu Berry Magenta #B83B63 + Than chì #1E1E1E cho Brand Intro/Showcard/Global Pop-up). Khi thiết kế cho từng dòng sản phẩm cụ thể, BẮT BUỘC mở đúng hồ sơ dòng để dùng chữ tiêu đề độc bản (3D Jelly Bubble / Hollow-Solid Matte / Curved Ice Serif / Calligraphic Ink Loop / Mixed Upright-Italic Sun Serif...), bảng màu và decor riêng của dòng đó — không áp đặt khuôn mẫu chung.",
+  "density": {
+   "9x16": "Tối đa 2–3 element sạch nét (1 khung vòm/sao ✦ hoặc 1 thanh mã màu viên thuốc + logo); giữ mọi chữ trong hộp an toàn x 120–888, y 424–1248.",
+   "4x5": "Tối đa 2–3 element phân cấp rõ (3 vòng tròn điểm nhấn Showcard hoặc biểu đồ 4 trục Light/Deep/Warm/Cool + pill mã màu).",
+   "1x1": "Ảnh sàn Shopee/Lazada: đặt lockup OFFICIAL STORE ở đỉnh (y 48), sản phẩm chiếm ≥ 70%, tối đa 1 tem BEST/HOT hoặc EVE VEGAN (chỉ Eyelash Serum).",
+   "16x9": "Bìa slide / YouTube: chia mảng Charcoal 40% × Portrait 60% hoặc thanh chạy đầu trang + tiêu đề ≤ 6 chữ; chừa góc dưới phải [1552,896,1920,1080]."
+  },
+  "layer_rules": [
+   "L0/L1 (Nền & Khung): ưu tiên nền trắng sạch, Blush Veil #FCEEF2, than chì #1E1E1E hoặc nền màu định danh riêng của từng dòng (tím Blur Pact, xanh Derma Lash, cam đào Sunscreen).",
+   "L2 (Sản phẩm & Swatch): ảnh Nukki thật có ánh phản chiếu rõ ràng, kết hợp vệt chất son/kem thật (texture smear) hoặc cận môi macro sắc nét.",
+   "L3/L4 (Typography, Badge & Logo): tiêu đề phân cấp rõ Serif + Sans, pill bo tròn gọn gàng, logo cọ LIPHIP luôn đứng thoáng không bị đè họa tiết."
+  ],
+  "surface_pairing": "Trên nền sáng/pastel (#FFFFFF, #FCEEF2, #EFE5F7, #E8F3FA): dùng logo & chữ chính #231F20 kết hợp điểm nhấn #B83B63 hoặc màu riêng của dòng (WCAG ≥ 4.5:1). Trên nền tối (#1E1E1E, #231F20, nền ảnh đậm): đảo hoàn toàn logo và chữ sang trắng #FFFFFF, chữ phụ dùng vàng champagne #E6DCC6 hoặc hồng sáng #F8DCE4.",
+  "recommended_combos": [
+   "Story / Reels 9:16: Chân dung mẫu + khung vòm Blush + 2 sao 4 cánh ✦ + pill mã màu Berry #B83B63 ở L3.",
+   "Feed 4:5: Ảnh sản phẩm/swatch + thanh chạy Charcoal ở đỉnh + 3 vòng tròn điểm nhấn Showcard ở đáy.",
+   "Ảnh chính TMĐT 1:1: Lockup QR | LIPHIP | OFFICIAL STORE ở đỉnh + Nukki sản phẩm + vệt chất son thật + pill tên màu."
+  ],
+  "forbidden": [
+   "KHÔNG gõ lại chữ LIPHIP bằng font brush/handwriting thông thường — luôn dùng SVG/WebP gốc từ liphip_logo_01.ai.",
+   "KHÔNG trộn nhầm bảng màu định danh giữa các dòng (vd không dùng tím Blur Powder Pact cho Derma Eyelash Serum hay đỏ Matte cho Tone Up Sunscreen).",
+   "KHÔNG gắn chứng nhận EVE VEGAN cho bất kỳ dòng nào khác ngoài Derma Long Active Eyelash Serum.",
+   "KHÔNG lặp lại các lỗi chính tả từ file in cũ của HQ (\"GLOSSSY\", \"Womes's Era\", \"Lipquid Eyeliner\", \"Bronge Gold\", hoặc dòng chữ \"lip tint\" lạc trong showcard Sunscreen/Lash Serum)."
+  ]
+ },
+ "templates": [
+  {
+   "id": "short_cover_arch_portrait_9x16",
+   "format": "9x16",
+   "html": "templates/short_cover_arch_portrait_9x16.html",
+   "uses": [
+    "liphip__logo__black.svg",
+    "liphip__sample__model_hero.webp"
+   ],
+   "note": "Bìa 9:16 dạng 01 — Khung vòm chân dung + Sao 4 cánh ✦ + My Looks, My Rules"
+  },
+  {
+   "id": "short_cover_glossy_swatch_9x16",
+   "format": "9x16",
+   "html": "templates/short_cover_glossy_swatch_9x16.html",
+   "uses": [
+    "liphip__logo__white.svg",
+    "liphip__sample__model_glossy.webp",
+    "liphip__sample__lip_macro.webp"
+   ],
+   "note": "Bìa 9:16 dạng 02 — Chân dung mẫu + Ô swatch môi cận cảnh + Pill mã màu Berry"
+  },
+  {
+   "id": "short_cover_shade_ladder_9x16",
+   "format": "9x16",
+   "html": "templates/short_cover_shade_ladder_9x16.html",
+   "uses": [
+    "liphip__logo__white.svg",
+    "liphip__sample__matte_lineup.webp"
+   ],
+   "note": "Bìa 9:16 dạng 03 — Bảng so sánh nhiều sắc độ xếp tầng (#L00–#L10 / #L21–#L29)"
+  },
+  {
+   "id": "short_cover_showcard_strip_9x16",
+   "format": "9x16",
+   "html": "templates/short_cover_showcard_strip_9x16.html",
+   "uses": [
+    "liphip__logo__white.svg",
+    "liphip__sample__glossy_stack.webp"
+   ],
+   "note": "Bìa 9:16 dạng 04 — Thanh chạy Charcoal LIPHIP + 3 vòng tròn điểm nhấn Showcard"
+  },
+  {
+   "id": "giveaway_announce_3x4",
+   "format": "3x4",
+   "html": "templates/giveaway_announce_3x4.html",
+   "uses": [
+    "liphip__logo__black.svg",
+    "liphip__sample__glossy_stack.webp"
+   ],
+   "note": "Bài phát động Giveaway SNS — Feed 3:4 chuẩn Visual-First (thể lệ để ở caption)"
+  },
+  {
+   "id": "giveaway_announce_9x16",
+   "format": "9x16",
+   "html": "templates/giveaway_announce_9x16.html",
+   "uses": [
+    "liphip__logo__white.svg",
+    "liphip__sample__model_glossy.webp"
+   ],
+   "note": "Bài phát động Giveaway SNS — Story / Reels 9:16 trong content box an toàn"
+  },
+  {
+   "id": "giveaway_winner_3x4",
+   "format": "3x4",
+   "html": "templates/giveaway_winner_3x4.html",
+   "uses": [
+    "liphip__logo__black.svg",
+    "liphip__sample__matte_lineup.webp"
+   ],
+   "note": "Công bố kết quả Giveaway SNS — Feed 3:4 đồng bộ visual với bài phát động"
+  },
+  {
+   "id": "giveaway_winner_9x16",
+   "format": "9x16",
+   "html": "templates/giveaway_winner_9x16.html",
+   "uses": [
+    "liphip__logo__white.svg",
+    "liphip__sample__glossy_stack.webp"
+   ],
+   "note": "Công bố kết quả Giveaway SNS — Story 9:16 hướng dẫn DM nhận quà trong 48h"
+  },
+  {
+   "id": "logo_1x1",
+   "format": "1x1",
+   "html": "templates/logo_1x1.html",
+   "uses": [
+    "liphip__logo__black.svg"
+   ],
+   "note": "Sơ đồ đặt logo chuẩn khổ 1:1 (trong vùng lưới profile 3:4)"
+  },
+  {
+   "id": "logo_4x5",
+   "format": "4x5",
+   "html": "templates/logo_4x5.html",
+   "uses": [
+    "liphip__logo__black.svg"
+   ],
+   "note": "Sơ đồ đặt logo chuẩn khổ Feed 4:5"
+  },
+  {
+   "id": "logo_3x4",
+   "format": "3x4",
+   "html": "templates/logo_3x4.html",
+   "uses": [
+    "liphip__logo__black.svg"
+   ],
+   "note": "Sơ đồ đặt logo chuẩn khổ Feed 3:4"
+  },
+  {
+   "id": "logo_9x16",
+   "format": "9x16",
+   "html": "templates/logo_9x16.html",
+   "uses": [
+    "liphip__logo__white.svg"
+   ],
+   "note": "Sơ đồ đặt logo chuẩn khổ Story / TikTok / Reels 9:16"
+  },
+  {
+   "id": "logo_16x9",
+   "format": "16x9",
+   "html": "templates/logo_16x9.html",
+   "uses": [
+    "liphip__logo__white.svg"
+   ],
+   "note": "Sơ đồ đặt logo chuẩn khổ 16:9 / YouTube (chừa góc dưới phải)"
+  },
+  {
+   "id": "logo_ecom_1x1",
+   "format": "1x1",
+   "html": "templates/logo_ecom_1x1.html",
+   "uses": [
+    "liphip__logo__lockup_official_store_black.svg"
+   ],
+   "note": "Sơ đồ lockup OFFICIAL STORE chuẩn sàn Shopee / Lazada 1:1"
+  },
+  {
+   "id": "type_specimen",
+   "format": "16x9",
+   "html": "templates/type_specimen.html",
+   "uses": [
+    "liphip__logo__white.svg"
+   ],
+   "note": "Bảng mẫu hệ chữ LIPHIP (SFU Baskerville + SVN-Gilroy + Be Vietnam Pro + Montserrat)"
+  }
+ ],
+ "refs": [
+  {
+   "file": "refs/liphip__ref__deck_cover_en.webp",
+   "shows": "Bìa Brand Intro EN: chia đôi Charcoal 40% × Chân dung mẫu 60% + Lockup trắng My Looks, My Rules"
+  },
+  {
+   "file": "refs/liphip__ref__deck_v8_cover.webp",
+   "shows": "Bìa Global Brand Intro v8 (261218): sắc Berry Magenta #B83B63 & 4 thẻ KPI (Qoo10 TOP10, Brand of the Year)"
+  },
+  {
+   "file": "refs/liphip__ref__deck_identity_spread.webp",
+   "shows": "Spread tuyên ngôn \"My Looks, My Rules | LIP & HIP · LIPHIP\""
+  },
+  {
+   "file": "refs/liphip__ref__deck_lineup_lip.webp",
+   "shows": "Slide nền tối LIP MAKE UP Line-up (running header bar Charcoal)"
+  },
+  {
+   "file": "refs/liphip__ref__deck_lineup_eye.webp",
+   "shows": "Slide nền tối EYE MAKE UP Line-up (4 dòng mắt & mày)"
+  },
+  {
+   "file": "refs/liphip__ref__deck_lineup_base.webp",
+   "shows": "Slide nền tối BASE / TONE-UP Line-up (Sunscreen, Blur Pact, Concealer)"
+  },
+  {
+   "file": "refs/liphip__ref__deck_v8_global_map.webp",
+   "shows": "Bản đồ phân phối toàn cầu 2019–2026 (Hàn, Nhật, VN, Malaysia, Mỹ FDA, Châu Âu CPNP)"
+  },
+  {
+   "file": "refs/liphip__ref__showcard_glossy.webp",
+   "shows": "Showcard chính thức chuẩn 50/50 & 3 vòng tròn điểm nhấn"
+  },
+  {
+   "file": "refs/liphip__ref__leaflet_front.webp",
+   "shows": "Mặt trước Leaflet: khung vòm chân dung + slogan cong My Looks, My Rules"
+  },
+  {
+   "file": "refs/liphip__ref__leaflet_back.webp",
+   "shows": "Mặt sau Leaflet: tuyên ngôn thương hiệu & 3 chai Glossy xếp chồng"
+  },
+  {
+   "file": "refs/liphip__ref__xbanner_lineup.webp",
+   "shows": "X-Banner chính thức: khung vòm + sao 4 cánh ✦ + thanh đen LIPHIP LINE-UP + tem BEST/HOT"
+  },
+  {
+   "file": "refs/liphip__ref__display_stand_all.webp",
+   "shows": "Hệ kệ trưng bày Ready-to-Display VMD toàn bộ sản phẩm LIPHIP"
+  },
+  {
+   "file": "refs/liphip__ref__deck_back_cover.webp",
+   "shows": "Bìa sau tối giản: khung vuông mảnh giữa trang + lockup trắng"
+  }
+ ],
+ "do": [
+  "Luôn dùng file vector SVG hoặc WebP alpha gốc từ liphip_logo_01.ai (đen #231F20 trên nền sáng, trắng #FFFFFF trên nền tối/ảnh đậm)",
+  "Giữ nguyên sự tương phản đặc trưng: Wordmark cọ vẽ tay LIPHIP + Editorial Serif (SFU Baskerville Book) + Sans hiện đại (Be Vietnam Pro / SVN-Gilroy)",
+  "Phân tách chuẩn xác thế giới màu của từng dòng sản phẩm theo bảng Showcard HQ (Berry #B83B63, Coral #F16A79, Ice Blue #8892B2, Lavender #A170B0, Derma Blue #70A1BB, Peach #D5776B, Clay #AD7C6B, Espresso #654136)",
+  "Giữ nguyên slogan tiếng Anh \"My Looks, My Rules\" và mã màu chuẩn catalog (#L00–#L10, #L21–#L29)",
+  "Tự động kiểm và sửa sạch các lỗi chính tả trên tài liệu HQ cũ (GLOSSSY → GLOSSY, Womes's Era → Women's Era, Lipquid → Liquid, Bronge Gold → Bronze Gold)"
+ ],
+ "dont": [
+  "KHÔNG gõ lại logo LIPHIP bằng bất kỳ font chữ nào hoặc làm biến dạng tỉ lệ 2.411:1",
+  "KHÔNG dịch slogan \"My Looks, My Rules\" hay tên shade gốc sang tiếng Việt làm tên chính",
+  "KHÔNG gắn huy hiệu EVE VEGAN lên các dòng chưa được chứng nhận (chỉ dùng cho Derma Long Active Eyelash Serum)",
+  "KHÔNG nhồi quá nhiều chữ lên bài SNS Giveaway hoặc vượt ngoài hộp an toàn 9:16 (x 120–888, y 424–1248)",
+  "KHÔNG sao chép các claim điều trị/y tế hay cam kết tuyệt đối thiếu lưu ý tùy cơ địa"
+ ],
+ "imagery": {
+  "lighting": "Ánh sáng studio high-key sáng trong, tôn độ căng bóng ẩm mượt trên môi/da và chi tiết phản sáng sắc nét trên vỏ sản phẩm.",
+  "model": "Mẫu nữ châu Á (Hàn Quốc / Việt Nam) phong cách K-GenZ tự tin, da sáng glowy, cầm sản phẩm sát mặt hoặc cận cảnh môi/mắt rõ kết cấu.",
+  "product": "Sản phẩm thật sạch nét đặt trên bục kiến trúc tối giản hoặc xếp chồng nghệ thuật kèm vệt chất son/kem thật (texture smear).",
+  "background": "Nền trắng sạch #FFFFFF, Blush Veil #FCEEF2, than chì #1E1E1E (cho slide/bìa tương phản) hoặc nền pastel theo từng dòng sản phẩm."
+ },
+ "copy_voice": "Trẻ trung, tự tin, sành điệu theo tinh thần Gen Z Hàn Quốc (\"My Looks, My Rules\" — tôn vinh cá tính riêng không theo khuôn mẫu). Headline ngắn gọn 1–2 dòng, giàu tính gợi cảm giác chất liệu (\"màng nước căng mọng\", \"lì mịn không lộ vân\", \"phẩy sợi 4 giây\"). Luôn viết HOA tên thương hiệu LIPHIP (VO tiếng Việt đọc \"Líp Híp\", tiếng Hàn 립힙); giữ tiếng Anh tên dòng, slogan và tên màu catalog.",
+ "resolved_decisions": [
+  {
+   "topic": "Kiến trúc Đa Vũ Trụ 10 dòng sản phẩm",
+   "decision": "Mỗi dòng sản phẩm LIPHIP mang một hệ chữ lettering, bảng màu và decor riêng (Glossy = 3D Jelly Pink; Matte = Editorial Black/Red; Plumper = Periwinkle Ice; Lash Serum = Clinical Derma-Blue EVE VEGAN; Blur Pact = Dreamy Lavender × Peach; Sunscreen = Sun-Kissed Apricot-Coral; Concealer = Sand × Stone 3-Pan). Không áp khuôn chung.",
+   "source": "Forensic audit 14 HQ Detail Pages"
+  },
+  {
+   "topic": "Ánh xạ Font gốc HQ (PSD/PDF) → Bộ Font Việt hóa chuẩn",
+   "decision": "Trích xuất trực tiếp từ Showcard PDF & 3 HQ PSD/PSB: Adobe Caslon Pro / Garamond → SFU Baskerville Book; Paperlogy-7Bold / GmarketSans → SVN-Gilroy; Pretendard / SDGothicNeo / BeVietnamPro → Be Vietnam Pro (đã được LIPHIP HQ dùng trực tiếp trên PSD Việt hóa); Montserrat-Bold → Montserrat.",
+   "source": "Showcard PDF + BPP 541MB PSD + TGS 661MB PSB"
+  },
+  {
+   "topic": "Chuẩn hóa tên màu & sửa lỗi chính tả HQ cũ",
+   "decision": "Sửa GLOSSSY → GLOSSY, Womes's Era → Women's Era, LIPQUID → LIQUID, Basic Collector → Basic Corrector; chốt tên chuẩn #00 Origin Nudy, #01 (Pink) Nudy Kiss, #05 Deep Kiss, #10 Cashmere Nudy (4.5g) và #L26–#L29 Melting Glossy.",
+   "source": "Cross-check liphip.co.kr · liphip.jp · Detail KO"
+  }
+ ],
+ "open": []
+}

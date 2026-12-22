@@ -1,0 +1,530 @@
+{
+ "schema": "kv-v2",
+ "brand": "LIPHIP",
+ "kind": "collection",
+ "id": "c_global_popup",
+ "name": "Global Pop-Up & Retail VMD",
+ "product_type": "hệ thống trưng bày quầy kệ, showcard, X-banner & sự kiện toàn cầu",
+ "use_when": "Thiết kế ấn phẩm offline/event, booth pop-up (MUSINSA, Tokyo, The Hyundai Seoul, SammiShop VN), X-banner, Showcard quầy kệ và tài liệu giới thiệu đối tác B2B.",
+ "aliases": [
+  "Global Pop-Up",
+  "Retail VMD",
+  "Showcard",
+  "X-Banner",
+  "Display Stand",
+  "MUSINSA Beauty",
+  "SammiShop",
+  "Shinsegae Duty Free",
+  "Incheon Duty Free",
+  "Miyashita Park",
+  "Cosmo Beauty",
+  "팝업스토어",
+  "진열대",
+  "쇼카드",
+  "무신사 뷰티",
+  "삼미샵",
+  "면세점"
+ ],
+ "applies_to_lines": [
+  "llmt",
+  "glt",
+  "lpg",
+  "mcc",
+  "bpp",
+  "gep",
+  "lel",
+  "ebt",
+  "els",
+  "tgs"
+ ],
+ "shades": [],
+ "story": "Hệ thống nhận diện trưng bày toàn cầu (Ready-to-Display) đã triển khai thực tế tại MUSINSA Beauty (Hongdae · Seongsu · Jeju), Shinsegae Duty Free Myeongdong 10F, Incheon Airport T1/T2, Mimiline, The Hyundai Seoul, Tokyo Shibuya Miyashita Park, SammiShop Việt Nam (mẫu Seung Thảo), SASA Malaysia, PROSTOR Ukraine (300+ cửa hàng) và Normal Châu Âu (14 quốc gia).",
+ "mood_keywords": [
+  "K-Beauty toàn cầu",
+  "Quầy kệ đồng bộ",
+  "Hồng Berry & Than chì",
+  "B2B sắc nét",
+  "Sẵn sàng trưng bày"
+ ],
+ "signature": [
+  "Ngôn ngữ Flagship Lookbook tối sang trên nền Than Chì #161415 viền nhấn Berry Magenta #B83B63 (đồng bộ với slide nền tối của Brand Intro EN & v8)",
+  "Lưới ảnh biên tập bất đối xứng trình diễn không gian thực tế tại MUSINSA Beauty Hongdae, Tokyo Pop-Up và SammiShop Việt Nam",
+  "Dải 4 thẻ KPI chân trang nền tối viền mảnh (14+ Countries · #1 Coupang · Qoo10 TOP 10 · 300+ Stores)"
+ ],
+ "sources": [
+  {
+   "file": "LIPHIP_BRAND_KIT/02_Brand_Introduction_&_Guideline/liphip_brand-intro-global-ko-261218-v8_01.pdf",
+   "what": "Chiến dịch & dữ liệu bán hàng chính thức từ HQ LIPHIP"
+  },
+  {
+   "file": "LIPHIP_BRAND_KIT/Product Descriptions & Displays",
+   "what": "Banner chiến dịch, phối lớp và quy chuẩn quầy kệ"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#161415",
+   "from": "Global Flagship Charcoal Canvas",
+   "use": "Than chì kiến trúc cao cấp làm nền cho bộ ảnh cửa hàng & Pop-Up"
+  },
+  {
+   "role": "nền",
+   "hex": "#0F0E0E",
+   "from": "Top Header Bar Obsidian",
+   "use": "Đen sâu cho thanh chạy ngang đỉnh + đường viền Berry 3px"
+  },
+  {
+   "role": "bề mặt",
+   "hex": "#221D1F",
+   "from": "KPI Stat Cards Dark Surface",
+   "use": "Than chì ánh rượu cho 4 thẻ thành tựu toàn cầu"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#B83B63",
+   "from": "Brand Master Berry Magenta",
+   "use": "Hồng Berry chữ ký cho vạch nhấn caption, chữ WORLDWIDE & dải footer"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#F16A79",
+   "from": "KPI Highlight Coral Pink",
+   "use": "Hồng san hô nổi bật cho các con số 14+ Countries / #1 Coupang / 300+ Stores"
+  },
+  {
+   "role": "chữ",
+   "hex": "#FFFFFF",
+   "from": "Primary White Architectural Ink",
+   "use": "Trắng tinh khiết cho chữ LIPHIP & tiêu đề ảnh cửa hàng"
+  },
+  {
+   "role": "chữ",
+   "hex": "#F3C2CF",
+   "from": "Italic Slogan Blush Tint",
+   "use": "Hồng phấn nhạt cho câu khẩu hiệu nghiêng My Looks, My Rules"
+  },
+  {
+   "role": "viền",
+   "hex": "#3C3035",
+   "from": "Dark Card Border Hairline",
+   "use": "Viền mảnh sắc nét giữ cấu trúc lưới trên nền tối"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Flagship Darkroom Charcoal",
+   "angle": 180,
+   "stops": [
+    [
+     "#0F0E0E",
+     0
+    ],
+    [
+     "#161415",
+     50
+    ],
+    [
+     "#221D1F",
+     100
+    ]
+   ],
+   "from": "c_global_popup B2B & VMD Lookbook"
+  },
+  {
+   "name": "Berry Magenta Spotlight",
+   "angle": 90,
+   "stops": [
+    [
+     "#B83B63",
+     0
+    ],
+    [
+     "#F16A79",
+     100
+    ]
+   ],
+   "from": "c_global_popup KPI & Campaign Banner"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề Editorial Serif (Eyebrow / Point)",
+   "font_original": "Adobe Caslon Pro / Cambria Italic",
+   "font_kit": "SFU Baskerville Book",
+   "font_kit_file": "fonts/SFUBaskervilleBookItalic.TTF; fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 46,
+   "tracking": 15,
+   "leading": 1.15,
+   "case": "title",
+   "color": "#B83B63",
+   "effects": "none",
+   "sample": "Point 01 · Global Pop-Up & Retail VMD"
+  },
+  {
+   "role": "Tiêu đề dòng Display Sans",
+   "font_original": "Paperlogy 7Bold / Gmarket Sans Bold",
+   "font_kit": "SVN-Gilroy Bold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold.otf; fonts/DFVN SVN-Gilroy SemiBold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 64,
+   "tracking": -20,
+   "leading": 1.08,
+   "case": "upper",
+   "color": "#231F20",
+   "effects": "none",
+   "sample": "GLOBAL POP-UP & VMD"
+  },
+  {
+   "role": "Headline tiếng Việt & tên màu",
+   "font_original": "Be Vietnam Pro Bold / Pretendard Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf; fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 48,
+   "tracking": -15,
+   "leading": 1.22,
+   "case": "sentence",
+   "color": "#B83B63",
+   "effects": "none",
+   "sample": "MUSINSA · Tokyo · Duty Free · SammiShop Vietnam"
+  },
+  {
+   "role": "Nội dung mô tả (Body)",
+   "font_original": "Pretendard Regular / Apple SD Gothic Neo",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf; fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": -10,
+   "leading": 1.42,
+   "case": "sentence",
+   "color": "#231F20",
+   "effects": "none",
+   "sample": "Hệ thống nhận diện trưng bày toàn cầu (Ready-to-Display) đã triển khai thực tế tại MUSINSA Beauty (Hongdae · S…"
+  },
+  {
+   "role": "Nhãn badge / Thông số EN",
+   "font_original": "Montserrat Bold / Medium",
+   "font_kit": "Montserrat Medium",
+   "font_kit_file": "fonts/Montserrat-Medium.ttf; fonts/Montserrat-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 24,
+   "tracking": 60,
+   "leading": 1.15,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "READY-TO-DISPLAY"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "c_global_popup_lockup",
+   "text": "GLOBAL POP-UP · LIPHIP WORLDWIDE",
+   "desc": "Tiêu đề kiến trúc flagship của chuỗi Pop-Up & VMD toàn cầu: thanh băng đen #1E1E1E giãn chữ lớn trên đỉnh + 'LIPHIP WORLDWIDE' nhấn Berry #B83B63 + dòng Italic Serif liệt kê các điểm đến toàn cầu.",
+   "asset": "assets/c_global_popup__lettering__title_dark.webp",
+   "svg": "assets/c_global_popup__lettering__title_dark.svg",
+   "svg_source": "bcpp_spec_vector",
+   "svg_note": "SVG Charcoal Architectural Flagship Bar từ Global Brand Intro v8",
+   "variants": [
+    "assets/c_global_popup__lettering__title_white.webp"
+   ],
+   "svg_variants": [
+    "assets/c_global_popup__lettering__title_white.svg"
+   ],
+   "font_original": "SVN-Gilroy Bold + SFU Baskerville Italic (Brand Intro v8)",
+   "recipe": "Băng đen #1E1E1E + chữ trắng/đen nhấn #B83B63 + phụ đề Italic Serif.",
+   "ai_prompt": "Sleek architectural K-beauty retail flagship title: matte charcoal bar 'GLOBAL POP-UP & RETAIL VMD', bold 'LIPHIP WORLDWIDE' with berry magenta accent, refined italic serif subtitle, transparent background.",
+   "when": "Bài PR phân phối toàn cầu, thông báo Pop-Up Store, hồ sơ đối tác B2B & VMD quầy kệ",
+   "dont": [
+    "KHÔNG dùng sticker kẹo ngọt làm giảm tầm vóc thương hiệu quốc tế 14+ quốc gia"
+   ],
+   "ink_tone": "dark",
+   "light_stage_asset": "assets/c_global_popup__lettering__title_dark.webp",
+   "dark_stage_asset": "assets/c_global_popup__lettering__title_white.webp"
+  }
+ ],
+ "elements": [
+  {
+   "id": "cglob_kpi_strip",
+   "name": "Thanh 4 Chỉ Số Thành Tựu Toàn Cầu (Global KPI Strip)",
+   "type": "chart",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/c_global_popup__element__kpi_strip.webp",
+   "desc": "Thanh 4 thẻ tối viền Berry Magenta nổi bật 4 cột mốc chính thức từ Brand Intro v8: 14+ Countries · #1 Coupang · Qoo10 TOP 10 · 300+ Stores.",
+   "spec": "Đặt ngang ở chân Feed 4:5, Slide B2B hoặc Banner tuyển đại lý.",
+   "when": "Truyền thông thương hiệu, hồ sơ đối tác B2B, bài PR Pop-Up",
+   "placement": "Mép dưới khung thiết kế",
+   "svg": "assets/c_global_popup__element__kpi_strip.svg"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "c_global_popup_feed_4x5",
+   "name": "Bố cục Feed 4:5 (Hero Sản phẩm & Nhãn điểm nhấn)",
+   "format": "4x5",
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "baseline": 8,
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ],
+    "formula": "48 + 12×60 + 11×24 + 48 = 1080 px"
+   },
+   "ref": "templates/feed_4x5.webp",
+   "rules": [
+    "Kế thừa trực tiếp từ dòng gốc (llmt, glt, lpg); giữ bảng màu chiến dịch #B83B63 / #F5EFF2",
+    "Đặt cụm tiêu đề chiến dịch + logo LIPHIP thoáng gọn, không che sản phẩm hay ảnh swatch"
+   ],
+   "zones": [
+    {
+     "name": "Thanh Đỉnh Than Chì Viền Berry Magenta",
+     "layer": 4,
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.05,
+     "px": [
+      0,
+      0,
+      1080,
+      68
+     ],
+     "grid_cols": "full",
+     "content": "#0F0E0E + border-bottom 3px #B83B63"
+    },
+    {
+     "name": "Tiêu Đề LIPHIP WORLDWIDE",
+     "layer": 3,
+     "x": 0.074,
+     "y": 0.065,
+     "w": 0.852,
+     "h": 0.193,
+     "px": [
+      80,
+      88,
+      920,
+      260
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "c_global_popup__lettering__title_white.webp"
+    },
+    {
+     "name": "Lưới Ảnh Flagship (MUSINSA Hongdae × Tokyo × SammiShop)",
+     "layer": 2,
+     "x": 0.044,
+     "y": 0.271,
+     "w": 0.911,
+     "h": 0.578,
+     "px": [
+      48,
+      366,
+      984,
+      780
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "Canh phải lấy trọn ảnh cửa hàng thật, 0 cắt chữ"
+    },
+    {
+     "name": "4 Thẻ Chỉ Số KPI Toàn Cầu",
+     "layer": 3,
+     "x": 0.044,
+     "y": 0.889,
+     "w": 0.911,
+     "h": 0.086,
+     "px": [
+      48,
+      1200,
+      984,
+      116
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "14+ Countries · #1 Coupang · Qoo10 TOP 10 · 300+ Stores"
+    }
+   ]
+  },
+  {
+   "id": "c_global_popup_story_9x16",
+   "name": "Bố cục Story / Reels 9:16 (An toàn TikTok & IG)",
+   "format": "9x16",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "baseline": 8,
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ],
+    "formula": "120 + 6×108 + 5×24 + 192 = 1080 px"
+   },
+   "ref": "templates/story_9x16.webp",
+   "rules": [
+    "Giữ toàn bộ tiêu đề chiến dịch, logo và hình ảnh chủ lực trong hộp an toàn x 120–888, y 288–1248"
+   ],
+   "zones": [
+    {
+     "name": "Header Viền Berry & LIPHIP WORLDWIDE",
+     "layer": 3,
+     "x": 0.089,
+     "y": 0.148,
+     "w": 0.822,
+     "h": 0.177,
+     "px": [
+      96,
+      284,
+      888,
+      340
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "c_global_popup__lettering__title_white.webp"
+    },
+    {
+     "name": "Lưới 3 Điểm Bán Flagship (Hongdae · Tokyo · SammiShop)",
+     "layer": 2,
+     "x": 0.089,
+     "y": 0.336,
+     "w": 0.822,
+     "h": 0.432,
+     "px": [
+      96,
+      646,
+      888,
+      830
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "1 ảnh ngang lớn + 2 ảnh nhỏ dưới"
+    },
+    {
+     "name": "Thanh Footer Berry Magenta 14+ Countries",
+     "layer": 4,
+     "x": 0.089,
+     "y": 0.78,
+     "w": 0.822,
+     "h": 0.043,
+     "px": [
+      96,
+      1498,
+      888,
+      82
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "MUSINSA · OLIVE YOUNG · SAMMISHOP · NORMAL EU"
+    }
+   ]
+  }
+ ],
+ "graphic_system": {
+  "dna": "Charcoal Architectural Flagship: nền tối #161415 + đường kẻ nhấn Berry #B83B63, lưới ảnh bất đối xứng điểm bán toàn cầu và dải 4 thẻ KPI minh bạch.",
+  "density": {
+   "9x16": "Tối đa 2–3 element; giữ sạch hộp an toàn x 120–888, y 424–1248.",
+   "4x5": "Ưu tiên hình ảnh bộ sản phẩm/swatch trực quan kết hợp 1 nhãn chiến dịch rõ nét."
+  },
+  "layer_rules": [
+   "L0/L1: Nền chiến dịch #F5EFF2 hoặc ảnh không gian thật.",
+   "L2–L4: Giữ cấu trúc chữ & logo đồng bộ Brand Master LIPHIP."
+  ],
+  "surface_pairing": "Nền sáng #F5EFF2 đi cùng chữ #231F20 & nhấn #B83B63; trên nền ảnh tối đảo logo sang #FFFFFF.",
+  "recommended_combos": [
+   "Feed 4:5: Visual chiến dịch Global Pop-Up & Retail VMD + nhãn READY-TO-DISPLAY."
+  ],
+  "forbidden": [
+   "KHÔNG tách rời khỏi hệ nhận diện gốc của các dòng sản phẩm áp dụng."
+  ]
+ },
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "c_global_popup__lettering__title_dark.svg"
+   ],
+   "note": "Mẫu Feed 4:5 bám lưới 12 cột 8 px, sẵn sàng thay ảnh & mã màu"
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "c_global_popup__lettering__title_white.svg"
+   ],
+   "note": "Mẫu Story / Reels 9:16 bám hộp an toàn x 120–888, y 288–1248"
+  }
+ ],
+ "refs": [
+  {
+   "file": "refs/c_global_popup__ref__musinsa_hongdae.webp",
+   "shows": "Brand Intro v8 p06 — Quầy trưng bày MUSINSA Beauty Hongdae Flagship"
+  },
+  {
+   "file": "refs/c_global_popup__ref__sammishop_vn.webp",
+   "shows": "Brand Intro v8 p14 — Hệ thống SammiShop Việt Nam & mẫu Seung Thảo"
+  },
+  {
+   "file": "refs/c_global_popup__ref__tokyo_popup.webp",
+   "shows": "Brand Intro v8 p22 — MUSINSA × LIPHIP Tokyo Pop-Up Store"
+  },
+  {
+   "file": "refs/c_global_popup__ref__vmd_counters.webp",
+   "shows": "Brand Intro v8 p30 — 3 mẫu kệ trưng bày quầy W420×D205×H135mm"
+  },
+  {
+   "file": "refs/c_global_popup__ref__paper_stand.webp",
+   "shows": "Kệ giấy trưng bày Ready-to-Display đầy đủ 10 dòng sản phẩm"
+  }
+ ],
+ "do": [
+  "Đọc trước LINE.md của các dòng gốc (llmt, glt, lpg, mcc) rồi áp dụng lớp nhấn chiến dịch từ hồ sơ này",
+  "Giữ đồng bộ bảng màu chiến dịch #B83B63 / #F5EFF2 và logo vector LIPHIP gốc"
+ ],
+ "dont": [
+  "KHÔNG dùng thông tin GWP, giá hoặc thời gian pop-up cũ cho bài evergreen hiện tại",
+  "KHÔNG trộn nhầm màu sắc hay sản phẩm ngoài danh sách áp dụng của chiến dịch"
+ ],
+ "imagery": {
+  "lighting": "Ánh sáng studio sạch sáng đồng nhất với các dòng sản phẩm gốc trong bộ sưu tập.",
+  "composition": "Tập trung bố cục nhóm sản phẩm / phối lớp rõ mạch câu chuyện chiến dịch."
+ },
+ "copy_voice": "Đồng bộ giọng văn trẻ trung, tự tin 'My Looks, My Rules' của LIPHIP, nhấn mạnh giá trị cốt lõi của chiến dịch Global Pop-Up & Retail VMD.",
+ "resolved_decisions": [
+  {
+   "topic": "Khung ảnh cửa hàng không cắt chữ slide gốc",
+   "decision": "Các khung ảnh MUSINSA Hongdae, Tokyo Pop-Up và SammiShop canh `object-position: right center` để lấy trọn ảnh cửa hàng thật ở nửa phải slide PDF.",
+   "source": "Brand Intro Global v8 p06, p12, p13"
+  }
+ ],
+ "open": [],
+ "shades_note": "Bộ quy chuẩn nhận diện trưng bày toàn cầu (Ready-to-Display VMD & Global Pop-Up) tại MUSINSA Beauty Hongdae/Seongsu, Tokyo Pop-Up, Olive Young Global, SammiShop Việt Nam và Normal Châu Âu (14+ quốc gia)."
+}

@@ -82,6 +82,7 @@
       searchAllBrands: (q: string) => ({
         hince: findUnit(q, allIndexes.hince, 'hince'),
         bbia: findUnit(q, allIndexes.bbia, 'bbia'),
+        liphip: findUnit(q, allIndexes.liphip, 'liphip'),
       }),
       getBrief: async (unitId: string, formatKey = '9x16', langOverride?: LangCode) => {
         const useLang = langOverride || i18n.lang;

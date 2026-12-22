@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" fill="none">
+  <rect x="12" y="14" width="154" height="52" rx="26" fill="#FFFFFF" stroke="#B83B63" stroke-width="2.5"/>
+  <rect x="18" y="20" width="142" height="40" rx="20" fill="#B83B63"/>
+  <text x="89" y="47" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-weight="800" font-size="22" letter-spacing="2" fill="#FFFFFF">BEST</text>
+  <rect x="194" y="14" width="154" height="52" rx="26" fill="#FFFFFF" stroke="#D48A3B" stroke-width="2.5"/>
+  <rect x="200" y="20" width="142" height="40" rx="20" fill="#D48A3B"/>
+  <text x="271" y="47" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-weight="800" font-size="22" letter-spacing="2" fill="#FFFFFF">HOT</text>
+</svg>

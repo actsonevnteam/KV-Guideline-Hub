@@ -1,0 +1,1096 @@
+{
+ "schema": "kv-v2",
+ "brand": "LIPHIP",
+ "kind": "line",
+ "id": "glt",
+ "name": "LIPHIP Glossy Lip Tint",
+ "product_type": "son tint bóng căng mọng (glossy lip tint, 5g / 3g)",
+ "catalog": "LIPHIP/glt",
+ "use_when": "Thiết kế ảnh/video cho LIPHIP Glossy Lip Tint (9 màu #L21–#L29, chai viên nang bóng biểu tượng); khi thiết kế riêng đợt màu mới L26–L29 đọc thêm c_glossy_new_2629.",
+ "aliases": [
+  "Glossy Lip Tint",
+  "Glossy Tint",
+  "Bling-UP Glossy",
+  "son bóng LIPHIP",
+  "son tint bóng LIPHIP",
+  "글로시 립 틴트",
+  "글로시 틴트",
+  "물막 틴트",
+  "GLT",
+  "L21 Pink Jisu",
+  "L22 Remarried Empress",
+  "L23 Womens Era",
+  "L23 Women's Era",
+  "L24 Instagram Goddess",
+  "L25 You Look Lovely",
+  "L26 Nude Peach",
+  "L27 Fig Compote",
+  "L28 Jujube Melting",
+  "L29 Nude Mauve",
+  "핑크지수",
+  "재혼황후",
+  "여성시대",
+  "인스타여신",
+  "예쁨있지",
+  "누드피치",
+  "픽콤포트",
+  "주주베멜팅",
+  "누드모브"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "L21",
+   "name": "Pink Jisu",
+   "hex": "#FA8969",
+   "tone": "Warm",
+   "finish": "Water-Film Gloss",
+   "vn_chart": "Đào san hô trong trẻo ngọt ngào, sáng bừng làn da châu Á.",
+   "hex_from": "GLT Nukki & Lip Swatch #L21"
+  },
+  {
+   "code": "L22",
+   "name": "Remarried Empress",
+   "hex": "#CD0014",
+   "tone": "Warm",
+   "finish": "Water-Film Gloss",
+   "vn_chart": "Đỏ táo chín rực rỡ quyền lực, nổi bật và cực kỳ tôn răng.",
+   "hex_from": "GLT Nukki & Lip Swatch #L22"
+  },
+  {
+   "code": "L23",
+   "name": "Women's Era",
+   "hex": "#BE0023",
+   "tone": "Cool",
+   "finish": "Water-Film Gloss",
+   "vn_chart": "Đỏ cherry ánh lạnh sắc sảo, tạo hiệu ứng căng mọng quyến rũ.",
+   "hex_from": "GLT Nukki & Lip Swatch #L23"
+  },
+  {
+   "code": "L24",
+   "name": "Instagram Goddess",
+   "hex": "#E43F4C",
+   "tone": "Cool",
+   "finish": "Water-Film Gloss",
+   "vn_chart": "Đỏ hồng dâu BEST SELLER — cân bằng hoàn hảo giữa ngọt ngào và nổi bật.",
+   "hex_from": "GLT Nukki & Lip Swatch #L24"
+  },
+  {
+   "code": "L25",
+   "name": "You Look Lovely",
+   "hex": "#DA413A",
+   "tone": "Warm",
+   "finish": "Water-Film Gloss",
+   "vn_chart": "Đỏ cam cà chua ấm áp, tươi tắn năng động chuẩn Gen Z.",
+   "hex_from": "GLT Nukki & Lip Swatch #L25"
+  },
+  {
+   "code": "L26",
+   "name": "Nude Peach",
+   "hex": "#C9533D",
+   "tone": "Warm",
+   "finish": "Melting Gloss",
+   "vn_chart": "Đào đất trầm ấm MLBB — thuộc bộ tứ BEST Nudy & đợt Melting mới.",
+   "hex_from": "GLT Nukki & Lip Swatch #L26"
+  },
+  {
+   "code": "L27",
+   "name": "Fig Compote",
+   "hex": "#CC6269",
+   "tone": "Neutral",
+   "finish": "Melting Gloss",
+   "vn_chart": "Hồng quả sung chín dịu ngọt, thanh lịch dùng đẹp mọi ngày.",
+   "hex_from": "GLT Renewal Detail & Swatch #L27"
+  },
+  {
+   "code": "L28",
+   "name": "Jujube Melting",
+   "hex": "#D45A5C",
+   "tone": "Warm",
+   "finish": "Melting Gloss",
+   "vn_chart": "Đỏ táo tàu tan chảy ánh ấm, căng bóng chiều sâu sang trọng.",
+   "hex_from": "GLT Renewal Detail & Swatch #L28"
+  },
+  {
+   "code": "L29",
+   "name": "Nude Mauve",
+   "hex": "#C75F6C",
+   "tone": "Cool",
+   "finish": "Melting Gloss",
+   "vn_chart": "Hồng tím mauve khói nhẹ chuẩn cool-tone hiện đại.",
+   "hex_from": "GLT Renewal Detail & Swatch #L29"
+  }
+ ],
+ "story": "Dòng son tint bóng bán chạy nhất (steady seller) của LIPHIP với thiết kế chai viên nang tròn bóng 29×29×73 mm mang tính biểu tượng. Công thức Melting Water-Gloss tạo hiệu ứng màng nước căng mọng như pha lê, bền màu tới 12 giờ, không dính bết và hạn chế đọng vệt trắng lòng môi. Gồm 9 sắc độ cá tính từ #L21 Pink Jisu tới đợt màu mới #L27–#L29.",
+ "mood_keywords": [
+  "Y2K 3D Balloon Jelly",
+  "Trái tim airbrush hồng",
+  "Vòng quỹ đạo sao lấp lánh",
+  "Màng nước pha lê 12H",
+  "Viên nang bóng kẹo ngọt",
+  "Dải băng đỏ ticker tape"
+ ],
+ "signature": [
+  "Logotype 3D phồng bóng kiểu bóng bay/kẹo dẻo 'GLOSSY TINT' & 'LIPHIP GLOSSY TINT' (uốn cong vòm): màu hồng dâu chuyển sắc #FF9FB8→#D92954 có highlight trắng specular, vòng quỹ đạo trắng (orbital swoosh) bao quanh cùng sao 4 cánh & 8 cánh phát sáng",
+  "Trái tim 3D airbrush hồng viền trắng blur mềm đặt nghiêng đối xứng 2 góc ảnh mẫu và cụm 4 trái tim hồng đặc 'Point 01–04'",
+  "Nút pill 3D đỏ bóng 'NEW' đặt trên đỉnh chữ vòm, kết hợp dải ruy-băng đỏ chạy ngang lặp chữ 'GLOSSY TINT ✦ GLOSSY TINT'",
+  "Chai viên nang tròn bóng 29×29×73 mm đồng màu sắc son, thân in chữ LIPHIP trắng + biểu đồ màu 4 trục Light/Deep/Warm/Cool trong khung bo 2 góc chéo (0 40px 0 40px)",
+  "Vòng Venn 3 hình tròn viền trắng 'MOISTURE + GLOSSY + SOFT' trên nền macro son đỏ bóng & bảng so sánh bằng hàng trái tim ♥♥♥♥♥",
+  "Tên shade đậm văn hóa đại chúng Hàn (#L21 Pink Jisu → #L29 Nude Mauve) — luôn sửa lỗi chính tả HQ cũ 'GLOSSSY' → 'GLOSSY' và 'Womes's Era' → 'Women's Era'"
+ ],
+ "sources": [
+  {
+   "file": "LIPHIP_BRAND_KIT/LIPHIP Glossy Lip Tint/",
+   "what": "Kho asset HQ chính thức (Concept Shot, Description, Nukki, SKU, Swatch)"
+  },
+  {
+   "file": "LIPHIP_BRAND_KIT/02_Brand_Introduction_&_Guideline/liphip_brand-intro-global-ko-261218-v8_01.pdf",
+   "what": "Thông số SKU, mã JAN, doanh số & vị thế phân phối toàn cầu"
+  },
+  {
+   "file": "LIPHIP_BRAND_KIT/05_Print_Collateral/liphip_print-showcard-260929_01.pdf",
+   "what": "Mã màu định danh dòng & 3 điểm nhấn Showcard chính thức"
+  },
+  {
+   "file": "OFFICIAL_WEB/liphip.co.kr · liphip.jp · liphip.vn",
+   "what": "Đối chiếu bảng màu & tên gọi chính thức đa quốc gia"
+  }
+ ],
+ "palette": [
+  {
+   "role": "màu nhấn",
+   "hex": "#FA5879",
+   "from": "GLT Detail KO Hero 3D Bubble Body",
+   "use": "Hồng dâu bóng bay chủ đạo cho chữ 3D GLOSSY TINT & trái tim Point"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D92954",
+   "from": "GLT 3D Lettering Shadow & Deep Bevel",
+   "use": "Hồng đỏ sâu tạo khối nổi 3D và đổ bóng cho logotype bóng bay"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#FF9FB8",
+   "from": "GLT 3D Specular Top Gradient",
+   "use": "Hồng phấn kẹo đỉnh gradient tạo cảm giác căng phồng mềm mịn"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D7233B",
+   "from": "GLT Red Ticker Strip & 3D NEW Pill",
+   "use": "Đỏ mọng cho dải ruy-băng chạy chữ đáy trang, nút 3D NEW & nền Venn"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFE2EC",
+   "from": "GLT Hero Y2K Blush Cloud Backdrop",
+   "use": "Nền hồng kẹo Y2K mờ ảo quanh chân dung mẫu & trái tim airbrush"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFF5F8",
+   "from": "GLT Color Chart 4-Axis & Check Point BG",
+   "use": "Nền hồng sữa tinh khiết cho biểu đồ 4 trục bo góc chéo"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFD5E4",
+   "from": "GLT Bottom Gradient Blush Glow",
+   "use": "Hồng phấn đậm hơn ở chân gradient ôm dàn chai viên nang"
+  },
+  {
+   "role": "nền",
+   "hex": "#F6D0B1",
+   "from": "GLT Brand Intro Sunset Peach Gradient",
+   "use": "Đào hoàng hôn đặc trưng của khung ảnh 3 chai xếp chồng ngang"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#FFFFFF",
+   "from": "GLT Orbital Ring, Sparkles & Shade Pill",
+   "use": "Trắng tinh khiết cho vòng quỹ đạo, sao 4/8 cánh và thẻ tên shade"
+  },
+  {
+   "role": "viền",
+   "hex": "#FA88A3",
+   "from": "GLT Diagonal Frame & Card Border",
+   "use": "Viền hồng kẹo 1.5–2.5px cho khung vát góc 0 40px 0 40px & thẻ swatch"
+  },
+  {
+   "role": "chữ",
+   "hex": "#2B1B20",
+   "from": "GLT Detail Body Ink",
+   "use": "Nâu đen ấm sắc nét cho nội dung mô tả & chú thích trên nền hồng"
+  },
+  {
+   "role": "chữ",
+   "hex": "#5E424B",
+   "from": "GLT Secondary Captions",
+   "use": "Xám rượu dịu mắt cho mô tả phụ & thông số dung tích 5g"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Y2K Jelly Balloon 3D",
+   "angle": 180,
+   "stops": [
+    [
+     "#FF9FB8",
+     0
+    ],
+    [
+     "#FF678C",
+     42
+    ],
+    [
+     "#D92954",
+     100
+    ]
+   ],
+   "from": "GLT Detail KO Hero 3D Lettering"
+  },
+  {
+   "name": "Dreamy Candy Blush Backdrop",
+   "angle": 180,
+   "stops": [
+    [
+     "#FFE2EC",
+     0
+    ],
+    [
+     "#FFF5F8",
+     55
+    ],
+    [
+     "#FFD5E4",
+     100
+    ]
+   ],
+   "from": "GLT Detail KO Full Page Stage"
+  },
+  {
+   "name": "Sunset Capsule Stack",
+   "angle": 135,
+   "stops": [
+    [
+     "#F6D0B1",
+     0
+    ],
+    [
+     "#F899A2",
+     52
+    ],
+    [
+     "#FA5879",
+     100
+    ]
+   ],
+   "from": "EN Brand Intro p14 Stacked Capsules"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Logotype 3D Balloon (GLOSSY TINT)",
+   "font_original": "Custom 3D Inflated Rounded Display + Orbital Ring",
+   "font_kit": "SVN-Gilroy Bold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 122,
+   "tracking": 30,
+   "leading": 0.92,
+   "case": "upper",
+   "color": "#FA5879",
+   "effects": "3D inflated bevel + specular white highlight + white orbital ring + sparkles (ưu tiên dùng SVG/WebP gốc)",
+   "sample": "GLOSSY TINT",
+   "from": "GLT Detail KO Hero Top"
+  },
+  {
+   "role": "Chữ Vòm 3D Kèm Nút NEW",
+   "font_original": "Custom 3D Arched Rounded Lettering",
+   "font_kit": "SVN-Gilroy Bold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 82,
+   "tracking": 25,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#F2436B",
+   "effects": "uốn cong vòm đặt dưới nút 3D đỏ bóng NEW",
+   "sample": "LIPHIP GLOSSY TINT",
+   "from": "GLT Detail EN/KO Reveal"
+  },
+  {
+   "role": "Nhãn Point Nghiêng Trong Trái Tim / Oval",
+   "font_original": "Adobe Caslon Pro Italic / Editorial Serif",
+   "font_kit": "SFU Baskerville Book Italic",
+   "font_kit_file": "fonts/SFUBaskervilleBookItalic.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": 15,
+   "leading": 1.05,
+   "case": "title",
+   "color": "#FA5879",
+   "effects": "nghiêng mềm trong trái tim hồng hoặc elip mảnh 1.5px",
+   "sample": "Point 01 · Crystal Water-Gloss",
+   "from": "GLT Detail KO Point 01–04"
+  },
+  {
+   "role": "Headline Tiếng Việt & Tên Màu",
+   "font_original": "Paperlogy-7Bold / Pretendard Bold",
+   "font_kit": "Be Vietnam Pro ExtraBold",
+   "font_kit_file": "fonts/BeVietnamPro-ExtraBold.ttf; fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 46,
+   "tracking": -20,
+   "leading": 1.16,
+   "case": "sentence",
+   "color": "#2B1B20",
+   "effects": "nhấn mã màu #FA5879 hoặc #D7233B",
+   "sample": "#L24 Instagram Goddess · Màng nước pha lê 12H",
+   "from": "GLT Detail & Showcard p01"
+  },
+  {
+   "role": "Dải Ticker Tape Đỏ Chạy Ngang",
+   "font_original": "GmarketSansBold / SVN-Gilroy Bold CAPS",
+   "font_kit": "SVN-Gilroy Bold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": 160,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#D7233B",
+   "effects": "chữ trắng lặp ngăn cách bằng sao ✦ trên băng đỏ #D7233B",
+   "sample": "GLOSSY TINT ✦ MELTING WATER GLOW ✦ 9 SHADES",
+   "from": "GLT Detail KO Section Dividers"
+  },
+  {
+   "role": "Body Copy & Mô tả Shade",
+   "font_original": "Pretendard Regular / Medium",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf; fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 24,
+   "tracking": -10,
+   "leading": 1.44,
+   "case": "sentence",
+   "color": "#5E424B",
+   "effects": "none",
+   "sample": "Công thức Melting Water-Gloss tạo màng nước bóng gương không dính bết.",
+   "from": "GLT Detail KO/EN Copy"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "glt_3d_jelly_bubble",
+   "text": "GLOSSY TINT (3D Balloon Jelly)",
+   "desc": "Logotype Y2K 3D bong bóng hồng căng mọng tạo từ nét bo tròn căng phồng kèm phản quang specular trắng, vòng quỹ đạo mảnh và sao 4/8 cánh chuẩn HQ Detail Page.",
+   "asset": "assets/glt__lettering__title_dark.webp",
+   "svg": "assets/glt__lettering__title_dark.svg",
+   "svg_source": "bcpp_spec_vector",
+   "svg_note": "SVG hiệu ứng 3D Specular Lighting + Orbital Ring khớp chuẩn Detail Page HQ",
+   "variants": [
+    "assets/glt__lettering__title_white.webp"
+   ],
+   "svg_variants": [
+    "assets/glt__lettering__title_white.svg"
+   ],
+   "font_original": "Custom 3D Inflated Rounded Display (Glossy Detail HQ)",
+   "recipe": "Dùng trực tiếp file WebP/SVG 3D này. Khi dựng tay trong Photoshop/Illustrator: font rounded bold, Gradient #FF9FB8→#D92954, Inner Bevel Smooth + Specular white highlights phía mép trên + nét vòng orbital trắng 5px + sao 4 & 8 cánh.",
+   "ai_prompt": "Y2K K-beauty 3D inflated glossy pink balloon jelly lettering 'GLOSSY TINT' in two lines, glossy specular white highlights, swooshing white orbital ring around text, 4-point and 8-point white sparkles, transparent background.",
+   "when": "Hero Feed 4:5, Cover 9:16, đầu trang Detail Page, banner ra mắt sắc mới Glossy",
+   "dont": [
+    "KHÔNG thay bằng chữ phẳng đen cứng nhắc làm mất chất Y2K Jelly Gloss",
+    "KHÔNG bỏ vòng quỹ đạo trắng hay các điểm sáng specular",
+    "KHÔNG lặp lỗi chính tả cũ 'GLOSSSY' (3 chữ S)"
+   ],
+   "ink_tone": "color",
+   "light_stage_asset": "assets/glt__lettering__title_dark.webp",
+   "dark_stage_asset": "assets/glt__lettering__title_white.webp",
+   "source_font": "Plump Rounded 3D Glossy Balloon Lettering + Orbital Halo (GLT Detail HQ)"
+  },
+  {
+   "id": "glt_arched_new",
+   "text": "NEW · LIPHIP GLOSSY TINT",
+   "desc": "Cụm chữ 3D phồng hồng uốn cong hình vòm 2 tầng dưới nút 3D đỏ bóng 'NEW' — dùng cho phần mở màn giới thiệu dàn chai viên nang xếp hàng.",
+   "asset": "assets/glt__lettering__arched_new.webp",
+   "svg": "assets/glt__lettering__arched_new.svg",
+   "svg_source": "bcpp_spec_vector",
+   "svg_note": "SVG 3D uốn vòm kèm nút 3D NEW",
+   "variants": [],
+   "svg_variants": [],
+   "font_original": "Custom 3D Arched Rounded Lettering + 3D Pill",
+   "recipe": "Đặt nút pill 3D 'NEW' chính giữa trên 2 dòng chữ vòm 'LIPHIP' / 'GLOSSY TINT', đặt ngay phía trên dàn chai viên nang bóng.",
+   "ai_prompt": "Arched 3D glossy pink jelly text 'LIPHIP GLOSSY TINT' beneath a glossy red-pink 3D pill badge reading 'NEW', K-beauty detail page hero typography, transparent background.",
+   "when": "Story 9:16, banner dàn sản phẩm 6–9 màu, ra mắt màu mới L26–L29",
+   "dont": [
+    "KHÔNG làm phẳng nút NEW thành hộp vuông thô"
+   ],
+   "ink_tone": "color",
+   "light_stage_asset": "assets/glt__lettering__arched_new.webp",
+   "dark_stage_asset": "assets/glt__lettering__arched_new.webp"
+  }
+ ],
+ "elements": [
+  {
+   "id": "glt_color_chart_4axis",
+   "name": "Biểu Đồ 4 Trục Màu Bo Góc Chéo (#L21–#L29)",
+   "type": "chart",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/glt__element__color_chart_4axis.webp",
+   "desc": "Biểu đồ định vị trọn bộ 9 màu Glossy Lip Tint theo 4 trục Light / Deep / Warm / Cool đặt trong khung bo 2 góc chéo (0 40px 0 40px) đặc trưng của Detail Page HQ.",
+   "spec": "Dùng trên nền hồng sữa #FFF5F8, chấm tròn đúng HEX từng sắc son.",
+   "when": "Slide chọn màu 1:1, Carousel so sánh 9 màu, ảnh sàn TMĐT",
+   "placement": "Chính giữa thẻ 1:1 hoặc slide bảng màu",
+   "svg": "assets/glt__element__color_chart_4axis.svg"
+  },
+  {
+   "id": "glt_airbrush_heart",
+   "name": "Trái tim 3D Airbrush hồng viền sáng",
+   "type": "sticker",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/glt__element__airbrush_heart.webp",
+   "svg": "assets/glt__element__airbrush_heart.svg",
+   "desc": "Trái tim 3D hồng dâu tâm đậm nhạt dần ra viền trắng blur mềm đặc trưng của trang Detail Page Glossy Lip Tint.",
+   "spec": "Xoay nghiêng -16° (góc trái) hoặc +14° (góc phải), đặt ở lớp L3 ôm viền chữ 3D GLOSSY TINT.",
+   "when": "Hero ảnh mẫu, Make Up Look, Cover Reels/Story Glossy",
+   "placement": "Hai góc chéo đối xứng quanh mẫu & tiêu đề 3D"
+  },
+  {
+   "id": "glt_badge_new_3d",
+   "name": "Nút Pill 3D bóng 'NEW'",
+   "type": "badge",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/glt__element__badge_new_3d.webp",
+   "svg": "assets/glt__element__badge_new_3d.svg",
+   "desc": "Viên thuốc đỏ hồng bóng 3D có vệt sáng trắng phản chiếu đỉnh, chữ NEW trắng đậm.",
+   "spec": "Đặt canh giữa phía trên cụm chữ vòm LIPHIP GLOSSY TINT hoặc góc phải trên Feed.",
+   "when": "Mở bán / ra mắt màu mới / giới thiệu dòng",
+   "placement": "Canh giữa đỉnh hoặc góc phải trên"
+  },
+  {
+   "id": "glt_point_hearts",
+   "name": "Cụm 4 Trái Tim 'Point 01–04'",
+   "type": "badge",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/glt__element__point_hearts.webp",
+   "svg": "assets/glt__element__point_hearts.svg",
+   "desc": "4 trái tim hồng dâu #FA5F82 chứa chữ 'Point' nghiêng và số 01–04 trắng, dùng tóm tắt 4 ưu điểm màng nước bóng.",
+   "spec": "Xếp hàng ngang 4 cột dưới ảnh mẫu & dàn chai viên nang.",
+   "when": "Tổng hợp 4 điểm nổi bật trên Story/Detail/Carousel",
+   "placement": "Hàng ngang 4 cột ngay dưới ảnh sản phẩm"
+  },
+  {
+   "id": "glt_ticker_strip",
+   "name": "Dải ruy-băng đỏ Ticker Tape 'GLOSSY TINT'",
+   "type": "divider",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/glt__element__ticker_strip.webp",
+   "svg": "assets/glt__element__ticker_strip.svg",
+   "desc": "Thanh chạy ngang đỏ mọng #D7233B lặp chữ trắng 'GLOSSY TINT ✦' tách biệt khu vực ảnh sản phẩm và bảng màu.",
+   "spec": "Chiều cao 52–56 px tràn ngang 100% khung ở chân Feed hoặc giữa các section.",
+   "when": "Chân Feed 4:5, đường phân tách bảng màu Detail Page",
+   "placement": "Tràn ngang mép dưới hoặc ranh giới section"
+  },
+  {
+   "id": "glt_venn_formula",
+   "name": "Vòng Venn 'MOISTURE + GLOSSY + SOFT'",
+   "type": "chart",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/glt__element__venn_formula.webp",
+   "svg": "assets/glt__element__venn_formula.svg",
+   "desc": "3 vòng tròn viền trắng mảnh lồng nhau trên nền macro son đỏ bóng minh họa công thức cấp ẩm + bóng gương + mềm môi.",
+   "spec": "Đặt chồng trên ảnh macro chất son bóng sắc nét ở lớp L3.",
+   "when": "Slide giải thích kết cấu Melting Water-Gloss",
+   "placement": "Giữa khung ảnh texture macro"
+  },
+  {
+   "id": "glt_product_hero",
+   "name": "Nukki sản phẩm chính — Glossy Lip Tint",
+   "type": "product",
+   "origin": "hq_psd",
+   "asset": "assets/glt__product__hero.webp",
+   "desc": "Ảnh tách nền trong suốt (Nukki RGBA) của LIPHIP Glossy Lip Tint.",
+   "spec": "Nền trong suốt hoàn toàn, canh trục thẳng, sẵn sàng đặt lên lớp L2.",
+   "when": "Ảnh chính sàn TMĐT, Feed 4:5, Story 9:16 và bảng so sánh dòng",
+   "placement": "Trung tâm hoặc lệch trục 1/3 ở lớp L2"
+  },
+  {
+   "id": "glt__product__l21",
+   "name": "Nukki #L21 Pink Jisu (Chai viên nang)",
+   "type": "product",
+   "origin": "hq_psd",
+   "asset": "assets/glt__product__l21.webp",
+   "desc": "Tài nguyên HQ gốc của dòng LIPHIP Glossy Lip Tint.",
+   "spec": "Nền trong suốt chuẩn alpha WebP.",
+   "when": "Dùng kèm sản phẩm chính trên Feed, Story hoặc Detail Page",
+   "placement": "Lớp L1 (vệt texture) hoặc L2 (sản phẩm) hoặc L4 (badge)"
+  },
+  {
+   "id": "glt__texture__l21",
+   "name": "Vệt son bóng #L21 Pink Jisu",
+   "type": "texture",
+   "origin": "hq_psd",
+   "asset": "assets/glt__texture__l21.webp",
+   "desc": "Tài nguyên HQ gốc của dòng LIPHIP Glossy Lip Tint.",
+   "spec": "Nền trong suốt chuẩn alpha WebP.",
+   "when": "Dùng kèm sản phẩm chính trên Feed, Story hoặc Detail Page",
+   "placement": "Lớp L1 (vệt texture) hoặc L2 (sản phẩm) hoặc L4 (badge)"
+  },
+  {
+   "id": "glt__product__l22",
+   "name": "Nukki #L22 Remarried Empress",
+   "type": "product",
+   "origin": "hq_psd",
+   "asset": "assets/glt__product__l22.webp",
+   "desc": "Tài nguyên HQ gốc của dòng LIPHIP Glossy Lip Tint.",
+   "spec": "Nền trong suốt chuẩn alpha WebP.",
+   "when": "Dùng kèm sản phẩm chính trên Feed, Story hoặc Detail Page",
+   "placement": "Lớp L1 (vệt texture) hoặc L2 (sản phẩm) hoặc L4 (badge)"
+  },
+  {
+   "id": "glt__texture__l22",
+   "name": "Vệt son bóng #L22 Remarried Empress",
+   "type": "texture",
+   "origin": "hq_psd",
+   "asset": "assets/glt__texture__l22.webp",
+   "desc": "Tài nguyên HQ gốc của dòng LIPHIP Glossy Lip Tint.",
+   "spec": "Nền trong suốt chuẩn alpha WebP.",
+   "when": "Dùng kèm sản phẩm chính trên Feed, Story hoặc Detail Page",
+   "placement": "Lớp L1 (vệt texture) hoặc L2 (sản phẩm) hoặc L4 (badge)"
+  },
+  {
+   "id": "glt__product__l24",
+   "name": "Nukki #L24 Instagram Goddess",
+   "type": "product",
+   "origin": "hq_psd",
+   "asset": "assets/glt__product__l24.webp",
+   "desc": "Tài nguyên HQ gốc của dòng LIPHIP Glossy Lip Tint.",
+   "spec": "Nền trong suốt chuẩn alpha WebP.",
+   "when": "Dùng kèm sản phẩm chính trên Feed, Story hoặc Detail Page",
+   "placement": "Lớp L1 (vệt texture) hoặc L2 (sản phẩm) hoặc L4 (badge)"
+  },
+  {
+   "id": "glt__texture__l24",
+   "name": "Vệt son bóng #L24 Instagram Goddess",
+   "type": "texture",
+   "origin": "hq_psd",
+   "asset": "assets/glt__texture__l24.webp",
+   "desc": "Tài nguyên HQ gốc của dòng LIPHIP Glossy Lip Tint.",
+   "spec": "Nền trong suốt chuẩn alpha WebP.",
+   "when": "Dùng kèm sản phẩm chính trên Feed, Story hoặc Detail Page",
+   "placement": "Lớp L1 (vệt texture) hoặc L2 (sản phẩm) hoặc L4 (badge)"
+  },
+  {
+   "id": "glt__product__l26",
+   "name": "Nukki #L26 Nude Peach",
+   "type": "product",
+   "origin": "hq_psd",
+   "asset": "assets/glt__product__l26.webp",
+   "desc": "Tài nguyên HQ gốc của dòng LIPHIP Glossy Lip Tint.",
+   "spec": "Nền trong suốt chuẩn alpha WebP.",
+   "when": "Dùng kèm sản phẩm chính trên Feed, Story hoặc Detail Page",
+   "placement": "Lớp L1 (vệt texture) hoặc L2 (sản phẩm) hoặc L4 (badge)"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "glt_feed_4x5",
+   "name": "Bố cục Feed 4:5 — Y2K 3D Jelly Hero & Ticker Đỏ",
+   "format": "4x5",
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "baseline": 8,
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ],
+    "formula": "48 + 12×60 + 11×24 + 48 = 1080 px"
+   },
+   "ref": "templates/feed_4x5.webp",
+   "rules": [
+    "L0/L1: Nền chuyển sắc hồng kẹo #FFE2EC → #FFF5F8 hoặc sóng nước lấp lánh cầu vồng nhạt (tuyệt đối không dùng nền đen cứng hay xám lạnh).",
+    "L2: Chân dung mẫu môi bóng ướt giàu specular highlight + dàn chai viên nang tròn bóng 29×29×73 mm.",
+    "L3/L4: Chữ 3D phồng bóng GLOSSY TINT kèm vòng quỹ đạo trắng, 2 trái tim airbrush nghiêng nhẹ, và dải ticker đỏ #D7233B ở mép đáy."
+   ],
+   "zones": [
+    {
+     "name": "Ảnh Mẫu Môi Bóng & Chuyển Hồng Kẹo",
+     "layer": 0,
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.563,
+     "px": [
+      0,
+      0,
+      1080,
+      760
+     ],
+     "grid_cols": "full",
+     "content": "glt__ref__clean_model_apply.webp + gradient #FFE2EC"
+    },
+    {
+     "name": "Logo Trắng & Nút 3D NEW",
+     "layer": 4,
+     "x": 0.044,
+     "y": 0.025,
+     "w": 0.911,
+     "h": 0.05,
+     "px": [
+      48,
+      34,
+      984,
+      68
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "Logo LIPHIP trắng trái · glt__element__badge_new_3d phải"
+    },
+    {
+     "name": "2 Trái Tim 3D Airbrush Đối Xứng",
+     "layer": 3,
+     "x": 0.0,
+     "y": 0.31,
+     "w": 1.0,
+     "h": 0.311,
+     "px": [
+      0,
+      418,
+      1080,
+      420
+     ],
+     "grid_cols": "full",
+     "content": "Xoay -16° mép trái & +14° mép phải ôm khung chữ"
+    },
+    {
+     "name": "Logotype 3D Balloon GLOSSY TINT",
+     "layer": 3,
+     "x": 0.074,
+     "y": 0.364,
+     "w": 0.852,
+     "h": 0.252,
+     "px": [
+      80,
+      492,
+      920,
+      340
+     ],
+     "grid_cols": "cột 2–11",
+     "content": "glt__lettering__title_dark.webp (vòng quỹ đạo + sao 4/8 cánh)"
+    },
+    {
+     "name": "Hàng 4 Chai Viên Nang & Pill Tên Màu",
+     "layer": 2,
+     "x": 0.056,
+     "y": 0.641,
+     "w": 0.889,
+     "h": 0.279,
+     "px": [
+      60,
+      866,
+      960,
+      376
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "#L21 · #L24 · #L22 · #L26 đều chân đế"
+    },
+    {
+     "name": "Băng Chạy Đỏ Ticker Tape",
+     "layer": 4,
+     "x": 0.0,
+     "y": 0.959,
+     "w": 1.0,
+     "h": 0.041,
+     "px": [
+      0,
+      1294,
+      1080,
+      56
+     ],
+     "grid_cols": "full",
+     "content": "#D7233B · GLOSSY TINT ✦ MELTING WATER GLOW"
+    }
+   ]
+  },
+  {
+   "id": "glt_story_9x16",
+   "name": "Bố cục Story 9:16 — Arched 3D NEW & 4 Trái Tim Point",
+   "format": "9x16",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "baseline": 8,
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ],
+    "formula": "120 + 6×108 + 5×24 + 192 = 1080 px"
+   },
+   "ref": "templates/story_9x16.webp",
+   "rules": [
+    "Chữ vòm 3D + nút NEW + 2 trái tim airbrush đặt thoáng quanh mẫu môi bóng, không đè lên mắt/môi mẫu; giữ chữ trong vùng x 120–888, y 288–1560.",
+    "Ưu tiên nền hồng phấn kẹo #FFE2EC/#FFF5F8 phối chữ 3D hồng dâu #FA5879→#D92954 và dải đỏ #D7233B. Trên ảnh hồng/đậm dùng chữ trắng phồng + vòng quỹ đạo trắng."
+   ],
+   "zones": [
+    {
+     "name": "Ảnh Mẫu Tràn Nửa Trên & Nền Hồng Kẹo",
+     "layer": 0,
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "grid_cols": "full",
+     "content": "Chân dung bóng mọng mờ xuống #FFD7E5"
+    },
+    {
+     "name": "Chữ Vòm 3D NEW · LIPHIP GLOSSY TINT",
+     "layer": 3,
+     "x": 0.102,
+     "y": 0.39,
+     "w": 0.796,
+     "h": 0.172,
+     "px": [
+      110,
+      748,
+      860,
+      330
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "glt__lettering__arched_new.webp + 2 tim airbrush"
+    },
+    {
+     "name": "Cụm 4 Trái Tim Point 01–04",
+     "layer": 3,
+     "x": 0.111,
+     "y": 0.577,
+     "w": 0.778,
+     "h": 0.094,
+     "px": [
+      120,
+      1108,
+      840,
+      180
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "glt__element__point_hearts.webp"
+    },
+    {
+     "name": "Thẻ 12H Glow + Chai Viên Nang & Ticker Đỏ",
+     "layer": 2,
+     "x": 0.111,
+     "y": 0.686,
+     "w": 0.778,
+     "h": 0.156,
+     "px": [
+      120,
+      1318,
+      840,
+      300
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "Màng nước pha lê · 9 sắc độ + dải đỏ đáy"
+    }
+   ]
+  },
+  {
+   "id": "glt_ecom_1x1",
+   "name": "Bố cục 1:1 — Biểu Đồ 4 Trục Màu Bo Góc Chéo (#L21–#L29) & Best Seller",
+   "format": "1x1",
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "baseline": 8,
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ],
+    "formula": "48 + 12×60 + 11×24 + 48 = 1080 px"
+   },
+   "ref": "templates/card_1x1.webp",
+   "rules": [
+    "Mẫu vuông 1:1 chuyên biệt của riêng dòng LIPHIP Glossy Lip Tint — trưng bày sản phẩm sạch kết hợp infographic & mã màu đặc trưng.",
+    "Bám lưới 12 cột 8 px (biên 48 px), sẵn sàng xuất ảnh sàn TMĐT, Carousel Instagram hoặc Catalog sản phẩm."
+   ],
+   "zones": [
+    {
+     "name": "Nền Hồng Kẹo Y2K",
+     "layer": 0,
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "grid_cols": "full",
+     "content": "Gradient #FFE2EC → #FFF5F8 → #FFD5E4"
+    },
+    {
+     "name": "Logo & Chữ 3D GLOSSY TINT + Nút NEW",
+     "layer": 3,
+     "x": 0.044,
+     "y": 0.033,
+     "w": 0.911,
+     "h": 0.278,
+     "px": [
+      48,
+      36,
+      984,
+      300
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "glt__lettering__title_dark.webp thu gọn cân đỉnh"
+    },
+    {
+     "name": "Biểu Đồ 4 Trục Màu Bo Góc Chéo (#L21–#L29)",
+     "layer": 3,
+     "x": 0.044,
+     "y": 0.337,
+     "w": 0.589,
+     "h": 0.537,
+     "px": [
+      48,
+      364,
+      636,
+      580
+     ],
+     "grid_cols": "cột 1–8",
+     "content": "glt__element__color_chart_4axis.webp"
+    },
+    {
+     "name": "Thẻ Best Seller #L24 Instagram Goddess",
+     "layer": 2,
+     "x": 0.652,
+     "y": 0.337,
+     "w": 0.304,
+     "h": 0.537,
+     "px": [
+      704,
+      364,
+      328,
+      580
+     ],
+     "grid_cols": "cột 9–12",
+     "content": "Chai viên nang #L24 + thông số 5g"
+    },
+    {
+     "name": "Băng Đỏ Ticker Tape Đáy",
+     "layer": 4,
+     "x": 0.0,
+     "y": 0.952,
+     "w": 1.0,
+     "h": 0.048,
+     "px": [
+      0,
+      1028,
+      1080,
+      52
+     ],
+     "grid_cols": "full",
+     "content": "#D7233B · 9 SHADES (#L21–#L29)"
+    }
+   ]
+  }
+ ],
+ "graphic_system": {
+  "dna": "Y2K Dreamy Balloon Jelly Gloss: hoàn toàn tách biệt với các dòng còn lại nhờ chữ 3D phồng bóng phản sáng specular, vòng quỹ đạo trắng + sao 4/8 cánh, trái tim 3D airbrush blur mềm, nút 3D NEW, dải ticker tape đỏ lặp chữ và biểu đồ 4 trục bo góc chéo.",
+  "density": {
+   "9x16": "Chữ vòm 3D + nút NEW + 2 trái tim airbrush đặt thoáng quanh mẫu môi bóng, không đè lên mắt/môi mẫu; giữ chữ trong vùng x 120–888, y 288–1560.",
+   "4x5": "Hero ảnh mẫu bóng phía trên + chữ 3D GLOSSY TINT + 2 trái tim airbrush đối xứng + hàng 3–4 chai viên nang + dải ticker đỏ ở đáy.",
+   "1x1": "Ảnh sàn TMĐT: chai viên nang bóng ≥ 70% + vệt son bóng phản sáng + 1 nút 3D NEW hoặc mã màu #L21–#L29.",
+   "16x9": "Bìa ngang: mẫu môi bóng trái + chữ 3D GLOSSY TINT & 3 chai xếp chồng phải."
+  },
+  "layer_rules": [
+   "L0/L1: Nền chuyển sắc hồng kẹo #FFE2EC → #FFF5F8 hoặc sóng nước lấp lánh cầu vồng nhạt (tuyệt đối không dùng nền đen cứng hay xám lạnh).",
+   "L2: Chân dung mẫu môi bóng ướt giàu specular highlight + dàn chai viên nang tròn bóng 29×29×73 mm.",
+   "L3/L4: Chữ 3D phồng bóng GLOSSY TINT kèm vòng quỹ đạo trắng, 2 trái tim airbrush nghiêng nhẹ, và dải ticker đỏ #D7233B ở mép đáy."
+  ],
+  "surface_pairing": "Ưu tiên nền hồng phấn kẹo #FFE2EC/#FFF5F8 phối chữ 3D hồng dâu #FA5879→#D92954 và dải đỏ #D7233B. Trên ảnh hồng/đậm dùng chữ trắng phồng + vòng quỹ đạo trắng.",
+  "recommended_combos": [
+   "Feed 4:5 Hero: Mẫu môi bóng + chữ 3D GLOSSY TINT + 2 trái tim airbrush + 4 chai viên nang + dải ticker đỏ.",
+   "Carousel Ưu điểm: 4 trái tim hồng Point 01–04 + Vòng Venn MOISTURE+GLOSSY+SOFT + Biểu đồ 4 trục bo góc chéo."
+  ],
+  "forbidden": [
+   "KHÔNG dùng thanh header đen nặng nề hay hộp vuông thô kiểu tech/corporate cho Glossy Lip Tint.",
+   "KHÔNG làm phẳng tiêu đề GLOSSY TINT mất hiệu ứng 3D phồng bóng & vòng quỹ đạo trắng.",
+   "KHÔNG dùng lại màu tím Blur Pact hay xanh Derma Eyelash cho dòng son bóng."
+  ]
+ },
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "glt__product__hero.webp"
+   ],
+   "note": "Mẫu Feed 4:5 bám lưới 12 cột 8 px, sẵn sàng thay ảnh & mã màu"
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "glt__product__hero.webp"
+   ],
+   "note": "Mẫu Story / Reels 9:16 bám hộp an toàn x 120–888, y 288–1248"
+  },
+  {
+   "id": "card_1x1",
+   "format": "1x1",
+   "html": "templates/card_1x1.html",
+   "uses": [
+    "glt__product__hero.webp"
+   ],
+   "note": "Bố cục 1:1 — Biểu Đồ 4 Trục Màu Bo Góc Chéo (#L21–#L29) & Best Seller"
+  }
+ ],
+ "refs": [
+  {
+   "file": "refs/glt__ref__clean_model_apply.webp",
+   "shows": "HQ Brand Model sạch (không chữ): Mẫu thoa son Glossy Lip Tint môi căng bóng ướt"
+  },
+  {
+   "file": "refs/glt__ref__clean_model_lineup.webp",
+   "shows": "HQ Brand Model sạch: Mẫu cùng dàn 6 chai viên nang Glossy xếp hàng"
+  },
+  {
+   "file": "refs/glt__ref__hq_hero_3d_bubble.webp",
+   "shows": "HQ Detail KO Hero: chữ 3D bóng GLOSSY TINT + vòng orbital trắng + trái tim airbrush hồng + sao phát sáng"
+  },
+  {
+   "file": "refs/glt__ref__hq_new_arched_lineup.webp",
+   "shows": "HQ Detail EN: nút 3D NEW + chữ vòm LIPHIP GLOSSY TINT + dàn chai viên nang + ticker đỏ"
+  },
+  {
+   "file": "refs/glt__ref__hq_melting_glossy.webp",
+   "shows": "HQ Detail EN: chữ vòm MELTING GLOSSY trên nền sóng nước lấp lánh"
+  },
+  {
+   "file": "refs/glt__ref__hq_color_chart_4axis.webp",
+   "shows": "HQ Detail EN: Biểu đồ 4 trục Light/Deep/Warm/Cool trong khung bo 2 góc chéo"
+  },
+  {
+   "file": "refs/glt__ref__hq_checkpoint_icons.webp",
+   "shows": "HQ Detail EN: 4 icon hồng CHECK POINT (môi, giọt sao, 12H, cọ son)"
+  },
+  {
+   "file": "refs/glt__ref__hq_makeup_look_heart.webp",
+   "shows": "HQ Detail KO: Make Up Look với chữ trắng trên trái tim airbrush hồng rực"
+  },
+  {
+   "file": "refs/glt__ref__deck_hero.webp",
+   "shows": "EN Brand Intro p14 — 3 chai viên nang xếp chồng chảy mật bóng trên nền hoàng hôn"
+  },
+  {
+   "file": "refs/glt__ref__deck_9colors.webp",
+   "shows": "EN Brand Intro p17 — Trọn bộ 9 màu Glossy Lip Tint (#L21–#L29)"
+  },
+  {
+   "file": "refs/glt__ref__showcard.webp",
+   "shows": "Showcard chính thức #F16A79 kèm 3 vòng tròn điểm nhấn"
+  },
+  {
+   "file": "refs/glt__ref__concept_stack.webp",
+   "shows": "Concept shot biểu tượng chai viên nang xếp chồng"
+  },
+  {
+   "file": "refs/glt__ref__swatch_chart.webp",
+   "shows": "Bảng swatch môi sắc nét chuẩn HQ"
+  },
+  {
+   "file": "refs/glt__ref__detail_hero.webp",
+   "shows": "Hero detail page Glossy Lip Tint"
+  }
+ ],
+ "do": [
+  "Dùng logotype 3D bóng bay 'GLOSSY TINT' có vòng quỹ đạo trắng và 2 trái tim 3D airbrush nghiêng đối xứng quanh chân dung mẫu.",
+  "Chụp mẫu ở ánh sáng high-key để lộ rõ vệt bắt sáng ướt (specular reflection) trên môi và độ bóng nhựa acrylic của vỏ chai viên nang 29×29×73 mm.",
+  "Luôn cân đều chân đế khi xếp hàng 3–6 chai viên nang (hoặc xếp chồng ngang 3 chai trên gradient đào-hồng).",
+  "Sử dụng khung bo 2 góc chéo (0 40px 0 40px) cho biểu đồ 4 trục màu và băng chạy đỏ #D7233B ở mép đáy Feed 4:5.",
+  "Kiểm tra đúng tên 9 shade (#L21–#L29) và dung tích bản Renewal 5g."
+ ],
+ "dont": [
+  "KHÔNG lặp lỗi chính tả cũ trên một số file HQ 'GLOSSSY' (3 chữ S) hoặc 'Womes's Era' — luôn viết đúng 'GLOSSY' và 'Women's Era'.",
+  "KHÔNG thay chữ 3D phồng bóng bằng chữ sans phẳng đen cứng hay khung hộp góc vuông kiểu tech.",
+  "KHÔNG dùng bảng màu xanh băng của Plumping Gloss hay xanh Derma của Eyelash Serum cho dòng Glossy Lip Tint.",
+  "KHÔNG để trái tim airbrush che mắt, mũi hoặc bờ môi bóng của người mẫu."
+ ],
+ "imagery": {
+  "lighting": "Ánh sáng high-key mềm kèm đèn điểm tạo specular highlight sắc nét trên bờ môi ướt và thân chai viên nang.",
+  "model": "Mẫu K-Beauty Gen Z đang chạm đầu cọ lên môi bóng mọng, biểu cảm ngọt ngào Y2K tươi sáng.",
+  "props": "Nền hồng kẹo pastel #FFE2EC, ánh sáng gợn nước trong, giọt nước pha lê, hàng chai viên nang đồng màu.",
+  "composition": "Chân dung mẫu 55% trên mờ dần xuống hồng kẹo → Logotype 3D ở đường giao → Hàng chai viên nang + băng đỏ ticker ở đáy.",
+  "color_grading": "Hồng đào trong trẻo, giữ độ bão hòa tươi của sắc môi bóng, không bệt đỏ hay ám xám."
+ },
+ "copy_voice": "Ngọt ngào, căng mọng, năng lượng Gen Z Y2K. Hook chuẩn: 'Màng nước pha lê 12H — Căng bóng như kẹo dẻo không dính bết' · '9 sắc độ tan chảy từ #L21 Pink Jisu đến #L29 Nude Mauve'.",
+ "resolved_decisions": [
+  {
+   "topic": "Sửa lỗi chính tả từ file HQ cũ",
+   "decision": "Chuẩn hóa 'GLOSSSY' → 'GLOSSY' và 'Womes's Era' → 'Women's Era' trên mọi KV, bảng màu & template.",
+   "source": "Forensic check Detail EN/KO & Official Web"
+  },
+  {
+   "topic": "Dung tích bản Renewal 2026 & tên màu #L27–#L29",
+   "decision": "Ghi nhận 5g (bản Renewal mới, bản compact cũ 3g) và tên chuẩn quốc tế #L27 Fig Compote, #L28 Jujube Melting, #L29 Nude Mauve.",
+   "source": "liphip.co.kr / liphip.jp 260311 Renewal"
+  }
+ ],
+ "open": [],
+ "shades_note": "9 sắc son Glossy Lip Tint chia thành 2 đợt: Core Pop Vivid (#L21–#L25, rực rỡ tươi mọng) và Melting Extension (#L26–#L29, trầm ấm thời thượng — xem thêm bộ sưu tập c_glossy_new_2629). Dung tích chuẩn bản Renewal 2026 là 5g (bản cũ/mini 3g).",
+ "hex_priority_rule": "Thứ tự màu GLT: (1) Hồng dâu 3D Balloon #FA5879 → #D92954 & Đỏ Ticker #D7233B cho chữ 3D và băng chạy → (2) Nền hồng kẹo Y2K #FFE2EC → #FFF5F8 (tuyệt đối không dùng nền đen cứng) → (3) Mã HEX từng sắc son #L21–#L29 lấy từ Nukki & Lip Swatch HQ.",
+ "campaign_lettering_rule": "BẮT BUỘC dùng logotype 3D phồng bóng kiểu bóng bay/kẹo dẻo 'GLOSSY TINT' (vòng quỹ đạo trắng + sao 4 & 8 cánh) hoặc chữ vòm 3D 'NEW · LIPHIP GLOSSY TINT'. Tuyệt đối không thay bằng chữ phẳng đơn sắc làm mất chất Y2K Jelly Gloss và luôn sửa lỗi chính tả cũ 'GLOSSSY' → 'GLOSSY'."
+}

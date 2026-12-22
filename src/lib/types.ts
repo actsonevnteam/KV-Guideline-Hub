@@ -1,4 +1,4 @@
-export type BrandSlug = 'hince' | 'bbia';
+export type BrandSlug = 'hince' | 'bbia' | 'liphip';
 export type LangCode = 'vi' | 'en' | 'ko';
 
 export interface BrandConfig {
@@ -84,6 +84,7 @@ export interface PaletteSwatch {
   name?: string;
   use?: string;
   usage?: string;
+  from?: string;
   pantone?: string;
 }
 
@@ -91,6 +92,7 @@ export interface GradientItem {
   name?: string;
   angle?: number;
   stops: [string, number][];
+  from?: string;
 }
 
 export interface LogoVersion {
@@ -133,11 +135,15 @@ export interface TypographyItem {
   font_kit?: string;
   font_kit_file?: string | null;
   font_original?: string;
+  vi_ok?: boolean;
   size_px_at_1080?: number | number[];
   tracking?: number | null;
   leading?: number | string;
+  case?: string;
   color?: string;
+  effects?: string;
   sample?: string;
+  from?: string;
 }
 
 export interface DesignGrid {
@@ -236,7 +242,18 @@ export interface UnitDossier {
   colors?: PaletteSwatch[] | Record<string, PaletteSwatch | PaletteSwatch[]>;
   palette?: PaletteSwatch[];
   gradients?: GradientItem[];
-  shades?: { code?: string; name?: string; hex?: string }[];
+  shades?: {
+    code?: string;
+    name?: string;
+    hex?: string;
+    hex_from?: string;
+    tone?: string;
+    finish?: string;
+    vn_chart?: string;
+    chart_name_hex?: string;
+    pans?: { num?: string; name: string; hex: string; use?: string }[];
+  }[];
+  shades_note?: string;
   logo?: {
     ratio?: string;
     clearspace?: unknown;

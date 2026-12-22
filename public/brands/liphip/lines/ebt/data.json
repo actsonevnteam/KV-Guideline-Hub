@@ -1,0 +1,753 @@
+{
+ "schema": "kv-v2",
+ "brand": "LIPHIP",
+ "kind": "line",
+ "id": "ebt",
+ "name": "LIPHIP 4 Point Pure Eyebrow Tattoo Pen",
+ "product_type": "bút kẻ mày phẩy sợi 4 đầu xăm tạm (4-point eyebrow tattoo pen)",
+ "catalog": "LIPHIP/ebt",
+ "use_when": "Thiết kế ảnh/video cho LIPHIP 4 Point Pure Eyebrow Tattoo Pen (2 màu 01 Dark Brown & 02 Light Brown, đầu cọ 4 chấu phẩy sợi tự nhiên bền màu tới 10 ngày).",
+ "aliases": [
+  "4 Point Pure Eyebrow Tattoo Pen",
+  "4Point Eyebrow Tattoo",
+  "Eyebrow Tattoo Pen",
+  "kẻ mày 4 đầu LIPHIP",
+  "bút phẩy sợi chân mày",
+  "4포인트 청순 아이브로우 타투펜",
+  "아이브로우 타투펜",
+  "눈썹타투펜",
+  "EBT",
+  "01 Dark Brown",
+  "02 Light Brown",
+  "T01",
+  "T02",
+  "다크브라운",
+  "라이트브라운"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Dark Brown",
+   "hex": "#4E372D",
+   "tone": "Cool",
+   "finish": "Natural Tattoo Stain",
+   "vn_chart": "Nâu đen trầm tự nhiên — hoàn hảo cho tóc đen, nâu đen và nâu khói lạnh.",
+   "hex_from": "EBT Detail KO Swatch #01"
+  },
+  {
+   "code": "02",
+   "name": "Light Brown",
+   "hex": "#9A684C",
+   "tone": "Warm",
+   "finish": "Natural Tattoo Stain",
+   "vn_chart": "Nâu sáng ấm dịu nhẹ — dành cho tóc nhuộm nâu sáng, nâu hạt dẻ & vàng mật ong.",
+   "hex_from": "EBT Detail KO Swatch #02"
+  }
+ ],
+ "story": "Bút kẻ mày xăm tạm với đầu cọ 4 chấu (4-Point) độc đáo mô phỏng từng sợi lông mày thật chỉ trong 4 giây. Khả năng bám màu chống nước, mồ hôi và bã nhờn, giúp giữ nét mày tự nhiên ngay cả khi để mặt mộc lên tới 10 ngày (tùy cơ địa).",
+ "mood_keywords": [
+  "Kem đào ấm & Nâu Mocha",
+  "Chữ lớn chia 2 bên sau đầu mẫu",
+  "Dải băng highlight nâu cà phê",
+  "Vòng số 2 gạch ngang — 1 —",
+  "Thẻ nổi dấu tích tròn ✓",
+  "Phẩy 4 sợi chân mày tự nhiên"
+ ],
+ "signature": [
+  "Bố cục tạp chí kem đào ấm #F6E5DA kết hợp nền xanh xám dịu #DCE5E4 và khối nâu mocha #5B4035",
+  "Chữ khổng lồ chia 2 bên phía sau đầu mẫu ('EYE | BROW / TAT | TOO') kết hợp dòng chữ dọc xoay 90° dọc mép ảnh '4POINT PURE EYEBROW TATTOO'",
+  "Dải băng chữ nhật highlight màu nâu cà phê #6E5042 làm nổi bật cụm từ khóa trắng ('4 GIÂY PHẨY SỢI', 'BỀN MÀU TỚI 10 NGÀY')",
+  "Số thứ tự vòng tròn nâu đậm có 2 gạch ngang hai bên (— 1 — / — 2 — / — 3 — / — 4 —) & thẻ hướng dẫn trắng đổ bóng mềm có dấu tích tròn nâu ✓ treo ở đỉnh",
+  "Thẻ Before/After cận chân mày nối bằng nút tròn mũi tên '>' màu nâu + thanh 3 mốc duy trì (Ngay sau vẽ · 1–2 ngày · 3–5 ngày) + ảnh 4 sợi mày phẩy thật"
+ ],
+ "sources": [
+  {
+   "file": "LIPHIP_BRAND_KIT/LIPHIP 4 Point Pure Eyebrow Tattoo Pen/",
+   "what": "Kho asset HQ chính thức (Concept Shot, Description, Nukki, SKU, Swatch)"
+  },
+  {
+   "file": "LIPHIP_BRAND_KIT/02_Brand_Introduction_&_Guideline/liphip_brand-intro-global-ko-261218-v8_01.pdf",
+   "what": "Thông số SKU, mã JAN, doanh số & vị thế phân phối toàn cầu"
+  },
+  {
+   "file": "LIPHIP_BRAND_KIT/05_Print_Collateral/liphip_print-showcard-260929_01.pdf",
+   "what": "Mã màu định danh dòng & 3 điểm nhấn Showcard chính thức"
+  },
+  {
+   "file": "OFFICIAL_WEB/liphip.co.kr · liphip.jp · liphip.vn",
+   "what": "Đối chiếu bảng màu & tên gọi chính thức đa quốc gia"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#F6E5DA",
+   "from": "EBT Detail KO Warm Mocha-Peach Canvas",
+   "use": "Nền đào kem ấm dịu làm chủ đạo cho toàn bộ trang và thẻ sản phẩm"
+  },
+  {
+   "role": "nền",
+   "hex": "#DCE5E4",
+   "from": "EBT Detail KO Hero Cool Sage Portrait BG",
+   "use": "Xanh xám nhạt tinh tế phía sau chân dung mẫu giúp khuôn mày nâu bật nét"
+  },
+  {
+   "role": "bề mặt",
+   "hex": "#FAF3EE",
+   "from": "EBT Soft Ivory Lettering Card",
+   "use": "Kem trắng sáng cho khối chữ xẻ đôi và bảng hướng dẫn"
+  },
+  {
+   "role": "bề mặt",
+   "hex": "#FFFFFF",
+   "from": "EBT Floating Tip Cards",
+   "use": "Trắng sạch cho thẻ hướng dẫn gắn dấu tròn ✓ trên đỉnh"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#5B4035",
+   "from": "EBT Deep Mocha Ink & Circle Numeral",
+   "use": "Nâu Mocha đậm cho băng tiêu đề, số tròn kẹp gạch ngang & Story nền tối"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#6E5042",
+   "from": "EBT Mocha Highlight Tape",
+   "use": "Nâu cà phê sữa đậm cho băng highlight chữ trắng '4 GIÂY PHẨY SỢI'"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#865445",
+   "from": "EBT Showcard Official Line Color (p06)",
+   "use": "Nâu hạt dẻ ấm chuẩn Showcard & đường kẻ kẹp số tròn"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#4E372D",
+   "from": "EBT #01 Dark Brown Micro-Stroke",
+   "use": "Nâu đen đậm cho 4 đường gẩy sợi màu 01"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#9A684C",
+   "from": "EBT #02 Light Brown Micro-Stroke",
+   "use": "Nâu sáng ấm cho 4 đường gẩy sợi màu 02"
+  },
+  {
+   "role": "chữ",
+   "hex": "#3B2922",
+   "from": "EBT Deep Espresso Headline Ink",
+   "use": "Nâu đen sâu cho headline tiếng Việt trên nền kem đào"
+  },
+  {
+   "role": "chữ",
+   "hex": "#6E584E",
+   "from": "EBT Muted Mocha Body Copy",
+   "use": "Nâu khói dịu đọc êm cho đoạn hướng dẫn chăm sóc chân mày"
+  },
+  {
+   "role": "viền",
+   "hex": "#DFC7B9",
+   "from": "EBT Warm Sand Border",
+   "use": "Viền mảnh màu cát ấm cho thẻ tip & hộp swatch"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Warm Mocha-Peach Editorial",
+   "angle": 180,
+   "stops": [
+    [
+     "#F6E5DA",
+     0
+    ],
+    [
+     "#FAF3EE",
+     100
+    ]
+   ],
+   "from": "EBT Detail KO Page Backdrop"
+  },
+  {
+   "name": "Deep Mocha Tattoo Dark",
+   "angle": 180,
+   "stops": [
+    [
+     "#5B4035",
+     0
+    ],
+    [
+     "#3B2922",
+     100
+    ]
+   ],
+   "from": "EBT Story 9:16 Deep Editorial Stage"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Chữ Nền Xẻ Đôi Khổng Lồ (EYE | BROW / TAT | TOO)",
+   "font_original": "GmarketSansBold / SVN-Gilroy Bold CAPS",
+   "font_kit": "SVN-Gilroy Bold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 118,
+   "tracking": -10,
+   "leading": 0.92,
+   "case": "upper",
+   "color": "#5B4035",
+   "effects": "tách 2 cột trái-phải phía sau chân dung mẫu, độ mờ 25–55%",
+   "sample": "EYE | BROW  /  TAT | TOO",
+   "from": "EBT Detail KO Hero Split Type"
+  },
+  {
+   "role": "Băng Highlight Nâu Mocha Chữ Trắng",
+   "font_original": "Paperlogy-7Bold / Be Vietnam Pro Bold",
+   "font_kit": "SVN-Gilroy Bold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 34,
+   "tracking": 40,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "chữ trắng trong băng chữ nhật nâu #6E5042",
+   "sample": "4POINT PURE EYEBROW · BỀN MÀU TỚI 10 NGÀY",
+   "from": "EBT Detail KO Highlight Tapes"
+  },
+  {
+   "role": "Nhãn Dọc Mép Ảnh 90°",
+   "font_original": "Montserrat Medium CAPS",
+   "font_kit": "Montserrat Medium",
+   "font_kit_file": "fonts/Montserrat-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 16,
+   "tracking": 220,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#5B4035",
+   "effects": "xoay dọc 90° trên dải nền trắng mờ bên mép trái ảnh",
+   "sample": "4POINT PURE EYEBROW TATTOO",
+   "from": "EBT Detail KO Vertical Edge Tag"
+  },
+  {
+   "role": "Số Tròn Kẹp Gạch Ngang (— 1 — … — 4 —)",
+   "font_original": "SVN-Gilroy Bold inside Circle",
+   "font_kit": "SVN-Gilroy Bold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 24,
+   "tracking": 0,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#5B4035",
+   "effects": "số trắng trong chấm tròn #5B4035 kẹp giữa 2 đường kẻ #865445",
+   "sample": "— 1 —  ·  — 2 —  ·  — 3 —  ·  — 4 —",
+   "from": "EBT Detail KO Section Numerals"
+  },
+  {
+   "role": "Headline & Thẻ Tip Tiếng Việt",
+   "font_original": "Pretendard Bold / Regular",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf; fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": -15,
+   "leading": 1.38,
+   "case": "sentence",
+   "color": "#3B2922",
+   "effects": "đặt trong thẻ trắng bo 18px có chấm tròn ✓ nâu ở đỉnh giữa",
+   "sample": "Phẩy từng sợi mày thật tự nhiên — Không trôi nước & mồ hôi.",
+   "from": "EBT Detail KO Tip Cards"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "ebt_mocha_editorial",
+   "text": "EYE BROW TAT TOO · 4POINT PURE",
+   "desc": "Tổ hợp chữ tạp chí Hàn Quốc tối giản chuẩn HQ: kicker siêu gọn 'LIPHIP 4POINT PURE' trên chữ xẻ đôi 'EYE | BROW / TAT | TOO' chừa khoảng thở trung tâm cho gương mặt mẫu — không chèn nút hay viền thừa.",
+   "asset": "assets/ebt__lettering__title_dark.webp",
+   "svg": "assets/ebt__lettering__title_dark.svg",
+   "svg_source": "bcpp_spec_vector",
+   "svg_note": "SVG Split Oversized Editorial + Mocha Highlight Tape + Flanked Numeral từ Detail KO HQ",
+   "variants": [
+    "assets/ebt__lettering__title_white.webp"
+   ],
+   "svg_variants": [
+    "assets/ebt__lettering__title_white.svg"
+   ],
+   "font_original": "Geometric ExtraBold Split BG + Mocha Tape (EBT Detail HQ)",
+   "recipe": "Đặt chữ lớn 2 bên EYE|BROW / TAT|TOO mờ 35% sau ảnh mẫu; dùng băng #6E5042 bao cụm từ khóa trắng; phân mục bằng vòng số — 1 —.",
+   "ai_prompt": "Warm mocha K-beauty editorial eyebrow typography: oversized pale taupe split background letters 'EYE BROW TAT TOO', centered dark mocha highlight tape reading '4POINT PURE EYEBROW', flanked circle numeral '4' below, transparent background.",
+   "when": "Feed 4:5 editorial, Story hướng dẫn cách giữ bền 10 ngày, giới thiệu 2 tông nâu",
+   "dont": [
+    "KHÔNG đổi sang tông hồng neon hay đen lạnh làm mất cảm giác tự nhiên của màu chân mày"
+   ],
+   "ink_tone": "dark",
+   "light_stage_asset": "assets/ebt__lettering__title_dark.webp",
+   "dark_stage_asset": "assets/ebt__lettering__title_white.webp",
+   "source_font": "Geometric ExtraBold Split Editorial (EBT Detail HQ)"
+  }
+ ],
+ "elements": [
+  {
+   "id": "ebt_tip_checkmark_card",
+   "name": "Thẻ Tip Trắng Gắn Dấu ✓ Nâu Mocha",
+   "type": "badge",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/ebt__element__tip_checkmark_card.webp",
+   "desc": "Khung thẻ mẹo sử dụng bo góc trắng có chấm tròn dấu kiểm ✓ nâu Mocha nhô trên cạnh đỉnh — đặc trưng của mục hướng dẫn EBT.",
+   "spec": "Đặt trên nền đào kem #F6E5DA hoặc nền nâu đậm #5B4035.",
+   "when": "Story 9:16, Carousel hướng dẫn giữ màu 10 ngày",
+   "placement": "Nửa dưới Story hoặc slide Tip",
+   "svg": "assets/ebt__element__tip_checkmark_card.svg"
+  },
+  {
+   "id": "ebt_flanked_num",
+   "name": "Vòng Số 2 Gạch Ngang '— 1 — / — 2 — / ✓'",
+   "type": "badge",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/ebt__element__flanked_numerals.webp",
+   "svg": "assets/ebt__element__flanked_numerals.svg",
+   "desc": "Huy hiệu vòng tròn nâu mocha #5B4035 kẹp giữa 2 đường kẻ mảnh và chấm tròn dấu tích ✓ treo đỉnh thẻ hướng dẫn.",
+   "spec": "Canh giữa đầu mỗi điểm nổi bật 1–4 hoặc treo trên đỉnh thẻ trắng.",
+   "when": "Liệt kê 4 ưu điểm & 3 lưu ý để xăm mày bền 10 ngày",
+   "placement": "Canh giữa đầu section / đỉnh thẻ trắng"
+  },
+  {
+   "id": "ebt_fork_strokes",
+   "name": "Vệt 4 Sợi Lông Mày & 2 Nhãn Màu (#01/#02)",
+   "type": "swatch",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/ebt__element__fork_strokes.webp",
+   "svg": "assets/ebt__element__fork_strokes.svg",
+   "desc": "4 nét mảnh song song đặc trưng của đầu bút 4 răng đi kèm 2 nhãn chữ nhật #01 Dark Brown (#3B2B24) & #02 Light Brown (#9A684C).",
+   "spec": "Đặt cạnh cận cảnh đầu bút 4 răng hoặc swatch trên tay.",
+   "when": "Giải thích công nghệ 4-Fork Tip & phân biệt 2 tông nâu",
+   "placement": "Góc dưới thẻ sản phẩm hoặc cạnh ảnh swatch"
+  },
+  {
+   "id": "ebt_product_hero",
+   "name": "Nukki sản phẩm chính — 4 Point Pure Eyebrow Tattoo Pen",
+   "type": "product",
+   "origin": "hq_psd",
+   "asset": "assets/ebt__product__hero.webp",
+   "desc": "Ảnh tách nền trong suốt (Nukki RGBA) của LIPHIP 4 Point Pure Eyebrow Tattoo Pen.",
+   "spec": "Nền trong suốt hoàn toàn, canh trục thẳng, sẵn sàng đặt lên lớp L2.",
+   "when": "Ảnh chính sàn TMĐT, Feed 4:5, Story 9:16 và bảng so sánh dòng",
+   "placement": "Trung tâm hoặc lệch trục 1/3 ở lớp L2"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "ebt_feed_4x5",
+   "name": "Bố cục Feed 4:5 — Kem Đào Editorial & Chữ Sau Mẫu",
+   "format": "4x5",
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "baseline": 8,
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ],
+    "formula": "48 + 12×60 + 11×24 + 48 = 1080 px"
+   },
+   "ref": "templates/feed_4x5.webp",
+   "rules": [
+    "L0/L1: Nền kem đào #F6E5DA, xanh xám dịu #DCE5E4 (nền ảnh mẫu) và khối nâu #5B4035 (nền điểm nhấn).",
+    "L2: Ảnh mẫu cận lông mày phẩy sợi + ảnh cận đầu bút 4 răng + ảnh Before > After.",
+    "L3/L4: Dải băng nâu #6E5042, chữ dọc 90°, vòng số — 1 — và thẻ trắng nổi có vòng ✓."
+   ],
+   "zones": [
+    {
+     "name": "Nền Đào Kem Ấm & Băng Highlight Nâu Mocha",
+     "layer": 0,
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1350
+     ],
+     "grid_cols": "full",
+     "content": "#F6E5DA + băng #6E5042 '4 GIÂY PHẨY SỢI'"
+    },
+    {
+     "name": "Ảnh Mẫu Sạch + Chữ Nền Xẻ Đôi EYE|BROW TAT|TOO",
+     "layer": 2,
+     "x": 0.052,
+     "y": 0.092,
+     "w": 0.896,
+     "h": 0.511,
+     "px": [
+      56,
+      124,
+      968,
+      690
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "clean_model_apply + chữ nền xẻ đôi + nhãn dọc 90°"
+    },
+    {
+     "name": "Khối Trắng Trái: Số Tròn — 4 — & 4 Đường Gẩy Sợi",
+     "layer": 3,
+     "x": 0.052,
+     "y": 0.627,
+     "w": 0.444,
+     "h": 0.341,
+     "px": [
+      56,
+      846,
+      480,
+      460
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "Line-flanked circle + fork_strokes.webp"
+    },
+    {
+     "name": "Khối Phải: Cận Cảnh Macro Phẩy Sợi Chân Mày Sạch",
+     "layer": 2,
+     "x": 0.519,
+     "y": 0.627,
+     "w": 0.43,
+     "h": 0.341,
+     "px": [
+      560,
+      846,
+      464,
+      460
+     ],
+     "grid_cols": "cột 7–12",
+     "content": "ebt__ref__clean_macro_brow.webp"
+    }
+   ]
+  },
+  {
+   "id": "ebt_story_9x16",
+   "name": "Bố cục Story 9:16 — Nền Mocha & Thẻ Dấu Tích ✓",
+   "format": "9x16",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "baseline": 8,
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ],
+    "formula": "120 + 6×108 + 5×24 + 192 = 1080 px"
+   },
+   "ref": "templates/story_9x16.webp",
+   "rules": [
+    "Nền nâu mocha #5B4035 + ảnh chữ lớn sau mẫu + 1 thẻ trắng nổi có dấu ✓ đỉnh + swatch 4 sợi.",
+    "Nền kem đào/trắng dùng chữ nâu đen #3B2922; trong dải băng #6E5042 & khối #5B4035 dùng chữ trắng #FFFFFF và kem nhạt #EEDBD0."
+   ],
+   "zones": [
+    {
+     "name": "Nền Nâu Mocha Đậm Editorial",
+     "layer": 0,
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "grid_cols": "full",
+     "content": "#5B4035 sâu ấm"
+    },
+    {
+     "name": "Lettering Chữ Xẻ Đôi & Băng Mocha",
+     "layer": 3,
+     "x": 0.089,
+     "y": 0.185,
+     "w": 0.822,
+     "h": 0.156,
+     "px": [
+      96,
+      356,
+      888,
+      300
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "ebt__lettering__title_dark.webp"
+    },
+    {
+     "name": "Ảnh Mẫu & Thẻ Tip Gắn Dấu ✓ + Swatch 4 Răng",
+     "layer": 2,
+     "x": 0.089,
+     "y": 0.354,
+     "w": 0.822,
+     "h": 0.469,
+     "px": [
+      96,
+      680,
+      888,
+      900
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "Chân dung + floating checkmark card + 01/02"
+    }
+   ]
+  },
+  {
+   "id": "ebt_ecom_1x1",
+   "name": "Bố cục 1:1 — Bộ Đôi 4 Rãnh Phẩy Sợi, Macro Mày & Thẻ Tip 10 Ngày",
+   "format": "1x1",
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "baseline": 8,
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ],
+    "formula": "48 + 12×60 + 11×24 + 48 = 1080 px"
+   },
+   "ref": "templates/card_1x1.webp",
+   "rules": [
+    "Mẫu vuông 1:1 chuyên biệt của riêng dòng LIPHIP 4 Point Pure Eyebrow Tattoo Pen — trưng bày sản phẩm sạch kết hợp infographic & mã màu đặc trưng.",
+    "Bám lưới 12 cột 8 px (biên 48 px), sẵn sàng xuất ảnh sàn TMĐT, Carousel Instagram hoặc Catalog sản phẩm."
+   ],
+   "zones": [
+    {
+     "name": "Header Logo & Băng Mocha 10 DAYS",
+     "layer": 4,
+     "x": 0.048,
+     "y": 0.039,
+     "w": 0.904,
+     "h": 0.052,
+     "px": [
+      52,
+      42,
+      976,
+      56
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "4 POINT PURE EYEBROW · UP TO 10 DAYS"
+    },
+    {
+     "name": "Bộ Đôi Ảnh Sạch (Flatlay 4 Nét × Macro Mày)",
+     "layer": 2,
+     "x": 0.048,
+     "y": 0.111,
+     "w": 0.904,
+     "h": 0.435,
+     "px": [
+      52,
+      120,
+      976,
+      470
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "clean_4strokes_flatlay + clean_macro_brow"
+    },
+    {
+     "name": "Thẻ Tip Dấu ✓ & Swatch #01/#02",
+     "layer": 3,
+     "x": 0.048,
+     "y": 0.567,
+     "w": 0.904,
+     "h": 0.394,
+     "px": [
+      52,
+      612,
+      976,
+      426
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "tip_checkmark_card + fork_strokes"
+    }
+   ]
+  }
+ ],
+ "graphic_system": {
+  "dna": "Warm Mocha-Peach Editorial: sắc kem đào ấm #F6E5DA phối nâu mocha #5B4035 và xanh xám dịu #DCE5E4, nổi bật nhờ chữ khổng lồ chia 2 bên sau chân dung, dải băng nâu highlight, vòng số có gạch ngang hai bên và thẻ trắng có vòng tích ✓.",
+  "density": {
+   "9x16": "Nền nâu mocha #5B4035 + ảnh chữ lớn sau mẫu + 1 thẻ trắng nổi có dấu ✓ đỉnh + swatch 4 sợi.",
+   "4x5": "Nền kem đào + dải băng mocha đỉnh + ảnh mẫu chữ dọc 90° + bảng trắng chân trang kèm vòng số 4 & ảnh phẩy sợi.",
+   "1x1": "Nền kem đào ấm + 2 cây bút đặt nghiêng + vệt 4 sợi song song + nhãn #01/#02.",
+   "16x9": "Bìa ngang: chân dung mẫu + chữ lớn EYE BROW TAT TOO + dải băng mocha."
+  },
+  "layer_rules": [
+   "L0/L1: Nền kem đào #F6E5DA, xanh xám dịu #DCE5E4 (nền ảnh mẫu) và khối nâu #5B4035 (nền điểm nhấn).",
+   "L2: Ảnh mẫu cận lông mày phẩy sợi + ảnh cận đầu bút 4 răng + ảnh Before > After.",
+   "L3/L4: Dải băng nâu #6E5042, chữ dọc 90°, vòng số — 1 — và thẻ trắng nổi có vòng ✓."
+  ],
+  "surface_pairing": "Nền kem đào/trắng dùng chữ nâu đen #3B2922; trong dải băng #6E5042 & khối #5B4035 dùng chữ trắng #FFFFFF và kem nhạt #EEDBD0.",
+  "recommended_combos": [
+   "Feed 4:5 Editorial: Dải băng mocha + chân dung EYE BROW TAT TOO + thẻ trắng kèm swatch 4 sợi.",
+   "How-To Story 9:16: Nền nâu mocha + thẻ trắng nổi dấu ✓ + Before > After."
+  ],
+  "forbidden": [
+   "KHÔNG bỏ qua chi tiết đặc trưng nhất là đầu bút 4 răng (4-fork tip) và hiệu ứng phẩy sợi từng cọng.",
+   "KHÔNG dùng màu hồng kẹo hay tím lavender làm sai lệch sắc nâu tự nhiên của mày."
+  ]
+ },
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "ebt__product__hero.webp"
+   ],
+   "note": "Mẫu Feed 4:5 bám lưới 12 cột 8 px, sẵn sàng thay ảnh & mã màu"
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "ebt__product__hero.webp"
+   ],
+   "note": "Mẫu Story / Reels 9:16 bám hộp an toàn x 120–888, y 288–1248"
+  },
+  {
+   "id": "card_1x1",
+   "format": "1x1",
+   "html": "templates/card_1x1.html",
+   "uses": [
+    "ebt__product__hero.webp"
+   ],
+   "note": "Bố cục 1:1 — Bộ Đôi 4 Rãnh Phẩy Sợi, Macro Mày & Thẻ Tip 10 Ngày"
+  }
+ ],
+ "refs": [
+  {
+   "file": "refs/ebt__ref__clean_model_apply.webp",
+   "shows": "HQ Brand Model sạch (không chữ): Mẫu gẩy sợi chân mày bằng đầu bút 4 răng trên nền xanh xám dịu"
+  },
+  {
+   "file": "refs/ebt__ref__clean_4strokes_flatlay.webp",
+   "shows": "HQ Concept Studio sạch: 3 bút Eyebrow Tattoo kéo 4 đường sợi mảnh song song trên nền kem"
+  },
+  {
+   "file": "refs/ebt__ref__clean_macro_brow.webp",
+   "shows": "HQ Swatch Macro sạch: Cận cảnh đầu bút 4 răng gẩy từng sợi lông mày thật"
+  },
+  {
+   "file": "refs/ebt__ref__clean_model_duo.webp",
+   "shows": "HQ Brand Model sạch: Mẫu cầm 2 phiên bản #01 Dark Brown & #02 Light Brown"
+  },
+  {
+   "file": "refs/ebt__ref__hq_hero_mocha_tape.webp",
+   "shows": "HQ Detail KO Hero: Nền kem đào ấm + dải băng nâu cà phê highlight từ khóa"
+  },
+  {
+   "file": "refs/ebt__ref__hq_split_bg_type.webp",
+   "shows": "HQ Detail KO: Chữ khổng lồ EYE BROW / TAT TOO chia 2 bên phía sau mẫu trên nền xanh xám"
+  },
+  {
+   "file": "refs/ebt__ref__hq_editorial_darkbrown.webp",
+   "shows": "HQ Detail KO: Bố cục tạp chí chữ dọc 90° + thẻ #01 Dark Brown / #02 Light Brown"
+  },
+  {
+   "file": "refs/ebt__ref__hq_fork_strokes.webp",
+   "shows": "HQ Detail KO: Vòng số — 2 — / — 3 — + cận cảnh phẩy 4 sợi thật trên da"
+  },
+  {
+   "file": "refs/ebt__ref__deck_hero.webp",
+   "shows": "EN Brand Intro p20 — Nền nắng xiên ấm cùng 2 màu bút 4 Point"
+  },
+  {
+   "file": "refs/ebt__ref__deck_points.webp",
+   "shows": "EN Brand Intro p21 — Cận cảnh phẩy sợi Before/After 01 & 02"
+  },
+  {
+   "file": "refs/ebt__ref__showcard.webp",
+   "shows": "Showcard chính thức #865445"
+  },
+  {
+   "file": "refs/ebt__ref__concept_strokes.webp",
+   "shows": "Concept shot 4 đường nét phẩy sợi song song sắc nét"
+  },
+  {
+   "file": "refs/ebt__ref__swatch_brow.webp",
+   "shows": "Cận cảnh đầu cọ 4 chấu phẩy sợi trực tiếp trên chân mày"
+  },
+  {
+   "file": "refs/ebt__ref__detail_hero.webp",
+   "shows": "Hero detail page Eyebrow Tattoo Pen"
+  }
+ ],
+ "do": [
+  "Đặt chữ nền xẻ đôi 'EYE | BROW / TAT | TOO' thoáng hai bên khuôn mặt mẫu trên nền xanh xám #DCE5E4 sạch.",
+  "Dùng ảnh sạch `clean_macro_brow` và `clean_4strokes_flatlay` để khoe độ tơi của 4 rãnh bút thay vì ảnh cắt có chữ Hàn.",
+  "Kết hợp băng highlight nâu Mocha #6E5042 + số tròn kẹp gạch ngang — 1 — … — 4 — + thẻ Tip gắn dấu ✓.",
+  "Ghi chú rõ mẹo vẽ trên da khô sạch buổi tối để bám màu tự nhiên lâu nhất."
+ ],
+ "dont": [
+  "KHÔNG chụp đầu bút 4 răng bị mờ nhòe khiến khách không phân biệt được với bút kẻ mắt thường.",
+  "KHÔNG dùng nền hồng phấn hay neon lệch khỏi bảng màu ấm Mocha-Peach #F6E5DA / #5B4035.",
+  "KHÔNG cắt ảnh macro chân mày kèm chữ Hàn ở nền trong template tiếng Việt."
+ ],
+ "imagery": {
+  "lighting": "Ánh sáng studio mềm tự nhiên tôn từng sợi lông mày tơi và tông nâu trầm ấm.",
+  "model": "Cận nửa trên khuôn mặt đang phẩy sợi mày trên nền xanh xám #DCE5E4 tối giản.",
+  "props": "Đường kẻ 4 sợi song song trên giấy kem đào #F6E5DA, cận đầu bút 4 răng.",
+  "composition": "Băng Mocha đỉnh → Ảnh chân dung chữ xẻ đôi + nhãn dọc 90° → Thẻ trắng số tròn kẹp gạch ngang + ảnh macro gẩy sợi.",
+  "color_grading": "Ấm sạch, tách bạch giữa tông da đào sáng và sợi mày nâu Dark/Light Brown."
+ },
+ "copy_voice": "Gần gũi, giải quyết nỗi lo mày thưa & trôi phấn mày mùa hè. Hook chuẩn: '4 giây phẩy sợi như điêu khắc — Bền màu tự nhiên tới 10 ngày' · 'Đầu bút 4 răng siêu mảnh · Đi biển, đi mưa không lo mất đuôi mày'.",
+ "resolved_decisions": [
+  {
+   "topic": "Loại bỏ ảnh Swatch dính chữ Hàn trong template",
+   "decision": "Dùng trực tiếp `clean_macro_brow.webp` & `clean_4strokes_flatlay.webp` siêu sắc nét cho các template thiết kế.",
+   "source": "LIPHIP 4 Point Pure Eyebrow Concept & Swatch HQ"
+  }
+ ],
+ "open": [],
+ "shades_note": "2 tông nâu chuẩn màu tóc châu Á với đầu bút 4 răng (4-Fork Micro-Stroke) phẩy sợi chân mày thật như phun xăm, giữ màu tự nhiên tới 10 ngày: #01 Dark Brown & #02 Light Brown.",
+ "hex_priority_rule": "Thứ tự màu EBT: (1) Nền Đào Kem Ấm #F6E5DA & Xanh Xám Bạc Hà #DCE5E4 (chỉ sau chân dung mẫu) → (2) Nâu Mocha #5B4035 & #6E5042 cho băng highlight và số tròn → (3) Nâu ấm #9A684C cho sắc 02 Light Brown & đường kẻ mảnh.",
+ "campaign_lettering_rule": "Chữ nền khổng lồ xẻ đôi hai bên đầu mẫu 'EYE | BROW / TAT | TOO', thanh băng highlight nâu Mocha '#6E5042' chữ trắng in hoa, chữ dọc 90° bên mép ảnh và số thứ tự tròn kẹp 2 đường kẻ ngang '— 1 — … — 4 —'."
+}

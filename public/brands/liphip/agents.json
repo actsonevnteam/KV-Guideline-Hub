@@ -1,0 +1,1347 @@
+{
+ "schema": "bcpp-kv-agents-v1",
+ "brand": "LIPHIP",
+ "version": "v4",
+ "hub_root": "https://actsonevnteam.github.io/KV-Guideline-Hub/",
+ "live_site": "https://actsonevnteam.github.io/KV-Guideline-Hub/liphip/",
+ "data_root": "https://actsonevnteam.github.io/KV-Guideline-Hub/brands/liphip/",
+ "release_zip_url": "https://github.com/actsonevnteam/KV-Guideline-Hub/releases/download/v4-20261202/LIPHIP-KV-Guideline-Kit-v4.zip",
+ "fonts_zip_url": "https://github.com/actsonevnteam/KV-Guideline-Hub/releases/download/v4-20261202/LIPHIP-Fonts-v4.zip",
+ "search_url_template": "https://actsonevnteam.github.io/KV-Guideline-Hub/liphip/?q={query}",
+ "languages": [
+  "vi",
+  "en",
+  "ko"
+ ],
+ "default_language": "vi",
+ "canonical_ai_language": "vi",
+ "lang_url_template": "https://actsonevnteam.github.io/KV-Guideline-Hub/liphip/?lang={vi|en|ko}",
+ "entrypoints": {
+  "workflow": "START_HERE.md",
+  "brand_portal": "https://actsonevnteam.github.io/KV-Guideline-Hub/liphip/",
+  "llms_txt": "https://actsonevnteam.github.io/KV-Guideline-Hub/brands/liphip/llms.txt",
+  "llms_full_txt": "https://actsonevnteam.github.io/KV-Guideline-Hub/brands/liphip/llms-full.txt",
+  "agents_json": "https://actsonevnteam.github.io/KV-Guideline-Hub/brands/liphip/agents.json",
+  "index_json": "https://actsonevnteam.github.io/KV-Guideline-Hub/brands/liphip/index.json",
+  "index_md": "INDEX.md",
+  "formats_json": "https://actsonevnteam.github.io/KV-Guideline-Hub/brands/liphip/_shared/FORMATS.json",
+  "formats_md": "FORMATS.md",
+  "brand_master_md": "brand/BRAND.md",
+  "brand_master_json": "brand/data.json",
+  "start_here_md": "https://actsonevnteam.github.io/KV-Guideline-Hub/brands/liphip/START_HERE.md",
+  "i18n_ui": "https://actsonevnteam.github.io/KV-Guideline-Hub/brands/liphip/_i18n/ui.json",
+  "i18n_unit_template": "https://actsonevnteam.github.io/KV-Guideline-Hub/brands/liphip/_i18n/{lang}/{unit_id}.json",
+  "browser_api": "window.KVAgentAPI",
+  "fonts_manifest": "https://actsonevnteam.github.io/KV-Guideline-Hub/brands/liphip/fonts/fonts.json",
+  "fonts_md": "https://actsonevnteam.github.io/KV-Guideline-Hub/brands/liphip/fonts/FONTS.md"
+ },
+ "design_workflow": [
+  "1. Resolve target unit via `agents.json` (`shade_lookup`/`alias_lookup`), `index.json`, or site `?q=<brief>`.",
+  "2. Open `BOARD.webp` of the matched unit + parent line to anchor visual direction.",
+  "3. Read in inheritance order: `brand/BRAND.md` -> `lines/<id>/LINE.md` -> `collections/<id>/COLLECTION.md`.",
+  "4. Snap every zone to `_shared/FORMATS.json` 8px design grids & platform safe zones (`L0` to `L4`).",
+  "5. Use authentic `assets/*.svg` and `assets/*.webp` (never retype custom brush logo LIPHIP).",
+  "6. Start from `templates/*.html`, preserve `html{overflow:hidden;background:...}`, render and visually inspect."
+ ],
+ "counts": {
+  "units_total": 16,
+  "lines": 10,
+  "collections": 5
+ },
+ "shade_lookup": {
+  "01": [
+   "lpg",
+   "gep",
+   "lel",
+   "ebt",
+   "els",
+   "mcc",
+   "tgs"
+  ],
+  "02": [
+   "lpg",
+   "gep",
+   "lel",
+   "ebt",
+   "mcc",
+   "bpp"
+  ],
+  "03": [
+   "gep",
+   "mcc",
+   "bpp"
+  ],
+  "04": [
+   "gep"
+  ],
+  "05": [
+   "gep"
+  ],
+  "back hug": [
+   "llmt"
+  ],
+  "basic collector": [
+   "mcc"
+  ],
+  "beige contour": [
+   "mcc"
+  ],
+  "bird kiss": [
+   "llmt"
+  ],
+  "black": [
+   "lel"
+  ],
+  "bronze gold": [
+   "gep"
+  ],
+  "brown": [
+   "lel"
+  ],
+  "cashmere nudy": [
+   "llmt",
+   "c_nudy_best"
+  ],
+  "clear derma serum": [
+   "els"
+  ],
+  "clr": [
+   "c_glossy_converter"
+  ],
+  "dark brown": [
+   "ebt"
+  ],
+  "deep kiss": [
+   "llmt"
+  ],
+  "deep kiss + plumping gloss": [
+   "c_glossy_converter"
+  ],
+  "fig compote": [
+   "glt",
+   "c_glossy_new_2629"
+  ],
+  "first kiss": [
+   "llmt"
+  ],
+  "french kiss": [
+   "llmt"
+  ],
+  "instagram goddess": [
+   "glt"
+  ],
+  "jujube melting": [
+   "glt",
+   "c_glossy_new_2629"
+  ],
+  "l00": [
+   "llmt",
+   "c_nudy_best"
+  ],
+  "l01": [
+   "llmt",
+   "c_nudy_best"
+  ],
+  "l01+p": [
+   "c_glossy_converter"
+  ],
+  "l02": [
+   "llmt"
+  ],
+  "l03": [
+   "llmt"
+  ],
+  "l04": [
+   "llmt"
+  ],
+  "l05": [
+   "llmt"
+  ],
+  "l05+p": [
+   "c_glossy_converter"
+  ],
+  "l06": [
+   "llmt"
+  ],
+  "l07": [
+   "llmt"
+  ],
+  "l08": [
+   "llmt"
+  ],
+  "l08+p": [
+   "c_glossy_converter"
+  ],
+  "l09": [
+   "llmt"
+  ],
+  "l10": [
+   "llmt",
+   "c_nudy_best"
+  ],
+  "l21": [
+   "glt"
+  ],
+  "l22": [
+   "glt"
+  ],
+  "l23": [
+   "glt"
+  ],
+  "l24": [
+   "glt"
+  ],
+  "l25": [
+   "glt"
+  ],
+  "l26": [
+   "glt",
+   "c_nudy_best",
+   "c_glossy_new_2629"
+  ],
+  "l27": [
+   "glt",
+   "c_glossy_new_2629"
+  ],
+  "l28": [
+   "glt",
+   "c_glossy_new_2629"
+  ],
+  "l29": [
+   "glt",
+   "c_glossy_new_2629"
+  ],
+  "light": [
+   "bpp"
+  ],
+  "light brown": [
+   "ebt"
+  ],
+  "mini flocking puff": [
+   "c_blur_puff"
+  ],
+  "mocha brown": [
+   "gep"
+  ],
+  "multi effect": [
+   "mcc"
+  ],
+  "natural": [
+   "bpp"
+  ],
+  "natural tone": [
+   "tgs"
+  ],
+  "nude mauve": [
+   "glt",
+   "c_glossy_new_2629"
+  ],
+  "nude peach": [
+   "glt",
+   "c_nudy_best",
+   "c_glossy_new_2629"
+  ],
+  "nudy kiss": [
+   "llmt",
+   "c_nudy_best"
+  ],
+  "nudy kiss + plumping gloss": [
+   "c_glossy_converter"
+  ],
+  "origin nudy": [
+   "llmt",
+   "c_nudy_best"
+  ],
+  "pearl brown": [
+   "gep"
+  ],
+  "pink": [
+   "lpg"
+  ],
+  "pink beige": [
+   "gep"
+  ],
+  "pink jisu": [
+   "glt"
+  ],
+  "puff": [
+   "c_blur_puff"
+  ],
+  "real black": [
+   "gep"
+  ],
+  "remarried empress": [
+   "glt"
+  ],
+  "soft hug": [
+   "llmt"
+  ],
+  "sweet hug": [
+   "llmt"
+  ],
+  "transparent": [
+   "lpg"
+  ],
+  "transparent plumper": [
+   "c_glossy_converter"
+  ],
+  "warm hug": [
+   "llmt"
+  ],
+  "warm hug + plumping gloss": [
+   "c_glossy_converter"
+  ],
+  "women's era": [
+   "glt"
+  ],
+  "you look lovely": [
+   "glt"
+  ]
+ },
+ "alias_lookup": {
+  "01": [
+   "lpg",
+   "gep",
+   "lel",
+   "ebt",
+   "els",
+   "mcc",
+   "tgs"
+  ],
+  "01 basic collector": [
+   "mcc"
+  ],
+  "01 dark brown": [
+   "ebt"
+  ],
+  "01 real black": [
+   "gep"
+  ],
+  "02": [
+   "lpg",
+   "gep",
+   "lel",
+   "ebt",
+   "mcc",
+   "bpp"
+  ],
+  "02 beige contour": [
+   "mcc"
+  ],
+  "02 light": [
+   "bpp"
+  ],
+  "02 light brown": [
+   "ebt"
+  ],
+  "02 mocha brown": [
+   "gep"
+  ],
+  "03": [
+   "gep",
+   "mcc",
+   "bpp"
+  ],
+  "03 multi effect": [
+   "mcc"
+  ],
+  "03 natural": [
+   "bpp"
+  ],
+  "03 pearl brown": [
+   "gep"
+  ],
+  "04": [
+   "gep"
+  ],
+  "04 bronze gold": [
+   "gep"
+  ],
+  "05": [
+   "gep"
+  ],
+  "05 pink beige": [
+   "gep"
+  ],
+  "2+1 세트": [
+   "c_glossy_converter"
+  ],
+  "3-color concealer": [
+   "mcc"
+  ],
+  "3색 컨실러": [
+   "mcc"
+  ],
+  "4 point pure eyebrow tattoo pen": [
+   "ebt"
+  ],
+  "4point eyebrow tattoo": [
+   "ebt"
+  ],
+  "4포인트 청순 아이브로우 타투펜": [
+   "ebt"
+  ],
+  "9 colors glossy": [
+   "c_glossy_new_2629"
+  ],
+  "back hug": [
+   "llmt"
+  ],
+  "basic collector": [
+   "mcc"
+  ],
+  "beige contour": [
+   "mcc"
+  ],
+  "best nudy": [
+   "c_nudy_best"
+  ],
+  "best nudy series": [
+   "c_nudy_best"
+  ],
+  "bird kiss": [
+   "llmt"
+  ],
+  "black": [
+   "lel"
+  ],
+  "bling-up glossy": [
+   "glt"
+  ],
+  "blur pact": [
+   "bpp"
+  ],
+  "blur powder pact": [
+   "bpp"
+  ],
+  "blur powder pact × flocking puff": [
+   "c_blur_puff"
+  ],
+  "blur powder puff": [
+   "c_blur_puff"
+  ],
+  "bpp": [
+   "bpp"
+  ],
+  "bronze gold": [
+   "gep"
+  ],
+  "brown": [
+   "lel"
+  ],
+  "bông phấn mini tím": [
+   "c_blur_puff"
+  ],
+  "bông phấn nhung liphip": [
+   "c_blur_puff"
+  ],
+  "bút kẻ mắt nước": [
+   "lel"
+  ],
+  "bút phẩy sợi chân mày": [
+   "ebt"
+  ],
+  "bảng triệt sắc liphip": [
+   "mcc"
+  ],
+  "bộ 3 màu nudy": [
+   "c_nudy_best"
+  ],
+  "c_blur_puff": [
+   "c_blur_puff"
+  ],
+  "c_global_popup": [
+   "c_global_popup"
+  ],
+  "c_glossy_converter": [
+   "c_glossy_converter"
+  ],
+  "c_glossy_new_2629": [
+   "c_glossy_new_2629"
+  ],
+  "c_nudy_best": [
+   "c_nudy_best"
+  ],
+  "cashmere nudy": [
+   "llmt",
+   "c_nudy_best"
+  ],
+  "che khuyết điểm 3 ô liphip": [
+   "mcc"
+  ],
+  "chì kẻ mắt gel liphip": [
+   "gep"
+  ],
+  "clear derma serum": [
+   "els"
+  ],
+  "clear glitter": [
+   "lpg"
+  ],
+  "clr": [
+   "c_glossy_converter"
+  ],
+  "combo son lì và bóng": [
+   "c_glossy_converter"
+  ],
+  "concealer palette": [
+   "mcc"
+  ],
+  "cosmo beauty": [
+   "c_global_popup"
+  ],
+  "coupang no.1": [
+   "llmt"
+  ],
+  "dark brown": [
+   "ebt"
+  ],
+  "deep kiss": [
+   "llmt"
+  ],
+  "deep kiss + plumping gloss": [
+   "c_glossy_converter"
+  ],
+  "derma long active eyelash serum": [
+   "els"
+  ],
+  "display stand": [
+   "c_global_popup"
+  ],
+  "don quijote sold out": [
+   "lpg"
+  ],
+  "dưỡng mi liphip": [
+   "els"
+  ],
+  "ebt": [
+   "ebt"
+  ],
+  "els": [
+   "els"
+  ],
+  "eyebrow tattoo pen": [
+   "ebt"
+  ],
+  "eyelash serum": [
+   "els"
+  ],
+  "fig compote": [
+   "glt",
+   "c_glossy_new_2629"
+  ],
+  "first kiss": [
+   "llmt"
+  ],
+  "flocking puff": [
+   "c_blur_puff"
+  ],
+  "french kiss": [
+   "llmt"
+  ],
+  "g01": [
+   "gep"
+  ],
+  "g02": [
+   "gep"
+  ],
+  "g03": [
+   "gep"
+  ],
+  "g04": [
+   "gep"
+  ],
+  "g05": [
+   "gep"
+  ],
+  "gel eyeliner": [
+   "gep"
+  ],
+  "gel eyeliner pencil": [
+   "gep"
+  ],
+  "gel liner": [
+   "gep"
+  ],
+  "gep": [
+   "gep"
+  ],
+  "global pop-up": [
+   "c_global_popup"
+  ],
+  "global pop-up & retail vmd": [
+   "c_global_popup"
+  ],
+  "gloss plumper": [
+   "lpg"
+  ],
+  "glossy converter": [
+   "lpg",
+   "c_glossy_converter"
+  ],
+  "glossy converter layering duo": [
+   "c_glossy_converter"
+  ],
+  "glossy lip tint": [
+   "glt"
+  ],
+  "glossy melting": [
+   "c_glossy_new_2629"
+  ],
+  "glossy melting extension (l26–l29)": [
+   "c_glossy_new_2629"
+  ],
+  "glossy new colors": [
+   "c_glossy_new_2629"
+  ],
+  "glossy tint": [
+   "glt"
+  ],
+  "glow sunscreen": [
+   "tgs"
+  ],
+  "glt": [
+   "glt"
+  ],
+  "honey combo": [
+   "c_glossy_converter"
+  ],
+  "hug series": [
+   "llmt"
+  ],
+  "incheon duty free": [
+   "c_global_popup"
+  ],
+  "instagram goddess": [
+   "glt"
+  ],
+  "jujube melting": [
+   "glt",
+   "c_glossy_new_2629"
+  ],
+  "kem chống nắng liphip": [
+   "tgs"
+  ],
+  "kem chống nắng nâng tông liphip": [
+   "tgs"
+  ],
+  "kiss series": [
+   "llmt"
+  ],
+  "kolmar bnh": [
+   "tgs"
+  ],
+  "kẻ mày 4 đầu liphip": [
+   "ebt"
+  ],
+  "kẻ mắt gel liphip": [
+   "gep"
+  ],
+  "kẻ mắt nước liphip": [
+   "lel"
+  ],
+  "l00": [
+   "llmt",
+   "c_nudy_best"
+  ],
+  "l00 origin nudy": [
+   "llmt",
+   "c_nudy_best"
+  ],
+  "l01": [
+   "llmt",
+   "c_nudy_best"
+  ],
+  "l01 nudy kiss": [
+   "llmt",
+   "c_nudy_best"
+  ],
+  "l01+p": [
+   "c_glossy_converter"
+  ],
+  "l02": [
+   "llmt"
+  ],
+  "l02 first kiss": [
+   "llmt"
+  ],
+  "l03": [
+   "llmt"
+  ],
+  "l03 bird kiss": [
+   "llmt"
+  ],
+  "l04": [
+   "llmt"
+  ],
+  "l04 french kiss": [
+   "llmt"
+  ],
+  "l05": [
+   "llmt"
+  ],
+  "l05 deep kiss": [
+   "llmt"
+  ],
+  "l05+p": [
+   "c_glossy_converter"
+  ],
+  "l06": [
+   "llmt"
+  ],
+  "l06 sweet hug": [
+   "llmt"
+  ],
+  "l07": [
+   "llmt"
+  ],
+  "l07 soft hug": [
+   "llmt"
+  ],
+  "l08": [
+   "llmt"
+  ],
+  "l08 warm hug": [
+   "llmt"
+  ],
+  "l08+p": [
+   "c_glossy_converter"
+  ],
+  "l09": [
+   "llmt"
+  ],
+  "l09 back hug": [
+   "llmt"
+  ],
+  "l10": [
+   "llmt",
+   "c_nudy_best"
+  ],
+  "l10 cashmere nudy": [
+   "llmt",
+   "c_nudy_best"
+  ],
+  "l21": [
+   "glt"
+  ],
+  "l21 pink jisu": [
+   "glt"
+  ],
+  "l22": [
+   "glt"
+  ],
+  "l22 remarried empress": [
+   "glt"
+  ],
+  "l23": [
+   "glt"
+  ],
+  "l23 women's era": [
+   "glt"
+  ],
+  "l23 womens era": [
+   "glt"
+  ],
+  "l24": [
+   "glt"
+  ],
+  "l24 instagram goddess": [
+   "glt"
+  ],
+  "l25": [
+   "glt"
+  ],
+  "l25 you look lovely": [
+   "glt"
+  ],
+  "l26": [
+   "glt",
+   "c_nudy_best",
+   "c_glossy_new_2629"
+  ],
+  "l26 nude peach": [
+   "glt",
+   "c_nudy_best",
+   "c_glossy_new_2629"
+  ],
+  "l26-l29": [
+   "c_glossy_new_2629"
+  ],
+  "l27": [
+   "glt",
+   "c_glossy_new_2629"
+  ],
+  "l27 fig compote": [
+   "glt",
+   "c_glossy_new_2629"
+  ],
+  "l28": [
+   "glt",
+   "c_glossy_new_2629"
+  ],
+  "l28 jujube melting": [
+   "glt",
+   "c_glossy_new_2629"
+  ],
+  "l29": [
+   "glt",
+   "c_glossy_new_2629"
+  ],
+  "l29 nude mauve": [
+   "glt",
+   "c_glossy_new_2629"
+  ],
+  "lash serum": [
+   "els"
+  ],
+  "layering duo": [
+   "c_glossy_converter"
+  ],
+  "lel": [
+   "lel"
+  ],
+  "light": [
+   "bpp"
+  ],
+  "light brown": [
+   "ebt"
+  ],
+  "lip matte tint": [
+   "llmt"
+  ],
+  "lip plumper": [
+   "lpg"
+  ],
+  "lip plumping gloss": [
+   "lpg"
+  ],
+  "liphip 4 point pure eyebrow tattoo pen": [
+   "ebt"
+  ],
+  "liphip blur powder pact": [
+   "bpp"
+  ],
+  "liphip derma long active eyelash serum": [
+   "els"
+  ],
+  "liphip gel eyeliner pencil": [
+   "gep"
+  ],
+  "liphip glossy lip tint": [
+   "glt"
+  ],
+  "liphip lip plumping gloss": [
+   "lpg"
+  ],
+  "liphip liquid eyeliner": [
+   "lel"
+  ],
+  "liphip longlasting lip matte tint": [
+   "llmt"
+  ],
+  "liphip magic cover concealer": [
+   "mcc"
+  ],
+  "liphip natural tone up glow sunscreen": [
+   "tgs"
+  ],
+  "liquid black": [
+   "lel"
+  ],
+  "liquid brown": [
+   "lel"
+  ],
+  "liquid eye liner": [
+   "lel"
+  ],
+  "liquid eyeliner": [
+   "lel"
+  ],
+  "llmt": [
+   "llmt"
+  ],
+  "long lasting lip matte": [
+   "llmt"
+  ],
+  "longlasting lip matte tint": [
+   "llmt"
+  ],
+  "lpg": [
+   "lpg"
+  ],
+  "magic cover concealer": [
+   "mcc"
+  ],
+  "matte + plumper": [
+   "c_glossy_converter"
+  ],
+  "matte tint": [
+   "llmt"
+  ],
+  "mcc": [
+   "mcc"
+  ],
+  "mini flocking puff": [
+   "c_blur_puff"
+  ],
+  "miyashita park": [
+   "c_global_popup"
+  ],
+  "mocha brown": [
+   "gep"
+  ],
+  "multi effect": [
+   "mcc"
+  ],
+  "musinsa beauty": [
+   "c_global_popup"
+  ],
+  "natural": [
+   "bpp"
+  ],
+  "natural tone": [
+   "tgs"
+  ],
+  "natural tone up glow sunscreen": [
+   "tgs"
+  ],
+  "nude mauve": [
+   "glt",
+   "c_glossy_new_2629"
+  ],
+  "nude peach": [
+   "glt",
+   "c_nudy_best",
+   "c_glossy_new_2629"
+  ],
+  "nudy 3": [
+   "c_nudy_best"
+  ],
+  "nudy 4": [
+   "c_nudy_best"
+  ],
+  "nudy kiss": [
+   "llmt",
+   "c_nudy_best"
+  ],
+  "nudy kiss + plumping gloss": [
+   "c_glossy_converter"
+  ],
+  "nudy series": [
+   "c_nudy_best"
+  ],
+  "origin nudy": [
+   "llmt",
+   "c_nudy_best"
+  ],
+  "pearl brown": [
+   "gep"
+  ],
+  "phấn kiềm dầu liphip": [
+   "bpp"
+  ],
+  "phấn phủ nén liphip": [
+   "bpp"
+  ],
+  "phấn phủ tím liphip": [
+   "bpp"
+  ],
+  "phối son liphip": [
+   "c_glossy_converter"
+  ],
+  "pink": [
+   "lpg"
+  ],
+  "pink beige": [
+   "gep"
+  ],
+  "pink jisu": [
+   "glt"
+  ],
+  "pink plumper": [
+   "lpg"
+  ],
+  "powder pact": [
+   "bpp"
+  ],
+  "puff": [
+   "c_blur_puff"
+  ],
+  "real black": [
+   "gep"
+  ],
+  "remarried empress": [
+   "glt"
+  ],
+  "retail vmd": [
+   "c_global_popup"
+  ],
+  "sammishop": [
+   "c_global_popup"
+  ],
+  "serum dưỡng mi": [
+   "els"
+  ],
+  "shinsegae duty free": [
+   "c_global_popup"
+  ],
+  "showcard": [
+   "c_global_popup"
+  ],
+  "soft hug": [
+   "llmt"
+  ],
+  "son bóng liphip": [
+   "glt"
+  ],
+  "son bóng plumping liphip": [
+   "lpg"
+  ],
+  "son kem lì liphip": [
+   "llmt"
+  ],
+  "son nude liphip": [
+   "c_nudy_best"
+  ],
+  "son tint bóng liphip": [
+   "glt"
+  ],
+  "spf50+ pa++++": [
+   "tgs"
+  ],
+  "sweet hug": [
+   "llmt"
+  ],
+  "t01": [
+   "ebt"
+  ],
+  "t02": [
+   "ebt"
+  ],
+  "tgs": [
+   "tgs"
+  ],
+  "tone up glow suncream": [
+   "tgs"
+  ],
+  "tranexamic acid": [
+   "tgs"
+  ],
+  "transparent": [
+   "lpg"
+  ],
+  "transparent plumper": [
+   "c_glossy_converter"
+  ],
+  "vegan eyelash serum": [
+   "els"
+  ],
+  "warm hug": [
+   "llmt"
+  ],
+  "warm hug + plumping gloss": [
+   "c_glossy_converter"
+  ],
+  "women's era": [
+   "glt"
+  ],
+  "x-banner": [
+   "c_global_popup"
+  ],
+  "you look lovely": [
+   "glt"
+  ],
+  "글로벌 팝업 & 리테일 vmd": [
+   "c_global_popup"
+  ],
+  "글로시 립 틴트": [
+   "glt"
+  ],
+  "글로시 멜팅 신규 컬러 (l26–l29)": [
+   "c_glossy_new_2629"
+  ],
+  "글로시 컨버터": [
+   "lpg",
+   "c_glossy_converter"
+  ],
+  "글로시 틴트": [
+   "glt"
+  ],
+  "꿀조합 레이어링": [
+   "c_glossy_converter"
+  ],
+  "내추럴": [
+   "bpp"
+  ],
+  "내추럴 톤업 글로우 선스크린": [
+   "tgs"
+  ],
+  "내츄럴 톤업 글로우 선크림": [
+   "tgs"
+  ],
+  "누드모브": [
+   "glt",
+   "c_glossy_new_2629"
+  ],
+  "누드피치": [
+   "glt",
+   "c_glossy_new_2629"
+  ],
+  "누디 3종": [
+   "c_nudy_best"
+  ],
+  "누디 4종": [
+   "c_nudy_best"
+  ],
+  "누디키스": [
+   "llmt"
+  ],
+  "눈썹타투펜": [
+   "ebt"
+  ],
+  "다크브라운": [
+   "ebt"
+  ],
+  "더마 롱액티브 아이래쉬 세럼": [
+   "els"
+  ],
+  "딥키스": [
+   "llmt"
+  ],
+  "라이트": [
+   "bpp"
+  ],
+  "라이트브라운": [
+   "ebt"
+  ],
+  "롱래스팅 립 매트": [
+   "llmt"
+  ],
+  "롱래스팅 틴트": [
+   "llmt"
+  ],
+  "리얼블랙": [
+   "gep"
+  ],
+  "리퀴드 아이라이너": [
+   "lel"
+  ],
+  "립 플럼퍼": [
+   "lpg"
+  ],
+  "립 플럼핑 글로스": [
+   "lpg"
+  ],
+  "립매트": [
+   "llmt"
+  ],
+  "립힙 4포인트 청순 아이브로우 타투펜": [
+   "ebt"
+  ],
+  "립힙 best 누디 시리즈": [
+   "c_nudy_best"
+  ],
+  "립힙 글로시 립 틴트": [
+   "glt"
+  ],
+  "립힙 내츄럴 톤업 글로우 선크림": [
+   "tgs"
+  ],
+  "립힙 더마 롱액티브 아이래쉬 세럼": [
+   "els"
+  ],
+  "립힙 롱래스팅 립 매트 틴트": [
+   "llmt"
+  ],
+  "립힙 리퀴드 아이라이너": [
+   "lel"
+  ],
+  "립힙 립 플럼핑 글로스": [
+   "lpg"
+  ],
+  "립힙 매직 커버 컨실러": [
+   "mcc"
+  ],
+  "립힙 블러 파우더 팩트": [
+   "bpp"
+  ],
+  "립힙 젤 아이라이너 펜슬": [
+   "gep"
+  ],
+  "매직 커버 컨실러": [
+   "mcc"
+  ],
+  "매트 + 플럼퍼": [
+   "c_glossy_converter"
+  ],
+  "매트 × 플럼퍼 글로시 컨버터 듀오": [
+   "c_glossy_converter"
+  ],
+  "매트립": [
+   "llmt"
+  ],
+  "멀티 이펙트": [
+   "mcc"
+  ],
+  "면세점": [
+   "c_global_popup"
+  ],
+  "모카브라운": [
+   "gep"
+  ],
+  "무신사 뷰티": [
+   "c_global_popup"
+  ],
+  "물광 플럼퍼": [
+   "lpg"
+  ],
+  "물막 틴트": [
+   "glt"
+  ],
+  "미니 퍼프": [
+   "c_blur_puff"
+  ],
+  "백허그": [
+   "llmt"
+  ],
+  "버드키스": [
+   "llmt"
+  ],
+  "베스트 누디": [
+   "c_nudy_best"
+  ],
+  "베이지 컨투어": [
+   "mcc"
+  ],
+  "베이직 컬렉터": [
+   "mcc"
+  ],
+  "붓펜 아이라이너": [
+   "lel"
+  ],
+  "브라운 아이라이너": [
+   "lel"
+  ],
+  "브론즈골드": [
+   "gep"
+  ],
+  "블랙 아이라이너": [
+   "lel"
+  ],
+  "블러 파우더 팩트": [
+   "bpp"
+  ],
+  "블러 파우더 팩트 × 후로킹 퍼프": [
+   "c_blur_puff"
+  ],
+  "블러 파우더 퍼프": [
+   "c_blur_puff"
+  ],
+  "블러 팩트": [
+   "bpp"
+  ],
+  "비건 속눈썹 세럼": [
+   "els"
+  ],
+  "삼미샵": [
+   "c_global_popup"
+  ],
+  "소프트허그": [
+   "llmt"
+  ],
+  "속눈썹 영양제": [
+   "els"
+  ],
+  "쇼카드": [
+   "c_global_popup"
+  ],
+  "스위트허그": [
+   "llmt"
+  ],
+  "신규 4색": [
+   "c_glossy_new_2629"
+  ],
+  "아이래쉬 세럼": [
+   "els"
+  ],
+  "아이브로우 타투펜": [
+   "ebt"
+  ],
+  "여성시대": [
+   "glt"
+  ],
+  "예쁨있지": [
+   "glt"
+  ],
+  "오리진누디": [
+   "llmt",
+   "c_nudy_best"
+  ],
+  "오일 컨트롤 파우더": [
+   "bpp"
+  ],
+  "웜허그": [
+   "llmt"
+  ],
+  "인스타여신": [
+   "glt"
+  ],
+  "재혼황후": [
+   "glt"
+  ],
+  "젤 아이라이너": [
+   "gep"
+  ],
+  "젤 아이라이너 펜슬": [
+   "gep"
+  ],
+  "주주베멜팅": [
+   "glt",
+   "c_glossy_new_2629"
+  ],
+  "진열대": [
+   "c_global_popup"
+  ],
+  "캐시미어누디": [
+   "llmt",
+   "c_nudy_best"
+  ],
+  "컨실러 팔레트": [
+   "mcc"
+  ],
+  "톤업 선크림": [
+   "tgs"
+  ],
+  "트라넥삼산 선크림": [
+   "tgs"
+  ],
+  "트임라이너": [
+   "gep"
+  ],
+  "팝업스토어": [
+   "c_global_popup"
+  ],
+  "퍼스트키스": [
+   "llmt"
+  ],
+  "펄브라운": [
+   "gep"
+  ],
+  "프렌치키스": [
+   "llmt"
+  ],
+  "픽콤포트": [
+   "glt",
+   "c_glossy_new_2629"
+  ],
+  "핑크베이지": [
+   "gep"
+  ],
+  "핑크지수": [
+   "glt"
+  ],
+  "후로킹 퍼프": [
+   "c_blur_puff"
+  ]
+ }
+}

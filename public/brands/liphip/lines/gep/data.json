@@ -1,0 +1,818 @@
+{
+ "schema": "kv-v2",
+ "brand": "LIPHIP",
+ "kind": "line",
+ "id": "gep",
+ "name": "LIPHIP Gel Eyeliner Pencil",
+ "product_type": "chì kẻ mắt dạng gel đa năng (gel eyeliner pencil)",
+ "catalog": "LIPHIP/gep",
+ "use_when": "Thiết kế ảnh/video cho LIPHIP Gel Eyeliner Pencil (5 màu 01 Real Black – 05 Pink Beige, kẻ mở rộng 3 góc mắt + kiêm phấn mắt nhũ).",
+ "aliases": [
+  "Gel Eyeliner Pencil",
+  "Gel Eyeliner",
+  "Gel Liner",
+  "chì kẻ mắt gel LIPHIP",
+  "kẻ mắt gel LIPHIP",
+  "젤 아이라이너 펜슬",
+  "젤 아이라이너",
+  "트임라이너",
+  "GEP",
+  "01 Real Black",
+  "02 Mocha Brown",
+  "03 Pearl Brown",
+  "04 Bronze Gold",
+  "05 Pink Beige",
+  "G01",
+  "G02",
+  "G03",
+  "G04",
+  "G05",
+  "리얼블랙",
+  "모카브라운",
+  "펄브라운",
+  "브론즈골드",
+  "핑크베이지"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Real Black",
+   "hex": "#1C1918",
+   "tone": "Cool",
+   "finish": "Matte Gel",
+   "vn_chart": "Đen tuyền sắc nét giúp định hình đường viền mí sâu và rõ nét.",
+   "hex_from": "GEP Detail KO Swatch #1"
+  },
+  {
+   "code": "02",
+   "name": "Mocha Brown",
+   "hex": "#654136",
+   "tone": "Warm",
+   "finish": "Matte Gel",
+   "vn_chart": "Nâu espresso đậm ấm — bước 1 mở đuôi mắt mềm mại tự nhiên.",
+   "hex_from": "GEP Detail KO Swatch #2"
+  },
+  {
+   "code": "03",
+   "name": "Pearl Brown",
+   "hex": "#7E5647",
+   "tone": "Warm",
+   "finish": "Subtle Pearl",
+   "vn_chart": "Nâu ánh nhũ mịn — bước 2 mở rộng mí dưới giúp mắt to tròn.",
+   "hex_from": "GEP Detail KO Swatch #3"
+  },
+  {
+   "code": "04",
+   "name": "Bronze Gold",
+   "hex": "#C7926A",
+   "tone": "Warm",
+   "finish": "Shimmer Gel",
+   "vn_chart": "Vàng đồng ấm lấp lánh tạo điểm nhấn bầu mắt & đuôi mắt sang trọng.",
+   "hex_from": "GEP Detail KO Swatch #4"
+  },
+  {
+   "code": "05",
+   "name": "Pink Beige",
+   "hex": "#E0A592",
+   "tone": "Neutral",
+   "finish": "Pearl Bright",
+   "vn_chart": "Hồng be ánh ngọc — bước 3 bắt sáng khóe mắt & tạo bọng mắt aegyo-sal.",
+   "hex_from": "GEP Detail KO Swatch #5"
+  }
+ ],
+ "story": "Chì kẻ mắt dạng gel kem mượt đa năng 3 trong 1 (kẻ viền mí, mở rộng 3 góc mắt trước–đuôi–mí dưới và tán màu mắt nhũ) với khả năng bám lì không lem tới 12 giờ. Thân chì đen nhám tối giản in logo LIPHIP sắc nét, đuôi chì mã màu giúp chọn nhanh 5 sắc độ từ 01 Real Black đến 05 Pink Beige.",
+ "mood_keywords": [
+  "Studio chì vẽ tối giản",
+  "5 cây chì xếp quạt vẽ nét",
+  "Băng nâu đất chữ viết tay",
+  "Nét vẽ nguệch ngoạc 5 màu",
+  "Sơ đồ Triple Make-up",
+  "Dải chân đen sắc gọn"
+ ],
+ "signature": [
+  "Đầu trang nền trắng sạch gồm 3 khung hashtag hình chữ nhật viền mảnh (#CreamyTexture #LongLasting #SmudgeProof) + chữ Editorial Serif mảnh 'Gel Eye Liner Pencil'",
+  "Hình ảnh 5 cây chì đen xếp quạt kéo 5 đường thẳng nét vẽ chéo sắc lẹm + dải chân đen đậm chứa khung chữ viền trắng mảnh '[ KHÔNG LEM · SMUDGE-PROOF ]'",
+  "Dải băng nâu đất terracotta #B87E6B chứa chữ viết tay nghiêng trắng ('#Color Information' & 'Triple Make-up')",
+  "Nét vẽ chì gel nguệch ngoạc bằng tay (hand-drawn wavy scribble swatch) đặt ngay sau mỗi cây chì cho từng màu (#1 Real Black → #5 Pink Beige)",
+  "Sơ đồ mắt 3 bước 'Triple Make-up' chia 3 ô nâu đậm #654136 → nâu đồng #B26E5B → be hồng #E0A592 với đường chấm nét đứt chỉ rõ 3 vùng khóe trong / đuôi mắt / bọng mắt",
+  "Số thứ tự mảnh màu nâu đồng #C29B8E (01 / 02 / 03 / 04) + luôn sửa lỗi HQ cũ 'Bronge Gold' → 'Bronze Gold'"
+ ],
+ "sources": [
+  {
+   "file": "LIPHIP_BRAND_KIT/LIPHIP Gel Eyeliner Pencil/",
+   "what": "Kho asset HQ chính thức (Concept Shot, Description, Nukki, SKU, Swatch)"
+  },
+  {
+   "file": "LIPHIP_BRAND_KIT/02_Brand_Introduction_&_Guideline/liphip_brand-intro-global-ko-261218-v8_01.pdf",
+   "what": "Thông số SKU, mã JAN, doanh số & vị thế phân phối toàn cầu"
+  },
+  {
+   "file": "LIPHIP_BRAND_KIT/05_Print_Collateral/liphip_print-showcard-260929_01.pdf",
+   "what": "Mã màu định danh dòng & 3 điểm nhấn Showcard chính thức"
+  },
+  {
+   "file": "OFFICIAL_WEB/liphip.co.kr · liphip.jp · liphip.vn",
+   "what": "Đối chiếu bảng màu & tên gọi chính thức đa quốc gia"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "GEP Detail KO Drawing Canvas",
+   "use": "Nền trắng studio sạch làm nổi 5 thân chì đen & đường kẻ thẳng"
+  },
+  {
+   "role": "nền",
+   "hex": "#FAF6F3",
+   "from": "GEP Warm Paper Card & Podium",
+   "use": "Kem ấm nhạt cho khu vực 5 nét vẽ chì & bục studio"
+  },
+  {
+   "role": "nền",
+   "hex": "#F3E5DC",
+   "from": "GEP Clean Architectural Concept Podium",
+   "use": "Cát đào ấm tôn 5 sắc chì từ đen đến hồng be"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#654136",
+   "from": "GEP Showcard Line Color & Step 1 Badge",
+   "use": "Nâu Espresso chủ đạo đại diện dòng GEP & Bước 1 Mở đuôi mắt"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#B87E6B",
+   "from": "GEP Terracotta Ribbon & Step 2 Badge",
+   "use": "Đất nung ấm cho băng keo '#Color Information' & Bước 2 Mở mí dưới"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#E0A592",
+   "from": "GEP Pink Beige & Step 3 Badge",
+   "use": "Hồng be dịu cho Bước 3 Bọng mắt & chi tiết chữ nghiêng trên nền đen"
+  },
+  {
+   "role": "chữ",
+   "hex": "#231F20",
+   "from": "GEP Serif Title & Hashtag Text",
+   "use": "Đen mực tinh gọn cho tiêu đề Serif 'Gel Eye Liner Pencil'"
+  },
+  {
+   "role": "nền",
+   "hex": "#1C1918",
+   "from": "GEP Bottom Smudge-Proof Footer Band",
+   "use": "Đen tuyền ở chân bố cục làm nổi hộp viền trắng [KHÔNG LEM TRÔI]"
+  },
+  {
+   "role": "viền",
+   "hex": "#8E7A74",
+   "from": "GEP 3 Rectangular Hashtag Frames",
+   "use": "Viền nâu xám mảnh 1.5px cho 3 khung hashtag vuông góc"
+  },
+  {
+   "role": "viền",
+   "hex": "#E8DFDA",
+   "from": "GEP Studio Grid Dividers",
+   "use": "Đường chia mảnh giữa khung ảnh và thẻ 5 nét vẽ"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#7E5647",
+   "from": "GEP #3 Pearl Brown Swatch",
+   "use": "Nâu nhũ mịn mở mí dưới"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#C7926A",
+   "from": "GEP #4 Bronze Gold Swatch",
+   "use": "Vàng đồng nhũ ấm"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Warm Espresso 3-Step Progression",
+   "angle": 90,
+   "stops": [
+    [
+     "#654136",
+     0
+    ],
+    [
+     "#B87E6B",
+     50
+    ],
+    [
+     "#E0A592",
+     100
+    ]
+   ],
+   "from": "GEP Triple Make-up Step 1 → Step 2 → Step 3"
+  },
+  {
+   "name": "Studio Sand Paper",
+   "angle": 180,
+   "stops": [
+    [
+     "#FFFFFF",
+     0
+    ],
+    [
+     "#FAF6F3",
+     100
+    ]
+   ],
+   "from": "GEP Drawing Studio Stage"
+  }
+ ],
+ "typography": [
+  {
+   "role": "3 Khung Hashtag Chữ Nhật Mảnh",
+   "font_original": "Pretendard Medium",
+   "font_kit": "Be Vietnam Pro Medium",
+   "font_kit_file": "fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 20,
+   "tracking": 10,
+   "leading": 1.0,
+   "case": "sentence",
+   "color": "#5D4A44",
+   "effects": "đóng khung chữ nhật mảnh 1.5px #8E7A74, không bo tròn",
+   "sample": "#CreamyTexture · #2mmSlimGel · #Waterproof",
+   "from": "GEP Detail KO Top Hashtags"
+  },
+  {
+   "role": "Tiêu đề Serif Tối Giản (Gel Eye Liner Pencil)",
+   "font_original": "Adobe Caslon Pro Regular / Baskerville",
+   "font_kit": "SFU Baskerville Book",
+   "font_kit_file": "fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 64,
+   "tracking": 10,
+   "leading": 1.08,
+   "case": "title",
+   "color": "#231F20",
+   "effects": "thanh mảnh cổ điển chuẩn studio vẽ tay",
+   "sample": "Gel Eye Liner Pencil",
+   "from": "GEP Detail KO Hero"
+  },
+  {
+   "role": "Băng Keo Đất Nung Chữ Nghiêng Trắng",
+   "font_original": "Adobe Caslon Pro Italic",
+   "font_kit": "SFU Baskerville Book Italic",
+   "font_kit_file": "fonts/SFUBaskervilleBookItalic.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 32,
+   "tracking": 10,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "chữ trắng nghiêng nằm gọn trong dải đất nung #B87E6B",
+   "sample": "#Color Information · Triple Make-up",
+   "from": "GEP Detail KO Section Ribbons"
+  },
+  {
+   "role": "Nhãn Bước Triple Make-up & Tên Màu",
+   "font_original": "Paperlogy-7Bold / Be Vietnam Pro Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 24,
+   "tracking": -10,
+   "leading": 1.25,
+   "case": "sentence",
+   "color": "#654136",
+   "effects": "gắn trong 3 khối màu chuyển bậc Nâu → Đất nung → Hồng be",
+   "sample": "STEP 1 Mở đuôi mắt (#2 Mocha) · STEP 2 Mở mí dưới (#3 Pearl)",
+   "from": "GEP Detail KO Triple Make-up"
+  },
+  {
+   "role": "Khung Chữ Trắng Chân Đế Đen",
+   "font_original": "SVN-Gilroy Bold CAPS",
+   "font_kit": "SVN-Gilroy Bold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 24,
+   "tracking": 120,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "khung viền trắng 1.5px đặt trên dải đen #1C1918",
+   "sample": "[ KHÔNG LEM TRÔI · SMUDGE-PROOF ]",
+   "from": "GEP Detail KO Waterproof Footer"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "gep_drawing_studio",
+   "text": "Gel Eye Liner Pencil · #Color Information",
+   "desc": "Khóa chữ studio kẻ mắt Hàn hiện đại: tiêu đề sans gọn sắc 'Gel Eye Liner Pencil' đặt trên băng màu đất nung mảnh mang chữ viết tay bút nét nhỏ '#Color Information' chuẩn Detail KO.",
+   "asset": "assets/gep__lettering__title_dark.webp",
+   "svg": "assets/gep__lettering__title_dark.svg",
+   "svg_source": "bcpp_spec_vector",
+   "svg_note": "SVG Drawing Studio + Terracotta Tape + Hand-Drawn Gel Strokes từ Detail KO HQ",
+   "variants": [
+    "assets/gep__lettering__title_white.webp"
+   ],
+   "svg_variants": [
+    "assets/gep__lettering__title_white.svg"
+   ],
+   "font_original": "Refined Serif + Script on Terracotta Tape (GEP Detail HQ)",
+   "recipe": "3 khung hashtag chữ nhật viền 1.5px + SFU Baskerville Book Regular + băng #B87E6B chứa chữ nghiêng trắng + nét vẽ bút gel lượn tay.",
+   "ai_prompt": "Minimalist Korean drawing studio typography for 'Gel Eye Liner Pencil': three thin rectangular hashtag boxes on top, elegant serif title, terracotta ribbon with italic white '#Color Information', hand-drawn brown and bronze eyeliner strokes below, transparent background.",
+   "when": "Feed 4:5, Story hướng dẫn Triple Make-up, bảng 5 màu chì kẻ mắt",
+   "dont": [
+    "KHÔNG lặp lỗi chính tả HQ cũ 'Bronge Gold' — luôn viết 'Bronze Gold'"
+   ],
+   "ink_tone": "dark",
+   "light_stage_asset": "assets/gep__lettering__title_dark.webp",
+   "dark_stage_asset": "assets/gep__lettering__title_white.webp",
+   "source_font": "Neo-Grotesque Sans + Hand-Written Pen Script on Terracotta Tape (GEP Detail HQ)"
+  }
+ ],
+ "elements": [
+  {
+   "id": "gep_hashtag_frames",
+   "name": "3 Khung Hashtag Chữ Nhật Mảnh",
+   "type": "badge",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/gep__element__hashtag_frames.webp",
+   "desc": "3 khung viền chữ nhật mảnh #8E7A74 (#CreamyTexture · #2mmSlimGel · #SmudgeProof) đặt ngay đỉnh bố cục mở màn.",
+   "spec": "Giữ góc vuông sắc nét 0px radius, tránh bo tròn thành pill.",
+   "when": "Đầu trang Feed 4:5, Story, bài giới thiệu chất gel",
+   "placement": "Đỉnh bố cục ngay trên logo",
+   "svg": "assets/gep__element__hashtag_frames.svg"
+  },
+  {
+   "id": "gep_smudge_box_black",
+   "name": "Chân Đế Đen + Khung Viền Trắng [KHÔNG LEM]",
+   "type": "divider",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/gep__element__smudge_box_black.webp",
+   "desc": "Dải chân trang đen tuyền #1C1918 với chữ trắng đóng khung sắc nét kết hợp chữ nghiêng hồng be 'Triple Make-up'.",
+   "spec": "Tràn ngang 100% ở chân bố cục Feed 4:5 hoặc card 1:1.",
+   "when": "Chân Feed 4:5, ảnh quảng cáo chống lem trôi",
+   "placement": "Mép dưới khung thiết kế",
+   "svg": "assets/gep__element__smudge_box_black.svg"
+  },
+  {
+   "id": "gep_scribble_5",
+   "name": "5 Nét Vẽ Chì Gel Lượn Sóng (#1–#5)",
+   "type": "swatch",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/gep__element__scribble_5shades.webp",
+   "svg": "assets/gep__element__scribble_5shades.svg",
+   "desc": "5 nét vẽ chì gel mềm mượt bằng tay ứng với đúng 5 màu #1 Real Black → #5 Pink Beige (cả màu lì lẫn màu nhũ).",
+   "spec": "Đặt sau thân cây chì hoặc trong bảng Color Choice.",
+   "when": "Giới thiệu chất kem gel mềm lướt êm & so sánh 5 sắc độ",
+   "placement": "Thẻ bảng màu hoặc phía sau thân chì đen"
+  },
+  {
+   "id": "gep_triple_steps",
+   "name": "Thang 3 Bước 'Triple Make-up' (Nâu → Đồng → Be Hồng)",
+   "type": "card",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/gep__element__triple_step_badges.webp",
+   "svg": "assets/gep__element__triple_step_badges.svg",
+   "desc": "Bộ 3 thẻ STEP 1 (#654136 Đuôi mắt) · STEP 2 (#B26E5B Mí dưới) · STEP 3 (#E0A592 Khóe & Bọng mắt) chuẩn hướng dẫn Triple Make-up của HQ.",
+   "spec": "Xếp dọc bên trái ảnh mắt có đường chấm nét đứt hoặc xếp ngang 3 cột.",
+   "when": "Hướng dẫn kẻ mắt mở góc 3 chiều",
+   "placement": "Bên cạnh ảnh mắt minh họa hoặc chân Story"
+  },
+  {
+   "id": "gep_product_hero",
+   "name": "Nukki sản phẩm chính — Gel Eyeliner Pencil",
+   "type": "product",
+   "origin": "hq_psd",
+   "asset": "assets/gep__product__hero.webp",
+   "desc": "Ảnh tách nền trong suốt (Nukki RGBA) của LIPHIP Gel Eyeliner Pencil.",
+   "spec": "Nền trong suốt hoàn toàn, canh trục thẳng, sẵn sàng đặt lên lớp L2.",
+   "when": "Ảnh chính sàn TMĐT, Feed 4:5, Story 9:16 và bảng so sánh dòng",
+   "placement": "Trung tâm hoặc lệch trục 1/3 ở lớp L2"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "gep_feed_4x5",
+   "name": "Bố cục Feed 4:5 — Giấy Vẽ 5 Cây Chì & Nét Vẽ Tay",
+   "format": "4x5",
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "baseline": 8,
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ],
+    "formula": "48 + 12×60 + 11×24 + 48 = 1080 px"
+   },
+   "ref": "templates/feed_4x5.webp",
+   "rules": [
+    "L0/L1: Nền trắng giấy vẽ #FFFFFF / kem nhẹ #FBF7F5, kết chân bằng khối đen #1C1918 sắc gọn.",
+    "L2: Cây chì đen nắp đồng + ảnh cận mắt rõ nét kẻ mảnh và ánh nhũ #3/#4/#5.",
+    "L3/L4: Khung hashtag viền 1.5px, băng nâu đất #B87E6B, nét vẽ nguệch ngoạc màu thật."
+   ],
+   "zones": [
+    {
+     "name": "3 Khung Hashtag Chữ Nhật & Tiêu đề Serif + Băng Đất Nung",
+     "layer": 3,
+     "x": 0.052,
+     "y": 0.036,
+     "w": 0.896,
+     "h": 0.207,
+     "px": [
+      56,
+      48,
+      968,
+      280
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "#CreamyTexture · Gel Eye Liner Pencil · #Color Information"
+    },
+    {
+     "name": "Cột Trái: 2 Ảnh Studio Kiến Trúc 5 Chì Sạch",
+     "layer": 2,
+     "x": 0.052,
+     "y": 0.265,
+     "w": 0.465,
+     "h": 0.606,
+     "px": [
+      56,
+      358,
+      502,
+      818
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "clean_podium_5pencils + clean_flatlay_5pencils"
+    },
+    {
+     "name": "Cột Phải: 5 Nét Vẽ Lượn Sóng + 3 Bước Triple Make-up",
+     "layer": 3,
+     "x": 0.539,
+     "y": 0.265,
+     "w": 0.409,
+     "h": 0.606,
+     "px": [
+      582,
+      358,
+      442,
+      818
+     ],
+     "grid_cols": "cột 7–12",
+     "content": "scribble_5shades + triple_step_badges"
+    },
+    {
+     "name": "Chân Đế Đen + Hộp Viền Trắng [KHÔNG LEM TRÔI]",
+     "layer": 4,
+     "x": 0.0,
+     "y": 0.917,
+     "w": 1.0,
+     "h": 0.083,
+     "px": [
+      0,
+      1238,
+      1080,
+      112
+     ],
+     "grid_cols": "full",
+     "content": "#1C1918 · KHÔNG LEM TRÔI · Triple Make-up Studio"
+    }
+   ]
+  },
+  {
+   "id": "gep_story_9x16",
+   "name": "Bố cục Story 9:16 — Hướng Dẫn Triple Make-up 3 Bước",
+   "format": "9x16",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "baseline": 8,
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ],
+    "formula": "120 + 6×108 + 5×24 + 192 = 1080 px"
+   },
+   "ref": "templates/story_9x16.webp",
+   "rules": [
+    "Tiêu đề giấy vẽ + ảnh hướng dẫn Triple Make-up 3 vùng mắt + 3 thẻ STEP nâu-đồng-be + thanh chân đen.",
+    "Nền trắng + chữ đen #231F20 + điểm nhấn 3 cấp nâu (#654136 / #B87E6B / #E0A592). Chữ trắng đặt trong dải chân đen #1C1918 hoặc băng nâu đất."
+   ],
+   "zones": [
+    {
+     "name": "Header Kẻ Mảnh & Lettering Gel Eyeliner",
+     "layer": 3,
+     "x": 0.089,
+     "y": 0.149,
+     "w": 0.822,
+     "h": 0.172,
+     "px": [
+      96,
+      286,
+      888,
+      330
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "gep__lettering__title_dark.webp"
+    },
+    {
+     "name": "Ảnh Cận Bước Triple Make-up & 3 Thẻ Bước",
+     "layer": 2,
+     "x": 0.089,
+     "y": 0.331,
+     "w": 0.822,
+     "h": 0.396,
+     "px": [
+      96,
+      636,
+      888,
+      760
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "triple_makeup_steps + 3 thẻ bước Nâu→Hồng be"
+    },
+    {
+     "name": "Chân Đế Đen Waterproof",
+     "layer": 4,
+     "x": 0.089,
+     "y": 0.75,
+     "w": 0.822,
+     "h": 0.072,
+     "px": [
+      96,
+      1440,
+      888,
+      138
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "KHÔNG LEM · WATERPROOF · 5 Shades"
+    }
+   ]
+  },
+  {
+   "id": "gep_ecom_1x1",
+   "name": "Bố cục 1:1 — Studio 5 Cây Chì Kiến Trúc, 5 Nét Vẽ & 3 Bước Triple",
+   "format": "1x1",
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "baseline": 8,
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ],
+    "formula": "48 + 12×60 + 11×24 + 48 = 1080 px"
+   },
+   "ref": "templates/card_1x1.webp",
+   "rules": [
+    "Mẫu vuông 1:1 chuyên biệt của riêng dòng LIPHIP Gel Eyeliner Pencil — trưng bày sản phẩm sạch kết hợp infographic & mã màu đặc trưng.",
+    "Bám lưới 12 cột 8 px (biên 48 px), sẵn sàng xuất ảnh sàn TMĐT, Carousel Instagram hoặc Catalog sản phẩm."
+   ],
+   "zones": [
+    {
+     "name": "Header Logo, Băng Đất Nung & Serif",
+     "layer": 3,
+     "x": 0.044,
+     "y": 0.035,
+     "w": 0.911,
+     "h": 0.133,
+     "px": [
+      48,
+      38,
+      984,
+      144
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "Gel Eye Liner Pencil + #2mmSlimGel"
+    },
+    {
+     "name": "Ảnh Studio 5 Chì Trên Bục Kiến Trúc",
+     "layer": 2,
+     "x": 0.044,
+     "y": 0.196,
+     "w": 0.459,
+     "h": 0.674,
+     "px": [
+      48,
+      212,
+      496,
+      728
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "gep__ref__clean_podium_5pencils.webp"
+    },
+    {
+     "name": "5 Nét Vẽ Kem + 3 Thẻ Bước Triple Make-up",
+     "layer": 3,
+     "x": 0.524,
+     "y": 0.196,
+     "w": 0.431,
+     "h": 0.674,
+     "px": [
+      566,
+      212,
+      466,
+      728
+     ],
+     "grid_cols": "cột 7–12",
+     "content": "scribble_5shades + triple_step_badges"
+    },
+    {
+     "name": "Chân Đế Đen Smudge-Proof",
+     "layer": 4,
+     "x": 0.0,
+     "y": 0.904,
+     "w": 1.0,
+     "h": 0.096,
+     "px": [
+      0,
+      976,
+      1080,
+      104
+     ],
+     "grid_cols": "full",
+     "content": "gep__element__smudge_box_black.webp"
+    }
+   ]
+  }
+ ],
+ "graphic_system": {
+  "dna": "Warm Espresso Drawing Studio: nền giấy vẽ trắng tinh tế, khung hashtag vuông mảnh, 5 nét chì vẽ tay nguệch ngoạc, thang 3 màu nâu-đồng-be của Triple Make-up và dải chân đen [KHÔNG LEM] tương phản rõ rệt.",
+  "density": {
+   "9x16": "Tiêu đề giấy vẽ + ảnh hướng dẫn Triple Make-up 3 vùng mắt + 3 thẻ STEP nâu-đồng-be + thanh chân đen.",
+   "4x5": "3 khung hashtag đỉnh + ảnh 5 cây chì xếp quạt trái + 5 nét vẽ gel & 3 bước Triple Make-up phải + dải chân đen đáy.",
+   "1x1": "Nền trắng sạch + 5 cây chì kèm 5 nét vẽ ngắn màu thật + nhãn #1–#5.",
+   "16x9": "Bìa ngang: ảnh 5 cây chì xếp chéo + băng nâu đất #Color Information."
+  },
+  "layer_rules": [
+   "L0/L1: Nền trắng giấy vẽ #FFFFFF / kem nhẹ #FBF7F5, kết chân bằng khối đen #1C1918 sắc gọn.",
+   "L2: Cây chì đen nắp đồng + ảnh cận mắt rõ nét kẻ mảnh và ánh nhũ #3/#4/#5.",
+   "L3/L4: Khung hashtag viền 1.5px, băng nâu đất #B87E6B, nét vẽ nguệch ngoạc màu thật."
+  ],
+  "surface_pairing": "Nền trắng + chữ đen #231F20 + điểm nhấn 3 cấp nâu (#654136 / #B87E6B / #E0A592). Chữ trắng đặt trong dải chân đen #1C1918 hoặc băng nâu đất.",
+  "recommended_combos": [
+   "Feed 4:5 Studio: 3 khung hashtag + 5 cây chì xếp quạt + 5 nét vẽ tay + dải chân đen.",
+   "Tutorial Story 9:16: Sơ đồ 3 bước Triple Make-up + ảnh mắt có đường chấm nét đứt."
+  ],
+  "forbidden": [
+   "KHÔNG dùng màu hồng kẹo/tím lavender hay bong bóng 3D — giữ tinh thần studio chì vẽ thanh lịch, sắc gọn.",
+   "KHÔNG viết sai 'Bronge Gold' — luôn dùng 'Bronze Gold'."
+  ]
+ },
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "gep__product__hero.webp"
+   ],
+   "note": "Mẫu Feed 4:5 bám lưới 12 cột 8 px, sẵn sàng thay ảnh & mã màu"
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "gep__product__hero.webp"
+   ],
+   "note": "Mẫu Story / Reels 9:16 bám hộp an toàn x 120–888, y 288–1248"
+  },
+  {
+   "id": "card_1x1",
+   "format": "1x1",
+   "html": "templates/card_1x1.html",
+   "uses": [
+    "gep__product__hero.webp"
+   ],
+   "note": "Bố cục 1:1 — Studio 5 Cây Chì Kiến Trúc, 5 Nét Vẽ & 3 Bước Triple"
+  }
+ ],
+ "refs": [
+  {
+   "file": "refs/gep__ref__clean_podium_5pencils.webp",
+   "shows": "HQ Concept Studio sạch (không chữ): 5 cây chì Gel Eyeliner đứng trên bục kiến trúc cát đào"
+  },
+  {
+   "file": "refs/gep__ref__clean_flatlay_5pencils.webp",
+   "shows": "HQ Concept Studio sạch: 5 cây chì kẻ mắt xếp hình học trên nền kem ấm"
+  },
+  {
+   "file": "refs/gep__ref__clean_model_eye.webp",
+   "shows": "HQ Brand Model sạch: Chân dung cận mắt sắc nét tôn đường kẻ mí mềm"
+  },
+  {
+   "file": "refs/gep__ref__hq_hero_5pencils.webp",
+   "shows": "HQ Detail KO Hero: 3 khung hashtag + 5 cây chì xếp quạt vẽ nét + dải chân đen [번짐 걱정 NO]"
+  },
+  {
+   "file": "refs/gep__ref__hq_triple_makeup_steps.webp",
+   "shows": "HQ Detail KO: Sơ đồ Triple Make-up 3 bậc màu nâu-đồng-be kèm đường nét đứt quanh mắt"
+  },
+  {
+   "file": "refs/gep__ref__hq_scribble_swatches.webp",
+   "shows": "HQ Detail KO: Nét vẽ chì nguệch ngoạc sau từng cây chì đen cho từng màu"
+  },
+  {
+   "file": "refs/gep__ref__hq_color_info_tape.webp",
+   "shows": "HQ Detail KO: Dải băng nâu đất #Color Information & danh sách 5 màu"
+  },
+  {
+   "file": "refs/gep__ref__deck_hero.webp",
+   "shows": "EN Brand Intro p18 — 5 cây chì đen cùng tia nét kẻ hình học trên nền trắng"
+  },
+  {
+   "file": "refs/gep__ref__deck_points.webp",
+   "shows": "EN Brand Intro p19 — Triple Eye-Opening Before/After 3 góc mắt"
+  },
+  {
+   "file": "refs/gep__ref__showcard.webp",
+   "shows": "Showcard chính thức #654136"
+  },
+  {
+   "file": "refs/gep__ref__concept_podium.webp",
+   "shows": "Concept shot 5 cây chì đứng trên khối hình học màu be đào"
+  },
+  {
+   "file": "refs/gep__ref__sku_5colors.webp",
+   "shows": "Ảnh SKU đầy đủ 5 sắc màu kèm hộp đen"
+  },
+  {
+   "file": "refs/gep__ref__detail_hero.webp",
+   "shows": "Hero detail page Gel Eyeliner Pencil"
+  }
+ ],
+ "do": [
+  "Ưu tiên ảnh bục kiến trúc sạch (`clean_podium_5pencils`) kết hợp 5 nét vẽ chì lượn sóng chuẩn 5 mã HEX thật.",
+  "Luôn giữ hệ 3 màu bậc thang Nâu Espresso (#654136) → Đất nung (#B87E6B) → Hồng be (#E0A592) cho sơ đồ 3 bước Triple Make-up.",
+  "Dùng khung chữ nhật góc vuông (0–2px radius) cho 3 hashtag đỉnh và hộp [KHÔNG LEM TRÔI] ở chân đen #1C1918.",
+  "Trình bày rõ lợi ích đầu gel mảnh 2mm lướt êm không kéo mí, cố định nhanh chống lem dầu."
+ ],
+ "dont": [
+  "KHÔNG để chữ Hàn bị cắt dở trên ảnh ghép của Detail Page lọt vào template thiết kế mới.",
+  "KHÔNG dùng hồng neon hay tím lavender phá vỡ tinh thần Warm Espresso Drawing Studio.",
+  "KHÔNG bỏ dải băng đất nung #B87E6B hay chân đế đen tương phản."
+ ],
+ "imagery": {
+  "lighting": "Ánh sáng studio ấm dịu có bóng đổ kiến trúc sắc nét làm nổi thân chì đen và lõi màu 2mm.",
+  "model": "Cận cảnh đôi mắt Á Đông kẻ mí gọn gàng + bọng mắt tự nhiên bằng #2, #3 và #5.",
+  "props": "Bục khối hình học màu cát đào, nét chì gel quẹt trực tiếp trên giấy trắng.",
+  "composition": "Đỉnh 3 hashtag + Serif + băng đất nung → Giữa ảnh studio 5 chì × bảng 5 nét lượn sóng → Đáy chân đen [KHÔNG LEM].",
+  "color_grading": "Ấm tự nhiên (warm neutral), giữ sắc nâu ánh đồng và nhũ hồng be rõ nét."
+ },
+ "copy_voice": "Tinh tế, hướng dẫn trực quan như họa sĩ vẽ mắt. Hook chuẩn: '3 bước Triple Make-up mở rộng đôi mắt chỉ với 1 cây chì gel 2mm' · 'Lướt êm như kem — Khóa nét không lem trôi suốt ngày'.",
+ "resolved_decisions": [
+  {
+   "topic": "Thay ảnh cắt có chữ Hàn bằng Concept Studio sạch",
+   "decision": "Template 4:5 và 1:1 dùng `clean_podium_5pencils` & `clean_flatlay_5pencils` hoàn toàn không dính chữ Hàn, giữ Detail HQ trong kho Refs.",
+   "source": "LIPHIP Gel Eyeliner Pencil Concept Shot 01 & 04"
+  }
+ ],
+ "open": [],
+ "shades_note": "5 sắc chì kẻ mắt gel siêu mảnh 2mm kéo nét mượt kem không lem trôi: #1 Real Black (sắc nét), #2 Mocha Brown (mở đuôi mắt), #3 Pearl Brown (mở mí dưới), #4 Bronze Gold (nhũ đồng ấm), #5 Pink Beige (khóe mắt & bọng mắt aegyo-sal).",
+ "hex_priority_rule": "Thứ tự màu GEP: (1) Nền trắng sạch #FFFFFF & Kem cát ấm #FAF6F3 → (2) Băng keo đất nung #B87E6B + Nâu Espresso #654136 → (3) Chân đế đen tuyền #1C1918 đóng khung trắng [KHÔNG LEM] → (4) Giữ đúng 5 sắc chì thật cho nét vẽ lượn sóng.",
+ "campaign_lettering_rule": "Dòng Gel Eyeliner Pencil theo phong cách Warm Espresso Drawing Studio: 3 khung hashtag chữ nhật mảnh + chữ Serif thanh lịch 'Gel Eye Liner Pencil' + băng keo đất nung #B87E6B chứa chữ script nghiêng trắng '#Color Information · Triple Make-up' + 5 nét vẽ tay lượn sóng."
+}

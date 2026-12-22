@@ -48,6 +48,12 @@ const staticEndpoints = [
   '/brands/bbia/index.json',
   '/brands/bbia/_shared/FORMATS.json',
   '/brands/bbia/START_HERE.md',
+  '/brands/liphip/llms.txt',
+  '/brands/liphip/llms-full.txt',
+  '/brands/liphip/agents.json',
+  '/brands/liphip/index.json',
+  '/brands/liphip/_shared/FORMATS.json',
+  '/brands/liphip/START_HERE.md',
 ];
 for (const ep of staticEndpoints) {
   const r = await fetch(`${BASE}${ep}`);
@@ -55,7 +61,7 @@ for (const ep of staticEndpoints) {
   check(r.ok && txt.length > 40, `HTTP ${r.status} ${ep} (${txt.length} B)`);
 }
 
-for (const route of ['/hince/vbo/', '/hince/jtglb/', '/hince/c_26fw_spice_up/', '/bbia/og_cafe_in/', '/hince/formats/', '/bbia/formats/']) {
+for (const route of ['/hince/vbo/', '/hince/jtglb/', '/hince/c_26fw_spice_up/', '/bbia/og_cafe_in/', '/liphip/', '/liphip/glt/', '/liphip/llmt/', '/liphip/bpp/', '/hince/formats/', '/bbia/formats/', '/liphip/formats/']) {
   const r = await fetch(`${BASE}${route}`);
   const html = await r.text();
   const hasJson = html.includes('id="unit-data-json"');
@@ -65,7 +71,7 @@ for (const route of ['/hince/vbo/', '/hince/jtglb/', '/hince/c_26fw_spice_up/', 
 
 /* ---------- 2. SEARCH PARITY CHECK VS kit4/find.py + HANGUL ---------- */
 console.log('\n=== 2. SEARCH PARITY (find.ts vs find.py) + HANGUL ===');
-// Collect all 112 static routes from dist/
+// Collect all 131 static routes from dist/
 function listHtmlRoutes(dir, prefix = '') {
   const out = [];
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -77,10 +83,10 @@ function listHtmlRoutes(dir, prefix = '') {
   return out.sort();
 }
 const allRoutes = listHtmlRoutes(DIST_DIR);
-check(allRoutes.length === 112, `Built static routes count = ${allRoutes.length} (expected 112)`);
+check(allRoutes.length === 131, `Built static routes count = ${allRoutes.length} (expected 131)`);
 
 /* ---------- 3. LAUNCH HEADLESS CHROME OVER CDP ---------- */
-console.log('\n=== 3. HEADLESS CHROME CDP AUDIT (112 ROUTES + INTERACTIONS) ===');
+console.log('\n=== 3. HEADLESS CHROME CDP AUDIT (131 ROUTES + INTERACTIONS) ===');
 const CDP_PORT = 9229;
 const userDataDir = `/tmp/kv-hub-verify-${Date.now()}`;
 const chromeProc = spawn(CHROME, [
@@ -200,10 +206,10 @@ for (const route of allRoutes) {
   if (!info?.title) emptyRoutes.push(route);
   for (const b of info?.broken || []) brokenImgs.push(`${route} -> ${b}`);
 }
-check(emptyRoutes.length === 0, `All 112 routes rendered h1 title (empty=${emptyRoutes.length})`);
-check(pageErrors.length === 0, `Zero JS runtime exceptions across 112 routes (found=${pageErrors.length})`);
-check(httpErrors.length === 0, `Zero HTTP >=400 errors across 112 routes (found=${httpErrors.length})`);
-check(brokenImgs.length === 0, `Zero broken images across 112 routes (found=${brokenImgs.length})`);
+check(emptyRoutes.length === 0, `All 131 routes rendered h1 title (empty=${emptyRoutes.length})`);
+check(pageErrors.length === 0, `Zero JS runtime exceptions across 131 routes (found=${pageErrors.length})`);
+check(httpErrors.length === 0, `Zero HTTP >=400 errors across 131 routes (found=${httpErrors.length})`);
+check(brokenImgs.length === 0, `Zero broken images across 131 routes (found=${brokenImgs.length})`);
 if (pageErrors.length) console.error('  Page errors:', pageErrors.slice(0, 8));
 if (httpErrors.length) console.error('  HTTP errors:', httpErrors.slice(0, 8));
 if (brokenImgs.length) console.error('  Broken imgs:', brokenImgs.slice(0, 8));
@@ -211,7 +217,7 @@ if (brokenImgs.length) console.error('  Broken imgs:', brokenImgs.slice(0, 8));
 // Exhaustive disk check of ALL lettering/element/layout/mini-nukki icon asset paths in dist/
 let missingAssets = [];
 let nukkiIconCount = 0;
-for (const slug of ['hince', 'bbia']) {
+for (const slug of ['hince', 'bbia', 'liphip']) {
   const bdir = path.join(DIST_DIR, 'brands', slug);
   const idx = JSON.parse(fs.readFileSync(path.join(bdir, 'index.json'), 'utf8'));
   for (const u of idx.units) {
@@ -240,7 +246,7 @@ for (const slug of ['hince', 'bbia']) {
         }
       }
     }
-    for (const LG of d.logo?.files || []) {
+    for (const LG of [...(d.logo?.files || []), ...(d.logo?.versions || [])]) {
       for (const k of ['file', 'svg']) {
         if (LG[k] && !fs.existsSync(path.join(udir, LG[k]))) {
           missingAssets.push(`${slug}/${u.id} logo.${k}=${LG[k]}`);
@@ -249,7 +255,7 @@ for (const slug of ['hince', 'bbia']) {
     }
   }
 }
-check(missingAssets.length === 0 && nukkiIconCount === 59, `All lettering/element/stage-variant + ${nukkiIconCount}/59 mini-nukki icons exist on disk across 105 dossiers (missing=${missingAssets.length})`);
+check(missingAssets.length === 0 && nukkiIconCount === 69, `All lettering/element/stage-variant + ${nukkiIconCount}/69 mini-nukki icons exist on disk across 121 dossiers (missing=${missingAssets.length})`);
 if (missingAssets.length) console.error('  Missing assets:', missingAssets.slice(0, 12));
 
 // Privacy check: zero local machine paths inside dist/brands/
@@ -273,7 +279,7 @@ if (leakedMachinePaths.length) console.error('  Leaked paths:', leakedMachinePat
 /* ---------- 4. INTERACTIVE E2E & PARITY IN BROWSER ---------- */
 console.log('\n=== 4. INTERACTIVE E2E (BRAND SWITCHER, 🌐 VI/EN/KR, ?q=, 46/46 PARITY, 315 BRIEFS) ===');
 
-// 4a. Brand Switcher preserving route (/hince/formats/ -> /bbia/formats/)
+// 4a. Brand Switcher preserving route (/hince/formats/ -> /bbia/formats/ -> /liphip/formats/)
 await goto('/hince/formats/', 250);
 const switchedHref = await cdp.eval(`(() => {
   const a = document.querySelector('[data-brand-switch="bbia"]');
@@ -284,6 +290,10 @@ await cdp.eval(`document.querySelector('[data-brand-switch="bbia"]').click()`);
 await new Promise(r => setTimeout(r, 450));
 const afterSwitch = await cdp.eval(`({ path: location.pathname, brand: document.documentElement.dataset.brand })`);
 check(afterSwitch.path === `${BASE_PATH}/bbia/formats/` && afterSwitch.brand === 'bbia', `Brand Switcher real-click landed on ${afterSwitch.path} [data-brand=${afterSwitch.brand}]`);
+await cdp.eval(`document.querySelector('[data-brand-switch="liphip"]').click()`);
+await new Promise(r => setTimeout(r, 450));
+const afterLiphip = await cdp.eval(`({ path: location.pathname, brand: document.documentElement.dataset.brand })`);
+check(afterLiphip.path === `${BASE_PATH}/liphip/formats/` && afterLiphip.brand === 'liphip', `Brand Switcher real-click landed on ${afterLiphip.path} [data-brand=${afterLiphip.brand}]`);
 
 // 4b. Language Switcher real-click (VI -> EN -> KR -> VI) on /hince/vbo/
 await goto('/hince/vbo/', 250);
@@ -339,17 +349,25 @@ const PARITY_QUERIES = {
     'eau glow cushion', 'last velvet lip tint', 'last auto gel eyeliner', 'last blush',
     'ready to wear eye palette', 'aegyo sal', 'downy fig',
   ],
+  liphip: [
+    'glossy lip tint L24', 'glossy tint L26 nude peach', 'fig compote L27', 'longlasting lip matte L00',
+    'origin nudy L00', 'nudy kiss L01', 'deep kiss L05', 'cashmere nudy L10', 'lip plumping gloss', 'glossy converter',
+    'gel eyeliner pencil', 'liquid eyeliner', '4 point eyebrow tattoo', 'eyelash serum vegan',
+    'magic cover concealer 01', 'blur powder pact 02', 'flocking puff', 'tone up glow sunscreen',
+    'SPF50 sunscreen', 'nudy best series', 'glossy new 26 29', 'global popup musinsa',
+  ],
 };
 const HANGUL_QUERIES = {
   hince: [['시그니처', 'c_signature'], ['누블러', 'nb'], ['잼투글라이드', 'jtglb'], ['스파이스업', 'c_26fw_spice_up']],
   bbia: [['살구', 'ed_apricot'], ['다우니피그', 'dc']],
+  liphip: [['글로시 립 틴트', 'glt'], ['롱래스팅 립 매트', 'llmt'], ['블러 파우더 팩트', 'bpp'], ['속눈썹 영양제', 'els']],
 };
 
 let parityOk = 0;
 let parityTotal = 0;
 let pyChecked = 0;
-for (const slug of ['hince', 'bbia']) {
-  const kitName = slug === 'hince' ? 'HINCE_KV_GUIDELINE_v4' : 'BBIA_KV_GUIDELINE_v4';
+for (const slug of ['hince', 'bbia', 'liphip']) {
+  const kitName = slug === 'hince' ? 'HINCE_KV_GUIDELINE_v4' : slug === 'bbia' ? 'BBIA_KV_GUIDELINE_v4' : 'LIPHIP_KV_GUIDELINE_v4';
   const findPy = path.join(TASK_DIR, 'Execution', 'kit4', kitName, 'find.py');
   const hasFindPy = fs.existsSync(findPy);
   await goto(`/${slug}/`, 200);
@@ -374,13 +392,13 @@ for (const slug of ['hince', 'bbia']) {
 }
 check(parityOk === parityTotal, `find.ts search regression (${pyChecked ? 'vs find.py' : 'JS live'}): ${parityOk}/${parityTotal}`);
 
-// 4f. Font Kit completeness & interactive download verification (hince 33 + BBIA 45)
+// 4f. Font Kit completeness & interactive download verification (hince 33 + BBIA 45 + LIPHIP 29 = 107)
 console.log('\n=== 4f. FONT KIT COMPLETENESS & INTERACTIVE DOWNLOADS ===');
 let missingFontFiles = [];
 let checkedTypoFontLinks = 0;
-for (const slug of ['hince', 'bbia']) {
+for (const slug of ['hince', 'bbia', 'liphip']) {
   const fMan = JSON.parse(fs.readFileSync(path.join(DIST_DIR, 'brands', slug, 'fonts', 'fonts.json'), 'utf8'));
-  const expectedCount = slug === 'hince' ? 33 : 45;
+  const expectedCount = slug === 'hince' ? 33 : slug === 'bbia' ? 45 : 29;
   check(fMan.total_files === expectedCount && fMan.fonts.length === expectedCount, `${slug} fonts.json lists all ${fMan.total_files}/${expectedCount} verified fonts`);
   for (const f of fMan.fonts) {
     const fp = path.join(DIST_DIR, 'brands', slug, f.path);
@@ -403,7 +421,7 @@ for (const slug of ['hince', 'bbia']) {
     }
   }
 }
-check(missingFontFiles.length === 0 && checkedTypoFontLinks > 1400, `All ${checkedTypoFontLinks} typography font_kit_file refs + 78/78 font binaries exist in dist/ (missing=${missingFontFiles.length})`);
+check(missingFontFiles.length === 0 && checkedTypoFontLinks > 1400, `All ${checkedTypoFontLinks} typography font_kit_file refs + 107/107 font binaries exist in dist/ (missing=${missingFontFiles.length})`);
 if (missingFontFiles.length) console.error('  Missing fonts:', missingFontFiles.slice(0, 10));
 
 await cdp.send('Emulation.setDeviceMetricsOverride', { width: 1440, height: 1100, deviceScaleFactor: 1, mobile: false });
@@ -447,6 +465,22 @@ await goto('/bbia/#ch-fonts', 450);
 const notoKrExt = await cdp.eval(`!!document.querySelector('a.font-dl-pill.is-ext[href*="Noto+Sans+KR"]')`);
 check(notoKrExt, `BBIA Brand Master renders Google Fonts external link for missing-in-kit Noto Sans KR`);
 
+// Check LIPHIP Brand Master Ch.02 fonts UI (29 verified VN fonts + LIPHIP-Fonts-v4.zip)
+await goto('/liphip/#ch-fonts', 450);
+await cdp.eval(`document.getElementById('ch-fonts')?.scrollIntoView({ behavior: 'instant' })`);
+await new Promise(r => setTimeout(r, 200));
+const liphipFontUi = await cdp.eval(`(() => {
+  const bar = document.querySelector('[data-font-kit-bar]');
+  const brandBtn = document.querySelector('[data-dl-brand-fonts]');
+  const pills = document.querySelectorAll('.typo-row .font-dl-pill[download]').length;
+  const dirRows = document.querySelectorAll('.font-dir-table tbody tr').length;
+  return { hasBar: !!bar, brandHref: brandBtn?.getAttribute('href') || '', pills, dirRows };
+})()`);
+check(liphipFontUi.hasBar && liphipFontUi.brandHref.includes('LIPHIP-Fonts-v4.zip') && liphipFontUi.pills >= 4 && liphipFontUi.dirRows === 29,
+  `LIPHIP Brand Master Ch.02 fonts UI OK (pills=${liphipFontUi.pills}, dirRows=${liphipFontUi.dirRows}/29, zip=${liphipFontUi.brandHref.split('/').pop()})`);
+fontShot = await cdp.send('Page.captureScreenshot', { format: 'png' });
+fs.writeFileSync(path.join(QA_DIR, '28_liphip_fonts_ch2.png'), Buffer.from(fontShot.data, 'base64'));
+
 await cdp.send('Emulation.setDeviceMetricsOverride', { width: 375, height: 812, deviceScaleFactor: 1, mobile: true });
 await goto('/hince/vbo/#ch-fonts', 450);
 await cdp.eval(`document.getElementById('ch-fonts')?.scrollIntoView({ behavior: 'instant' })`);
@@ -456,10 +490,10 @@ check(mobFontOv <= 0, `Mobile 375px Ch.02 Font Kit Bar + pills overflow: ${mobFo
 fontShot = await cdp.send('Page.captureScreenshot', { format: 'png' });
 fs.writeFileSync(path.join(QA_DIR, '22_mobile_fonts_375.png'), Buffer.from(fontShot.data, 'base64'));
 
-// 4e. 309/309 AI Briefs (103 units x 3 languages)
+// 4e. 363/363 AI Briefs (121 units x 3 languages)
 let briefOk = 0;
 let briefTotal = 0;
-for (const slug of ['hince', 'bbia']) {
+for (const slug of ['hince', 'bbia', 'liphip']) {
   await goto(`/${slug}/`, 200);
   const res = await cdp.eval(`(async () => {
     const idx = await fetch('${BASE_PATH}/brands/${slug}/index.json').then(r => r.json());
@@ -477,7 +511,7 @@ for (const slug of ['hince', 'bbia']) {
   briefOk += res.ok;
   briefTotal += res.total;
 }
-check(briefOk === briefTotal && briefTotal === 315, `AI Brief generation across all units × 3 langs: ${briefOk}/${briefTotal}`);
+check(briefOk === briefTotal && briefTotal === 363, `AI Brief generation across all units × 3 langs: ${briefOk}/${briefTotal}`);
 
 /* ---------- 5. RESPONSIVE OVERFLOW & VISUAL QA SCREENSHOTS ---------- */
 console.log('\n=== 5. DESKTOP & MOBILE OVERFLOW CHECK + QA SCREENSHOTS ===');
@@ -503,6 +537,17 @@ await snap('/bbia/formats/', '10_mobile_bbia_375.png', 375, 812, true, false);
 await snap('/', '17_mobile_hub_375.png', 375, 812, true, false);
 await snap('/hince/jtglb/', '18_hince_jtglb_vi.png', 1440, 1200, false, false);
 await snap('/hince/c_26fw_spice_up/', '19_hince_spice_up_vi.png', 1440, 1200, false, false);
+await snap('/liphip/', '23_liphip_brand_vi.png', 1440, 960, false, false);
+await snap('/liphip/glt/', '24_liphip_glt_vi.png', 1440, 1100, false, false);
+await snap('/liphip/formats/#universal-cover', '25_liphip_formats_cover_giveaway.png', 1440, 1800, false, false);
+await snap('/liphip/glt/', '27_mobile_liphip_375.png', 375, 812, true, false);
+await snap('/liphip/c_glossy_new_2629/', '29_liphip_c_glossy_new_2629.png', 1440, 1100, false, false);
+await snap('/liphip/lpg/', '30_liphip_lpg_ice.png', 1440, 1100, false, false);
+await snap('/liphip/els/', '31_liphip_els_derma.png', 1440, 1100, false, false);
+await snap('/liphip/bpp/', '32_liphip_bpp_lavender.png', 1440, 1100, false, false);
+await snap('/liphip/tgs/', '33_liphip_tgs_sun.png', 1440, 1100, false, false);
+await snap('/liphip/mcc/', '35_liphip_mcc_ch1_rich.png', 1440, 1400, false, false);
+await snap('/liphip/mcc/', '36_mobile_liphip_mcc_375.png', 375, 812, true, false);
 
 // 5b. Extra QA proofs: STUDIO.DS v1.0 Shell Contract, Midnight Console, Interactive Console Drawer, Safe-Zone Overlay ON, Repaired Letterings
 await cdp.send('Emulation.setDeviceMetricsOverride', { width: 1440, height: 960, deviceScaleFactor: 1, mobile: false });
@@ -563,6 +608,14 @@ check(med1200.tabClip === 0 && med1200.tbOverflow === 0 && med1200.pageOverflow 
 shot = await cdp.send('Page.captureScreenshot', { format: 'png' });
 fs.writeFileSync(path.join(QA_DIR, '16_hince_master_1200_dark.png'), Buffer.from(shot.data, 'base64'));
 
+// LIPHIP Brand Master Midnight Darkroom check (1440px)
+await cdp.send('Emulation.setDeviceMetricsOverride', { width: 1440, height: 960, deviceScaleFactor: 1, mobile: false });
+await goto('/liphip/', 350);
+const liphipDarkSkin = await cdp.eval(`({ brand: document.documentElement.dataset.brand, theme: document.documentElement.dataset.theme })`);
+check(liphipDarkSkin.brand === 'liphip' && liphipDarkSkin.theme === 'dark', `LIPHIP Midnight Darkroom active (brand=${liphipDarkSkin.brand}, theme=${liphipDarkSkin.theme})`);
+shot = await cdp.send('Page.captureScreenshot', { format: 'png' });
+fs.writeFileSync(path.join(QA_DIR, '26_liphip_brand_dark.png'), Buffer.from(shot.data, 'base64'));
+
 // Switch back to Daylight for Safe Zone & Lettering fix proofs
 await cdp.eval(`document.getElementById('theme-toggle').click()`);
 await new Promise(r => setTimeout(r, 150));
@@ -592,6 +645,51 @@ const invWhiteCnt = await cdp.eval(`document.querySelectorAll('.let-stage img.in
 check(invWhiteCnt >= 3, `Dark-stage auto-white inversion active on BBIA Last Velvet Tint (${invWhiteCnt} items)`);
 shot = await cdp.send('Page.captureScreenshot', { format: 'png' });
 fs.writeFileSync(path.join(QA_DIR, '15_bbia_lvt_dark_stage_fixed.png'), Buffer.from(shot.data, 'base64'));
+
+// LIPHIP unique lettering & decor elements proof on /liphip/glt/#ch-type
+await goto('/liphip/glt/#ch-type', 450);
+await cdp.eval(`document.getElementById('ch-type')?.scrollIntoView({ behavior: 'instant' })`);
+await new Promise(r => setTimeout(r, 250));
+const liphipLetBroken = await cdp.eval(`Array.from(document.querySelectorAll('#ch-type img')).filter(i => !i.complete || i.naturalWidth === 0).map(i => i.src)`);
+check(liphipLetBroken.length === 0, `All /liphip/glt/#ch-type 3D bubble lettering images loaded cleanly (broken=${liphipLetBroken.length})`);
+shot = await cdp.send('Page.captureScreenshot', { format: 'png' });
+fs.writeFileSync(path.join(QA_DIR, '34_liphip_glt_3d_lettering_ch2.png'), Buffer.from(shot.data, 'base64'));
+
+// LIPHIP /liphip/mcc/ deep UI & content proofs (Ch.01 9-pan shades + 14-color palette, Ch.02 live typo weights/HQ tags, Ch.03 synced wireframes + 3 templates, Ch.04 9 elements)
+await goto('/liphip/mcc/', 400);
+await cdp.eval(`document.querySelector('.ch-tab-all')?.click()`);
+await new Promise(r => setTimeout(r, 350));
+const mccAudit = await cdp.eval(`(() => ({
+  panWheels: document.querySelectorAll('.shade-pan-wheel').length,
+  swatchFroms: document.querySelectorAll('#ch-overview .swatch-from').length,
+  typoPills: document.querySelectorAll('#ch-type .typo-spec-pill').length,
+  layoutCards: document.querySelectorAll('#ch-layouts .lay-card').length,
+  tplCards: document.querySelectorAll('#ch-assets .tpl-card').length,
+  elCards: document.querySelectorAll('#ch-assets .el-card').length,
+  brokenImgs: Array.from(document.querySelectorAll('main img')).filter(i => i.complete && i.naturalWidth === 0).length,
+}))()`);
+check(mccAudit.panWheels === 3 && mccAudit.swatchFroms >= 14 && mccAudit.typoPills >= 18 && mccAudit.layoutCards === 3 && mccAudit.tplCards === 3 && mccAudit.elCards === 9 && mccAudit.brokenImgs === 0,
+  `MCC deep UI verified (panWheels=${mccAudit.panWheels}, swatchFroms=${mccAudit.swatchFroms}, typoPills=${mccAudit.typoPills}, layouts=${mccAudit.layoutCards}, tpls=${mccAudit.tplCards}, els=${mccAudit.elCards}, broken=${mccAudit.brokenImgs})`);
+
+await cdp.eval(`document.querySelector('.shade-grid')?.scrollIntoView({ behavior: 'instant', block: 'start' })`);
+await new Promise(r => setTimeout(r, 200));
+shot = await cdp.send('Page.captureScreenshot', { format: 'png' });
+fs.writeFileSync(path.join(QA_DIR, '35_liphip_mcc_ch1_rich.png'), Buffer.from(shot.data, 'base64'));
+
+await cdp.eval(`document.querySelector('.typo-tester-bar, .typo-list')?.scrollIntoView({ behavior: 'instant', block: 'start' })`);
+await new Promise(r => setTimeout(r, 200));
+shot = await cdp.send('Page.captureScreenshot', { format: 'png' });
+fs.writeFileSync(path.join(QA_DIR, '37_liphip_mcc_ch2_typo_live.png'), Buffer.from(shot.data, 'base64'));
+
+await cdp.eval(`document.getElementById('ch-layouts')?.scrollIntoView({ behavior: 'instant', block: 'start' })`);
+await new Promise(r => setTimeout(r, 250));
+shot = await cdp.send('Page.captureScreenshot', { format: 'png' });
+fs.writeFileSync(path.join(QA_DIR, '38_liphip_mcc_ch3_layouts_3tpl.png'), Buffer.from(shot.data, 'base64'));
+
+await cdp.eval(`document.getElementById('ch-assets')?.scrollIntoView({ behavior: 'instant', block: 'start' })`);
+await new Promise(r => setTimeout(r, 250));
+shot = await cdp.send('Page.captureScreenshot', { format: 'png' });
+fs.writeFileSync(path.join(QA_DIR, '39_liphip_mcc_ch4_elements.png'), Buffer.from(shot.data, 'base64'));
 
 // 5c. Regression checks: AIGuide input clearable, Console Drawer Esc closes, Zero "BCPP" in Hub Landing UI
 await goto('/hince/ai-guide/', 280);

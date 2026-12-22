@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" width="760" height="460">
+  <path d="M 16 16 L 704 16 Q 744 16 744 56 L 744 444 L 56 444 Q 16 444 16 404 Z" fill="#FFF5F8" stroke="#FA88A3" stroke-width="2.5"/>
+  <text x="380" y="58" text-anchor="middle" font-family="'SVN-Gilroy',sans-serif" font-weight="800" font-size="22" letter-spacing="3" fill="#D7233B">COLOR CHART · 9 SHADES (#L21–#L29)</text>
+  <!-- 4 Axes -->
+  <line x1="110" y1="252" x2="650" y2="252" stroke="#F4B2C2" stroke-width="2" stroke-dasharray="6 5"/>
+  <line x1="380" y1="98" x2="380" y2="406" stroke="#F4B2C2" stroke-width="2" stroke-dasharray="6 5"/>
+  <g font-family="'SVN-Gilroy',sans-serif" font-weight="700" font-size="16" fill="#FA5879" text-anchor="middle">
+    <text x="380" y="90">LIGHT</text><text x="380" y="428">DEEP</text>
+    <text x="72" y="258">WARM</text><text x="688" y="258">COOL</text>
+  </g>
+  <!-- 9 Plotted Shades -->
+  <g font-family="'Be Vietnam Pro',sans-serif" font-weight="700" font-size="13" fill="#2B1B20" text-anchor="middle">
+    <circle cx="215" cy="148" r="18" fill="#FA8969" stroke="#FFF" stroke-width="2.5"/><text x="215" y="182">#L21 Pink Jisu</text>
+    <circle cx="282" cy="196" r="18" fill="#C9533D" stroke="#FFF" stroke-width="2.5"/><text x="282" y="230">#L26 Nude Peach</text>
+    <circle cx="195" cy="316" r="18" fill="#DA413A" stroke="#FFF" stroke-width="2.5"/><text x="195" y="350">#L25 You Look Lovely</text>
+    <circle cx="322" cy="348" r="18" fill="#CD0014" stroke="#FFF" stroke-width="2.5"/><text x="322" y="382">#L22 Remarried</text>
+    <circle cx="448" cy="156" r="18" fill="#CC6269" stroke="#FFF" stroke-width="2.5"/><text x="448" y="190">#L27 Fig Compote</text>
+    <circle cx="562" cy="186" r="18" fill="#C75F6C" stroke="#FFF" stroke-width="2.5"/><text x="562" y="220">#L29 Nude Mauve</text>
+    <circle cx="486" cy="274" r="18" fill="#D45A5C" stroke="#FFF" stroke-width="2.5"/><text x="486" y="308">#L28 Jujube</text>
+    <circle cx="585" cy="306" r="18" fill="#E43F4C" stroke="#FFF" stroke-width="2.5"/><text x="585" y="340">#L24 IG Goddess</text>
+    <circle cx="478" cy="368" r="18" fill="#BE0023" stroke="#FFF" stroke-width="2.5"/><text x="478" y="402">#L23 Women's Era</text>
+  </g>
+</svg>

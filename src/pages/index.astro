@@ -8,6 +8,7 @@ import type { BrandIndex, BrandSlug } from '../lib/types';
 const allIndexes: Record<BrandSlug, BrandIndex> = {
   hince: loadBrandIndex('hince'),
   bbia: loadBrandIndex('bbia'),
+  liphip: loadBrandIndex('liphip'),
 };
 const uiDict = loadUIDict('hince');
 
@@ -20,20 +21,21 @@ const pickThumbs = (slug: BrandSlug) =>
 const brandSamples: Record<BrandSlug, string[]> = {
   hince: pickThumbs('hince'),
   bbia: pickThumbs('bbia'),
+  liphip: pickThumbs('liphip'),
 };
 
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
   name: 'KV.ARCHIVE — Multi-Brand KV & Design Guideline Hub',
-  description: 'Unified multi-brand design system & AI-agent-first KV guideline console for hince and BBIA.',
+  description: 'Unified multi-brand design system & AI-agent-first KV guideline console for hince, BBIA and LIPHIP.',
   inLanguage: ['vi', 'en', 'ko'],
   url: withBase(''),
 };
 ---
 <HubLayout
   title="KV.ARCHIVE · Multi-Brand KV & Design Guideline Console"
-  description="Unified Multi-Brand KV & Design Guideline Console (hince & BBIA) for human designers and AI Agents."
+  description="Unified Multi-Brand KV & Design Guideline Console (hince, BBIA & LIPHIP) for human designers and AI Agents."
   brandSlug="hub"
   {jsonLd}
 >

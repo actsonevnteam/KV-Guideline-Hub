@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 200" width="680" height="200">
+  <g stroke="#5B4035" stroke-width="4" stroke-linecap="round">
+    <line x1="60" y1="130" x2="190" y2="56"/><line x1="76" y1="142" x2="206" y2="68"/>
+    <line x1="92" y1="154" x2="222" y2="80"/><line x1="108" y1="166" x2="238" y2="92"/>
+  </g>
+  <rect x="278" y="48" width="210" height="44" rx="4" fill="#3B2B24"/>
+  <text x="383" y="77" text-anchor="middle" font-family="'Be Vietnam Pro',sans-serif" font-weight="700" font-size="18" fill="#FFF">#01 Dark Brown</text>
+  <rect x="278" y="108" width="210" height="44" rx="4" fill="#9A684C"/>
+  <text x="383" y="137" text-anchor="middle" font-family="'Be Vietnam Pro',sans-serif" font-weight="700" font-size="18" fill="#FFF">#02 Light Brown</text>
+</svg>

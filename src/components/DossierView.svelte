@@ -184,6 +184,10 @@
       const portrait = refs.find(r => r.file?.includes('deck_p01_cover_photo'));
       if (portrait?.file) return unitFile(portrait.file);
     }
+    if (isBrand && brandSlug === 'liphip') {
+      const portrait = refs.find(r => r.file?.includes('leaflet_front')) || refs.find(r => r.file?.includes('xbanner_lineup'));
+      if (portrait?.file) return unitFile(portrait.file);
+    }
     if (rec.meta?.board) return dataUrl(rec.meta.board);
     if (refs[0]?.file) return unitFile(refs[0].file);
     return '';
@@ -268,7 +272,9 @@
   });
 
   /* Typography helper */
-  const typoPresets = $derived(i18n.tList(brandSlug === 'hince' ? 'presets_hince' : 'presets_bbia'));
+  const typoPresets = $derived(i18n.tList(
+    brandSlug === 'hince' ? 'presets_hince' : brandSlug === 'liphip' ? 'presets_liphip' : 'presets_bbia'
+  ));
 
   const unitKitFonts = $derived(getUnitKitFonts(typos, brandFonts));
   const unitKitBytes = $derived(unitKitFonts.reduce((acc, f) => acc + (f.bytes || 0), 0));
@@ -394,11 +400,51 @@
   function fontCss(fontKit?: string): string {
     const s = (fontKit || '').toLowerCase();
     if (s.includes('constantia')) return "'Constantia', Georgia, serif";
+    if (s.includes('baskerville')) return "'SFU Baskerville Book', Georgia, serif";
+    if (s.includes('gilroy')) return "'SVN-Gilroy', 'Be Vietnam Pro', sans-serif";
+    if (s.includes('montserrat')) return "'Montserrat', 'Be Vietnam Pro', sans-serif";
+    if (s.includes('roboto condensed')) return "'Roboto Condensed', 'Be Vietnam Pro', sans-serif";
     if (s.includes('univers extended')) return "'SVN-Univers Extended', 'Be Vietnam Pro', sans-serif";
     if (s.includes('univers')) return "'SVN-Univers', 'Be Vietnam Pro', sans-serif";
     if (s.includes('crayon')) return "'FC-DK-Cool-Crayon', 'Be Vietnam Pro', sans-serif";
+    if (s.includes('noto sans kr') || s.includes('noto sans cjk')) return "'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif";
     if (s.includes('noto')) return "'Noto Sans', 'Be Vietnam Pro', sans-serif";
     return "var(--f-body)";
+  }
+
+  function fontWeightCss(fontKit?: string, fontFile?: string | null): number {
+    const s = `${fontKit || ''} ${fontFile || ''}`.toLowerCase();
+    if (s.includes('black') || s.includes('heavy')) return 900;
+    if (s.includes('extrabold') || s.includes('extra bold')) return 800;
+    if (s.includes('semibold') || s.includes('semi bold')) return 600;
+    if (s.includes('bold')) return 700;
+    if (s.includes('medium')) return 500;
+    if (s.includes('light')) return 300;
+    if (s.includes('thin')) return 100;
+    return 400;
+  }
+
+  function fontStyleCss(fontKit?: string, fontFile?: string | null, effects?: string): string {
+    const s = `${fontKit || ''} ${fontFile || ''} ${effects || ''}`.toLowerCase();
+    return s.includes('italic') || s.includes('nghiêng') ? 'italic' : 'normal';
+  }
+
+  function trackingCss(tr?: number | null): string {
+    if (tr == null || Number.isNaN(Number(tr))) return 'normal';
+    const v = Number(tr) / 1000;
+    return `${v.toFixed(3)}em`;
+  }
+
+  function caseCss(c?: string): string {
+    const v = (c || '').toLowerCase();
+    if (v === 'upper' || v === 'uppercase') return 'uppercase';
+    if (v === 'lower' || v === 'lowercase') return 'lowercase';
+    return 'none';
+  }
+
+  function safeHex(col?: string): string | null {
+    const m = /#[0-9a-fA-F]{6}\b/.exec(col || '');
+    return m ? m[0] : null;
   }
 
   function previewPx(sz?: number | number[]): number {
@@ -464,6 +510,10 @@
     <div class="bbia-tab">
       <img src={dataUrl(brand.logoWhiteSvg)} alt="BBIA" />
     </div>
+  {:else if brandSlug === 'liphip'}
+    <div class="liphip-tab">
+      <img src={dataUrl(brand.logoWhiteSvg)} alt="LIPHIP" />
+    </div>
   {/if}
 
   <div class="spec-rail">
@@ -525,7 +575,11 @@
 
         <h1 class="cover-title">
           {#if isBrand}
-            {brandSlug === 'hince' ? i18n.t('brand_title_hince') : i18n.t('brand_title_bbia')}
+            {brandSlug === 'hince'
+              ? i18n.t('brand_title_hince')
+              : brandSlug === 'liphip'
+                ? i18n.t('brand_title_liphip')
+                : i18n.t('brand_title_bbia')}
           {:else}
             {cleanName(d.name)}
           {/if}
@@ -815,24 +869,62 @@
 
         <!-- Catalog Shades -->
         {#if shades.length}
+          {@const hasRichShades = shades.some(s => s.vn_chart || (s.pans && s.pans.length))}
           <div class="sec-block">
             <div class="sec-head">
               <span class="sec-kicker">{i18n.t('shades_kicker', { n: shades.length })}</span>
               <span class="sec-hint">{i18n.t('click_copy_shade')}</span>
             </div>
-            <div class="shade-grid">
+            {#if d.shades_note}
+              <div class="callout" style="margin-bottom:12px;">{i18n.tx(d.shades_note)}</div>
+            {/if}
+            <div class="shade-grid" class:is-rich={hasRichShades}>
               {#each shades as sh}
                 {@const isHit = sh.code ? hitShadeCodes.has(norm(sh.code)) : false}
+                {@const hasPans = !!(sh.pans && sh.pans.length)}
                 <button
                   type="button"
                   class="shade-chip"
                   class:is-hit={isHit}
-                  onclick={() => i18n.copy(`${sh.code || ''} ${sh.name || ''}${sh.hex ? ' ' + sh.hex : ''}`.trim())}
+                  class:is-rich-card={hasRichShades}
+                  onclick={() => i18n.copy(
+                    hasPans
+                      ? `${sh.code || ''} ${sh.name || ''}: ${(sh.pans || []).map(p => `${p.num || ''} ${p.name} ${p.hex}`.trim()).join(' / ')}`.trim()
+                      : `${sh.code || ''} ${sh.name || ''}${sh.hex ? ' ' + sh.hex : ''}`.trim()
+                  )}
                 >
-                  <span class="shade-dot" style:background={sh.hex || '#E8DFDD'}></span>
+                  {#if hasPans}
+                    <span class="shade-pan-wheel" aria-hidden="true">
+                      {#each (sh.pans || []).slice(0, 3) as p}
+                        <span class="shade-pan-slice" style:background={p.hex}></span>
+                      {/each}
+                    </span>
+                  {:else}
+                    <span class="shade-dot" style:background={sh.hex || '#E8DFDD'}></span>
+                  {/if}
                   <span class="shade-info">
-                    <span class="shade-code" style="display:block;">{sh.code || '—'} {sh.hex ? `· ${sh.hex}` : ''}</span>
-                    <span class="shade-name" style="display:block;">{sh.name || ''}</span>
+                    <span class="shade-top-row">
+                      <span class="shade-code">{sh.code || '—'} {sh.hex ? `· ${sh.hex}` : ''}</span>
+                      {#if sh.tone}
+                        <span class="shade-tone">{sh.tone}</span>
+                      {/if}
+                    </span>
+                    <span class="shade-name">{sh.name || ''}</span>
+                    {#if sh.vn_chart}
+                      <span class="shade-desc">{i18n.tx(sh.vn_chart)}</span>
+                    {/if}
+                    {#if hasPans}
+                      <span class="shade-pans-list">
+                        {#each sh.pans || [] as p}
+                          <span class="shade-pan-item">
+                            <span class="shade-pan-dot" style:background={p.hex}></span>
+                            <strong>{p.num || ''} {p.name}</strong>
+                            <code>{p.hex}</code>
+                            {#if p.use}<span class="shade-pan-use">· {i18n.tx(p.use)}</span>{/if}
+                          </span>
+                        {/each}
+                      </span>
+                    {/if}
                   </span>
                 </button>
               {/each}
@@ -859,6 +951,7 @@
                   <div class="swatch-body">
                     <div class="swatch-role">{i18n.tx(c.role || c.name || 'Color')}</div>
                     <div class="swatch-use">{i18n.tx(c.use || c.usage || '')}</div>
+                    {#if c.from}<div class="swatch-from">{c.from}</div>{/if}
                   </div>
                 </button>
               {/each}
@@ -875,6 +968,7 @@
                       <div class="swatch-body">
                         <div class="swatch-role">{i18n.tx(c.role || c.name || 'Color')}</div>
                         <div class="swatch-use">{i18n.tx(c.use || c.usage || '')}</div>
+                        {#if c.from}<div class="swatch-from">{c.from}</div>{/if}
                       </div>
                     </button>
                   {/each}
@@ -900,6 +994,7 @@
                   <div class="grad-meta">
                     <div class="grad-name">{i18n.tx(gr.name || 'Gradient')}</div>
                     <div class="grad-css">{css}</div>
+                    {#if gr.from}<div class="swatch-from">{gr.from}</div>{/if}
                   </div>
                 </button>
               {/each}
@@ -1116,7 +1211,8 @@
                   {@const catFonts = findCatalogFonts(t.font_kit_file, brandFonts)}
                   {@const extLink = catFonts.length === 0 ? resolveExternalFontLink(t.font_kit, t.font_original) : null}
                   {@const firstExt = catFonts.find(f => f.external_url)}
-                  <div class="typo-row">
+                  {@const colHex = safeHex(t.color)}
+                  <div class="typo-row" style:border-left={colHex ? `3px solid ${colHex}` : undefined}>
                     <div class="typo-meta">
                       <span class="typo-role">{i18n.tx(t.role)}</span>
                       {#if t.font_kit}<code>{t.font_kit}</code>{/if}
@@ -1143,20 +1239,49 @@
                       {:else if t.font_kit && /png only|lettering/i.test(t.font_kit)}
                         <span class="font-dl-pill is-muted">{fontCopy.letteringBadge}</span>
                       {/if}
-                      {#if t.size_px_at_1080}
-                        <span>size@1080: {Array.isArray(t.size_px_at_1080) ? t.size_px_at_1080.join('/') : t.size_px_at_1080} px</span>
+                    </div>
+                    <div class="typo-submeta">
+                      {#if t.font_original}
+                        <span class="typo-spec-pill">HQ: <strong>{t.font_original}</strong></span>
                       {/if}
-                      {#if t.tracking != null}<span>tracking: {t.tracking}</span>{/if}
-                      {#if t.color}<span>color: <code>{t.color}</code></span>{/if}
+                      {#if t.size_px_at_1080}
+                        <span class="typo-spec-pill">size@1080: <strong>{Array.isArray(t.size_px_at_1080) ? t.size_px_at_1080.join('/') : t.size_px_at_1080} px</strong></span>
+                      {/if}
+                      {#if t.tracking != null}
+                        <span class="typo-spec-pill">tracking: <strong>{t.tracking}</strong></span>
+                      {/if}
+                      {#if t.leading != null}
+                        <span class="typo-spec-pill">leading: <strong>{t.leading}</strong></span>
+                      {/if}
+                      {#if t.case}
+                        <span class="typo-spec-pill">case: <strong>{t.case}</strong></span>
+                      {/if}
+                      {#if t.color}
+                        <span class="typo-spec-pill">
+                          {#if colHex}<span class="typo-color-dot" style:background={colHex}></span>{/if}
+                          <code>{t.color}</code>
+                        </span>
+                      {/if}
+                      {#if t.effects && t.effects !== 'none'}
+                        <span class="typo-effects-tag">FX: {i18n.tx(t.effects)}</span>
+                      {/if}
                     </div>
                     <div
                       class="typo-preview"
                       style:font-family={fontCss(t.font_kit)}
+                      style:font-weight={fontWeightCss(t.font_kit, t.font_kit_file)}
+                      style:font-style={fontStyleCss(t.font_kit, t.font_kit_file, t.effects)}
+                      style:letter-spacing={trackingCss(t.tracking)}
+                      style:line-height={t.leading ? String(t.leading) : '1.28'}
+                      style:text-transform={caseCss(t.case)}
                       style:font-size={`${previewPx(t.size_px_at_1080)}px`}
                       style:font-variant-numeric={brandSlug === 'hince' ? 'lining-nums' : 'normal'}
                     >
                       {typoInput || i18n.tx(t.sample || `${brand.name} · ${d.name} · 0123456789`)}
                     </div>
+                    {#if t.from}
+                      <div class="swatch-from" style="margin-top:6px;">{t.from}</div>
+                    {/if}
                   </div>
                 {/each}
               </div>

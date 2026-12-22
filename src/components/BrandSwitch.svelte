@@ -18,7 +18,7 @@
   const rest = $derived(['catalog', 'formats', 'ai-guide'].includes(pageKind) ? `${pageKind}/` : '');
 </script>
 
-<!-- Official Brand Logo Switcher Toggle (hince | BBIA): top bar, and the drawer on phones -->
+<!-- Official Brand Logo Switcher Toggle (hince | BBIA | LIPHIP): top bar, and the drawer on phones -->
 <nav class="brand-switch {cls}" aria-label="Switch brand">
   {#each BRAND_LIST as b (b.slug)}
     {@const isAct = brandSlug === b.slug}
@@ -26,6 +26,7 @@
       class="bs-brand"
       class:bs-hince={b.slug === 'hince'}
       class:bs-bbia={b.slug === 'bbia'}
+      class:bs-liphip={b.slug === 'liphip'}
       class:is-active={isAct}
       href={`${bp}${b.slug}/${rest}${langSuffix}`}
       data-brand-switch={b.slug}

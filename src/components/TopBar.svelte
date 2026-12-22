@@ -92,18 +92,19 @@
   const searchPlaceholder = $derived.by(() => {
     if (brandSlug === 'hince') return i18n.t('search_placeholder_hince');
     if (brandSlug === 'bbia') return i18n.t('search_placeholder_bbia');
+    if (brandSlug === 'liphip') return i18n.t('search_placeholder_liphip');
     return i18n.lang === 'en'
-      ? 'find hince / BBIA line, collection, shade…'
+      ? 'find hince / BBIA / LIPHIP line, collection, shade…'
       : i18n.lang === 'ko'
-        ? 'find hince / BBIA 라인, 컬렉션, 컬러 코드…'
-        : 'find hince / BBIA dòng SP, BST, mã màu…';
+        ? 'find hince / BBIA / LIPHIP 라인, 컬렉션, 컬러 코드…'
+        : 'find hince / BBIA / LIPHIP dòng SP, BST, mã màu…';
   });
 
   const cmdResults = $derived.by((): { brand: BrandSlug; res: SearchResult }[] => {
     const q = cmdQuery.trim();
     if (!q) return [];
     const targets: BrandSlug[] = (cmdScope === 'all' || brandSlug === 'hub')
-      ? (['hince', 'bbia'] as BrandSlug[])
+      ? (BRAND_LIST.map(b => b.slug) as BrandSlug[])
       : [brandSlug];
     return targets
       .map(slug => ({ brand: slug, res: findUnit(q, allIndexes[slug], slug) }))
@@ -112,7 +113,11 @@
 
   const sampleQueries = $derived.by(() => {
     if (activeBrand) return activeBrand.sampleQueries;
-    return [...BRANDS.hince.sampleQueries.slice(0, 3), ...BRANDS.bbia.sampleQueries.slice(0, 3)];
+    return [
+      ...BRANDS.hince.sampleQueries.slice(0, 2),
+      ...BRANDS.bbia.sampleQueries.slice(0, 2),
+      ...BRANDS.liphip.sampleQueries.slice(0, 2),
+    ];
   });
 
   const quickBaseCount = $derived(activeBrand ? 5 : BRAND_LIST.length);

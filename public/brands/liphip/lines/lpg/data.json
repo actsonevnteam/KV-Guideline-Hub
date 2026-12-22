@@ -1,0 +1,868 @@
+{
+ "schema": "kv-v2",
+ "brand": "LIPHIP",
+ "kind": "line",
+ "id": "lpg",
+ "name": "LIPHIP Lip Plumping Gloss",
+ "product_type": "son bóng làm đầy môi (lip plumping gloss, 3.5g)",
+ "catalog": "LIPHIP/lpg",
+ "use_when": "Thiết kế ảnh/video cho LIPHIP Lip Plumping Gloss (2 bản Transparent & Pink — làm đầy môi dịu mát, phủ bóng mọi thỏi son); khi làm bài phối combo với Matte Tint đọc thêm c_glossy_converter.",
+ "aliases": [
+  "Lip Plumping Gloss",
+  "Lip Plumper",
+  "Gloss Plumper",
+  "Glossy Converter",
+  "son bóng plumping LIPHIP",
+  "립 플럼핑 글로스",
+  "립 플럼퍼",
+  "글로시 컨버터",
+  "물광 플럼퍼",
+  "LPG",
+  "Transparent",
+  "Clear Glitter",
+  "Pink Plumper",
+  "Don Quijote sold out"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Crystal Clear",
+   "hex": "#DCE6FA",
+   "tone": "Cool",
+   "finish": "Crystal Glitter Plump",
+   "vn_chart": "Trong suốt pha lê điểm nhũ vi ánh bạc-xanh — dùng làm lớp phủ Glossy Converter cho mọi màu son.",
+   "hex_from": "LPG Detail KO & Nukki Transparent"
+  },
+  {
+   "code": "02",
+   "name": "Clear Pink",
+   "hex": "#F8CBC6",
+   "tone": "Neutral",
+   "finish": "Sheer Pink Glitter",
+   "vn_chart": "Hồng thạch trong ánh nhũ ngọc trai mịn — dùng riêng trên môi mộc cho sắc hồng căng đầy tự nhiên.",
+   "hex_from": "LPG Detail KO & Nukki Pink"
+  }
+ ],
+ "story": "Son bóng làm đầy môi the mát dịu nhẹ kiêm \"Glossy Converter\" — chỉ cần thoa phủ lên bất kỳ thỏi son lì nào để biến hóa ngay thành đôi môi thạch căng mọng như thủy tinh. Công thức chứa Menthol tạo cảm giác the mát dễ chịu không cay rát, kết hợp Borphyrin (Pháp), dầu dừa và Hyaluronic Acid giúp môi mềm mịn đầy đặn. Từng cháy hàng ngay đợt lên kệ đầu tiên tại Don Quijote Nhật Bản.",
+ "mood_keywords": [
+  "Xanh băng pha lê Periwinkle",
+  "Vòng hào quang ánh sáng",
+  "Editorial Serif cổ điển",
+  "Nhũ kim tuyến đại dương",
+  "Thang sao độ phồng ✦✦✦✦",
+  "Glossy Converter Layering"
+ ],
+ "signature": [
+  "Thế giới màu xanh băng – tím oải hương băng giá (Periwinkle #8EA8E6 → #C8D7F8 → #EEF3FE → #E8DDF8) hoàn toàn tách biệt khỏi tông hồng của Matte/Glossy",
+  "Khung hình tròn phát sáng trắng mềm (Glowing Halo Frame) ôm ảnh chân dung mẫu + chữ Serif nghiêng chạy theo vòng cung trên đỉnh 'Volume Lip Maker!'",
+  "Tiêu đề Classical Editorial Serif chuyển sắc xanh băng–tím lavender ('Lip Plumping Gloss' / 'Full Of Glitter!' / 'Guide' / 'LAYERING TIP') điểm sao 4 cánh ✦ và dấu thoi ❖",
+  "Khung elip nghiêng viền xanh băng có 3 sao nhỏ trên đỉnh 'Point 01–04'",
+  "Thang đo độ the & độ căng phồng 'Volume Control' bằng hàng sao 4 cánh (Độ the dịu ✦✦ · Hiệu ứng đầy ✦✦✦✦)",
+  "Thẻ Layering Tip màu xanh băng #8FAEE0 trình diễn cặp 2 chai đứng song song (Matte Tint + Plumping Gloss) biến son lì thành môi pha lê"
+ ],
+ "sources": [
+  {
+   "file": "LIPHIP_BRAND_KIT/LIPHIP Lip Plumping Gloss/",
+   "what": "Kho asset HQ chính thức (Concept Shot, Description, Nukki, SKU, Swatch)"
+  },
+  {
+   "file": "LIPHIP_BRAND_KIT/02_Brand_Introduction_&_Guideline/liphip_brand-intro-global-ko-261218-v8_01.pdf",
+   "what": "Thông số SKU, mã JAN, doanh số & vị thế phân phối toàn cầu"
+  },
+  {
+   "file": "LIPHIP_BRAND_KIT/05_Print_Collateral/liphip_print-showcard-260929_01.pdf",
+   "what": "Mã màu định danh dòng & 3 điểm nhấn Showcard chính thức"
+  },
+  {
+   "file": "OFFICIAL_WEB/liphip.co.kr · liphip.jp · liphip.vn",
+   "what": "Đối chiếu bảng màu & tên gọi chính thức đa quốc gia"
+  }
+ ],
+ "palette": [
+  {
+   "role": "màu nhấn",
+   "hex": "#7B95DC",
+   "from": "LPG Detail KO Periwinkle Ice Accent",
+   "use": "Xanh băng Periwinkle chủ đạo cho tiêu đề Serif, sao 4 cánh và nhãn Layering"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#A48CE0",
+   "from": "LPG Detail KO Fairy Lilac Gradient End",
+   "use": "Tím oải hương băng giá tạo chuyển sắc pha lê cho chữ & ánh sáng halo"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#8FAEE0",
+   "from": "LPG LAYERING TIP Badge Fill",
+   "use": "Xanh da trời pha sữa cho thanh nhãn Glossy Converter & thang Volume"
+  },
+  {
+   "role": "nền",
+   "hex": "#9EB5EC",
+   "from": "LPG Hero Top Ice Blue Sky",
+   "use": "Xanh băng đỉnh khung làm nổi vòng hào quang trắng phát sáng"
+  },
+  {
+   "role": "nền",
+   "hex": "#DCE6FA",
+   "from": "LPG Ice Crystal Surface",
+   "use": "Xanh pha lê nhạt cho nền thân trang & khối đế thủy tinh"
+  },
+  {
+   "role": "nền",
+   "hex": "#EEF3FD",
+   "from": "LPG Frost White-Blue Canvas",
+   "use": "Trắng ánh xanh băng tinh khiết cho thẻ thông số Volume Control"
+  },
+  {
+   "role": "nền",
+   "hex": "#E8DDF8",
+   "from": "LPG Iridescent Lilac Mist Bottom",
+   "use": "Tím băng cực nhạt pha ánh xà cừ ở phần chân bố cục"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#FFFFFF",
+   "from": "LPG Glowing Halo Ring & Info Cards",
+   "use": "Trắng tinh phát sáng bao quanh chân dung mẫu & nền hộp thông số"
+  },
+  {
+   "role": "chữ",
+   "hex": "#314169",
+   "from": "LPG Deep Periwinkle Navy Ink",
+   "use": "Xanh mực sâu đảm bảo độ tương phản cao trên nền xanh băng sáng"
+  },
+  {
+   "role": "chữ",
+   "hex": "#66769E",
+   "from": "LPG Muted Ice Slate Caption",
+   "use": "Xám xanh dịu cho chú thích thành phần Borphyrin & Hyaluronic Acid"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#F8CBC6",
+   "from": "LPG 02 Clear Pink Tube Tint",
+   "use": "Hồng thạch trong của riêng thân chai #02 Clear Pink (chỉ dùng cho sản phẩm)"
+  },
+  {
+   "role": "viền",
+   "hex": "#B7CAF5",
+   "from": "LPG Frost Border Hairline",
+   "use": "Viền xanh băng mảnh 1.5px cho thẻ Volume Meter & Glossy Converter"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Periwinkle-Ice Fairy Backdrop",
+   "angle": 160,
+   "stops": [
+    [
+     "#9EB5EC",
+     0
+    ],
+    [
+     "#C9D7F7",
+     38
+    ],
+    [
+     "#EEF3FE",
+     72
+    ],
+    [
+     "#E6DDF8",
+     100
+    ]
+   ],
+   "from": "LPG Detail KO Hero & Poster Stage"
+  },
+  {
+   "name": "Ice-to-Lilac Serif Title",
+   "angle": 90,
+   "stops": [
+    [
+     "#6F89D4",
+     0
+    ],
+    [
+     "#A48CE0",
+     100
+    ]
+   ],
+   "from": "LPG 'Lip Plumping Gloss' Serif Gradient"
+  },
+  {
+   "name": "Crystal Halo Aura",
+   "angle": 180,
+   "stops": [
+    [
+     "#FFFFFF",
+     0
+    ],
+    [
+     "#DCE6FA",
+     100
+    ]
+   ],
+   "from": "LPG Circular Portrait Glow Frame"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề Serif Pha Lê (Lip Plumping Gloss)",
+   "font_original": "Adobe Caslon Pro / Baskerville SemiBold",
+   "font_kit": "SFU Baskerville Book Medium",
+   "font_kit_file": "fonts/SFUBaskervilleBookMedium.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 72,
+   "tracking": 10,
+   "leading": 1.05,
+   "case": "title",
+   "color": "#7B95DC",
+   "effects": "gradient ngang #6F89D4 → #A48CE0 kèm sao 4 cánh ✦ hai bên",
+   "sample": "Lip Plumping Gloss",
+   "from": "LPG Detail KO Hero Title"
+  },
+  {
+   "role": "Chữ Cong Hào Quang & Phụ Đề Nghiêng",
+   "font_original": "Adobe Caslon Pro Italic",
+   "font_kit": "SFU Baskerville Book Italic",
+   "font_kit_file": "fonts/SFUBaskervilleBookItalic.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": 20,
+   "leading": 1.1,
+   "case": "title",
+   "color": "#8EA8E6",
+   "effects": "uốn cong theo đỉnh vòng hào quang tròn trắng",
+   "sample": "Volume Lip Maker! · Full Of Glitter!",
+   "from": "LPG Detail KO Circular Halo Arch"
+  },
+  {
+   "role": "Tiêu đề Mục & Nhãn Layering Tip",
+   "font_original": "Paperlogy-7Bold / Pretendard Bold",
+   "font_kit": "SVN-Gilroy Bold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 34,
+   "tracking": -10,
+   "leading": 1.18,
+   "case": "sentence",
+   "color": "#314169",
+   "effects": "đi kèm dấu thoi ❖ hoặc viên thuốc xanh băng #8FAEE0",
+   "sample": "❖ Glossy Converter · Biến mọi son lì thành môi thạch pha lê",
+   "from": "LPG Detail KO Layering Section"
+  },
+  {
+   "role": "Thang Đo Volume Control (Độ the / Độ đầy)",
+   "font_original": "Pretendard SemiBold + Star Glyphs",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": 0,
+   "leading": 1.3,
+   "case": "sentence",
+   "color": "#314169",
+   "effects": "pill xanh #8FAEE0 đi cùng 4 sao ✦✦✦✦",
+   "sample": "Độ the dịu ✦✦✧✧ · Hiệu ứng đầy ✦✦✦✦",
+   "from": "LPG Detail KO Volume Control Chart"
+  },
+  {
+   "role": "Mô tả Thành phần & Lưu ý",
+   "font_original": "Pretendard Regular",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": -5,
+   "leading": 1.46,
+   "case": "sentence",
+   "color": "#66769E",
+   "effects": "none",
+   "sample": "Menthol mát dịu không cay rát kết hợp Borphyrin Pháp & Hyaluronic Acid · 3.5g.",
+   "from": "LPG Detail KO Ingredients"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "lpg_glacial_serif",
+   "text": "Volume Lip Maker! · Lip Plumping Gloss",
+   "desc": "Chữ Didone nét thanh mảnh ánh xanh băng–tử đinh hương 'Lip Plumping Gloss' dưới vòm chữ nghiêng 'Volume Lip Maker!' và cặp sao 4 cánh mảnh sắc như pha lê.",
+   "asset": "assets/lpg__lettering__title_dark.webp",
+   "svg": "assets/lpg__lettering__title_dark.svg",
+   "svg_source": "bcpp_spec_vector",
+   "svg_note": "SVG Classical Serif + Curved Arch + Glitter Sparkles trích từ Detail KO HQ",
+   "variants": [
+    "assets/lpg__lettering__title_white.webp"
+   ],
+   "svg_variants": [
+    "assets/lpg__lettering__title_white.svg"
+   ],
+   "font_original": "Classical Serif (SFU Baskerville Book) + Periwinkle-Lavender Gradient",
+   "recipe": "Dùng SFU Baskerville Book Medium + Italic tô gradient #6F89D4→#A48CE0, thêm sao 4 cánh xanh băng 2 bên và chữ cong trên khung tròn ánh sáng.",
+   "ai_prompt": "Ethereal K-beauty editorial serif lettering 'Lip Plumping Gloss' with arched italic top line 'Volume Lip Maker!' and bottom italic 'Full Of Glitter!', soft periwinkle blue to icy lavender gradient, sparkling 4-point crystal stars, transparent background.",
+   "when": "Feed 4:5, Story 9:16, bìa giới thiệu Glossy Converter & Layering Tip",
+   "dont": [
+    "KHÔNG đổi sang chữ Sans dày nặng hay tông đỏ/hồng đậm của dòng Matte/Glossy"
+   ],
+   "ink_tone": "color",
+   "light_stage_asset": "assets/lpg__lettering__title_dark.webp",
+   "dark_stage_asset": "assets/lpg__lettering__title_white.webp",
+   "source_font": "High-Contrast Editorial Didone Serif + Curved Italic Arch (LPG Detail HQ)"
+  },
+  {
+   "id": "lpg_halo_arch",
+   "text": "Volume Lip Maker! (Circular Glowing Halo Frame)",
+   "desc": "Khung hào quang tròn trắng phát sáng đi kèm chữ Serif nghiêng uốn cong 'Volume Lip Maker!' và sao 4 cánh xanh băng — sẵn sàng lồng lên MỌI ảnh chân dung mẫu sạch.",
+   "asset": "assets/lpg__lettering__halo_arch.webp",
+   "svg": "assets/lpg__lettering__halo_arch.svg",
+   "svg_source": "bcpp_spec_vector",
+   "svg_note": "SVG Circular Halo Glow + Curved Serif Arch",
+   "variants": [],
+   "svg_variants": [],
+   "font_original": "Editorial Serif Italic Curved Path",
+   "recipe": "Đặt vòng tròn halo chồng lên ảnh chân dung cắt tròn (`border-radius: 50%`) trên nền xanh băng Periwinkle.",
+   "ai_prompt": "Glowing white circular fairy halo portrait frame with curved periwinkle-blue italic serif text 'Volume Lip Maker!' arched over the top and small 4-point ice sparkles, transparent background.",
+   "when": "Feed 4:5, Story 9:16, ảnh quảng bá Lip Plumping Gloss",
+   "dont": [
+    "KHÔNG lặp chồng 2 dòng 'Volume Lip Maker!' trên cùng một khung ảnh"
+   ],
+   "ink_tone": "color",
+   "light_stage_asset": "assets/lpg__lettering__halo_arch.webp",
+   "dark_stage_asset": "assets/lpg__lettering__halo_arch.webp"
+  }
+ ],
+ "elements": [
+  {
+   "id": "lpg_glitter_sparkles",
+   "name": "Bộ Sao 4 Cánh & Dấu Thoi Pha Lê ✦ ❖",
+   "type": "sticker",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/lpg__element__glitter_sparkles.webp",
+   "desc": "Cụm sao lấp lánh 4 cánh và dấu thoi chuyển sắc xanh băng–tím oải hương tạo hiệu ứng nhũ pha lê.",
+   "spec": "Đặt rải nhẹ quanh nắp pha lê trong suốt và hai đầu tiêu đề Serif.",
+   "when": "Mọi ấn phẩm LPG & combo Glossy Converter",
+   "placement": "Hai bên tiêu đề hoặc góc khung hào quang",
+   "svg": "assets/lpg__element__glitter_sparkles.svg"
+  },
+  {
+   "id": "lpg_point_oval",
+   "name": "Khung Elip Nghiêng Có 3 Sao 'Point 01'",
+   "type": "badge",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/lpg__element__point_oval_sparkle.webp",
+   "svg": "assets/lpg__element__point_oval_sparkle.svg",
+   "desc": "Elip xanh băng nghiêng -6° viền mảnh kèm 3 ngôi sao 4 cánh phía đỉnh — đặc sản mở đầu mỗi mục Point 01–04 của Plumping Gloss.",
+   "spec": "Nền #EEF3FD, viền #A6BCF0, chữ SFU Baskerville Italic #6F89D4.",
+   "when": "Mở đầu các điểm nổi bật (độ căng, nhũ thủy tinh, dưỡng môi)",
+   "placement": "Canh giữa đầu section"
+  },
+  {
+   "id": "lpg_volume_meter",
+   "name": "Bảng Thang Sao 'Volume Control'",
+   "type": "chart",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/lpg__element__volume_meter.webp",
+   "svg": "assets/lpg__element__volume_meter.svg",
+   "desc": "Thẻ hiển thị trực quan độ the dịu (2/4 sao ✦) và độ căng đầy môi (4/4 sao ✦) trên nền xanh băng #F2F6FE.",
+   "spec": "Đặt ngay dưới ảnh Before/After căng môi hoặc ở góc dưới Feed 4:5.",
+   "when": "Giải thích cảm giác cooling/plumping dịu nhẹ cho người mới dùng",
+   "placement": "Chân Feed hoặc dưới ảnh so sánh Before/After"
+  },
+  {
+   "id": "lpg_layering_tag",
+   "name": "Nhãn Xanh Băng 'Layering Combo'",
+   "type": "pill",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/lpg__element__layering_tag.webp",
+   "svg": "assets/lpg__element__layering_tag.svg",
+   "desc": "Thẻ chữ nhật bo góc xanh băng #8FAEE0 chú thích công thức phối Matte Tint + Lip Plumping Gloss.",
+   "spec": "Nền #8FAEE0 chữ trắng, gắn góc trên phải ảnh môi phủ bóng.",
+   "when": "Hướng dẫn mix & match Glossy Converter",
+   "placement": "Góc trên-phải ô ảnh đôi sản phẩm"
+  },
+  {
+   "id": "lpg_product_hero",
+   "name": "Nukki sản phẩm chính — Lip Plumping Gloss",
+   "type": "product",
+   "origin": "hq_psd",
+   "asset": "assets/lpg__product__hero.webp",
+   "desc": "Ảnh tách nền trong suốt (Nukki RGBA) của LIPHIP Lip Plumping Gloss.",
+   "spec": "Nền trong suốt hoàn toàn, canh trục thẳng, sẵn sàng đặt lên lớp L2.",
+   "when": "Ảnh chính sàn TMĐT, Feed 4:5, Story 9:16 và bảng so sánh dòng",
+   "placement": "Trung tâm hoặc lệch trục 1/3 ở lớp L2"
+  },
+  {
+   "id": "lpg__product__clear",
+   "name": "Nukki 01 Transparent (Clear Glitter)",
+   "type": "product",
+   "origin": "hq_psd",
+   "asset": "assets/lpg__product__clear.webp",
+   "desc": "Tài nguyên HQ gốc của dòng LIPHIP Lip Plumping Gloss.",
+   "spec": "Nền trong suốt chuẩn alpha WebP.",
+   "when": "Dùng kèm sản phẩm chính trên Feed, Story hoặc Detail Page",
+   "placement": "Lớp L1 (vệt texture) hoặc L2 (sản phẩm) hoặc L4 (badge)"
+  },
+  {
+   "id": "lpg__product__pink",
+   "name": "Nukki 02 Pink Glitter",
+   "type": "product",
+   "origin": "hq_psd",
+   "asset": "assets/lpg__product__pink.webp",
+   "desc": "Tài nguyên HQ gốc của dòng LIPHIP Lip Plumping Gloss.",
+   "spec": "Nền trong suốt chuẩn alpha WebP.",
+   "when": "Dùng kèm sản phẩm chính trên Feed, Story hoặc Detail Page",
+   "placement": "Lớp L1 (vệt texture) hoặc L2 (sản phẩm) hoặc L4 (badge)"
+  },
+  {
+   "id": "lpg__texture__pink",
+   "name": "Vệt nhũ bóng 02 Pink",
+   "type": "texture",
+   "origin": "hq_psd",
+   "asset": "assets/lpg__texture__pink.webp",
+   "desc": "Tài nguyên HQ gốc của dòng LIPHIP Lip Plumping Gloss.",
+   "spec": "Nền trong suốt chuẩn alpha WebP.",
+   "when": "Dùng kèm sản phẩm chính trên Feed, Story hoặc Detail Page",
+   "placement": "Lớp L1 (vệt texture) hoặc L2 (sản phẩm) hoặc L4 (badge)"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "lpg_feed_4x5",
+   "name": "Bố cục Feed 4:5 — Hào Quang Tròn & Thang Sao Volume Control",
+   "format": "4x5",
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "baseline": 8,
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ],
+    "formula": "48 + 12×60 + 11×24 + 48 = 1080 px"
+   },
+   "ref": "templates/feed_4x5.webp",
+   "rules": [
+    "L0/L1: Gradient xanh băng–tím sương #9EB5EC → #EEF3FE → #E8DDF8 kết hợp hiệu ứng hạt thủy tinh/gợn nước.",
+    "L2: Chai trong suốt bắt sáng pha lê + ảnh môi căng mọng trong veo.",
+    "L3/L4: Khung hào quang trắng, chữ Editorial Serif (SFU Baskerville), sao 4 cánh xanh băng và thẻ Volume Control."
+   ],
+   "zones": [
+    {
+     "name": "Nền Xanh Băng Periwinkle–Tím Oải Hương",
+     "layer": 0,
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1350
+     ],
+     "grid_cols": "full",
+     "content": "Gradient #9EB5EC → #EEF3FE → #E6DDF8 (ZERO hồng)"
+    },
+    {
+     "name": "Khung Hào Quang Tròn Trắng + Chữ Cong Serif",
+     "layer": 2,
+     "x": 0.102,
+     "y": 0.036,
+     "w": 0.5,
+     "h": 0.433,
+     "px": [
+      110,
+      48,
+      540,
+      584
+     ],
+     "grid_cols": "cột 2–7",
+     "content": "clean_model_halo trong halo trắng + 'Volume Lip Maker!'"
+    },
+    {
+     "name": "2 Thỏi Plumping Trong Suốt Pha Lê",
+     "layer": 2,
+     "x": 0.63,
+     "y": 0.178,
+     "w": 0.296,
+     "h": 0.379,
+     "px": [
+      680,
+      240,
+      320,
+      512
+     ],
+     "grid_cols": "cột 8–12",
+     "content": "01 Crystal Clear + 02 Clear Pink"
+    },
+    {
+     "name": "Tiêu đề Serif Chuyển Sắc Xanh–Tím",
+     "layer": 3,
+     "x": 0.052,
+     "y": 0.499,
+     "w": 0.896,
+     "h": 0.252,
+     "px": [
+      56,
+      674,
+      968,
+      340
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "lpg__lettering__title_dark.webp"
+    },
+    {
+     "name": "Thước Sao Volume Control & Thẻ Layering",
+     "layer": 3,
+     "x": 0.052,
+     "y": 0.791,
+     "w": 0.896,
+     "h": 0.173,
+     "px": [
+      56,
+      1068,
+      968,
+      234
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "Độ the ✦✦ / Căng đầy ✦✦✦✦ + Glossy Converter"
+    }
+   ]
+  },
+  {
+   "id": "lpg_story_9x16",
+   "name": "Bố cục Story 9:16 — Glacial Ice Halo & Layering Tip",
+   "format": "9x16",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "baseline": 8,
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ],
+    "formula": "120 + 6×108 + 5×24 + 192 = 1080 px"
+   },
+   "ref": "templates/story_9x16.webp",
+   "rules": [
+    "Khung tròn hào quang chứa ảnh mẫu + 1 chai trong suốt nổi cạnh + tiêu đề Serif + thang sao Volume Control.",
+    "Trên nền xanh băng đậm dùng chữ trắng tinh khiết; trên nền băng nhạt #EEF3FD dùng chữ xanh đen #314169 và nhấn gradient #6F89D4→#A48CE0."
+   ],
+   "zones": [
+    {
+     "name": "Nền Xanh Băng Đứng",
+     "layer": 0,
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "grid_cols": "full",
+     "content": "Gradient #8EA8E6 → #EFF4FF"
+    },
+    {
+     "name": "Khung Hào Quang Tròn + Thỏi Crystal Clear",
+     "layer": 2,
+     "x": 0.204,
+     "y": 0.188,
+     "w": 0.593,
+     "h": 0.292,
+     "px": [
+      220,
+      360,
+      640,
+      560
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "Chân dung halo + thỏi trong suốt"
+    },
+    {
+     "name": "Tiêu đề Serif, Volume Meter & Layering Tag",
+     "layer": 3,
+     "x": 0.089,
+     "y": 0.498,
+     "w": 0.822,
+     "h": 0.323,
+     "px": [
+      96,
+      956,
+      888,
+      620
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "lpg__lettering + volume_meter + layering_tag"
+    }
+   ]
+  },
+  {
+   "id": "lpg_ecom_1x1",
+   "name": "Bố cục 1:1 — Bộ Đôi Pha Lê Clear/Pink & Thước Sao Volume Control",
+   "format": "1x1",
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "baseline": 8,
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ],
+    "formula": "48 + 12×60 + 11×24 + 48 = 1080 px"
+   },
+   "ref": "templates/card_1x1.webp",
+   "rules": [
+    "Mẫu vuông 1:1 chuyên biệt của riêng dòng LIPHIP Lip Plumping Gloss — trưng bày sản phẩm sạch kết hợp infographic & mã màu đặc trưng.",
+    "Bám lưới 12 cột 8 px (biên 48 px), sẵn sàng xuất ảnh sàn TMĐT, Carousel Instagram hoặc Catalog sản phẩm."
+   ],
+   "zones": [
+    {
+     "name": "Nền Xanh Pha Lê Băng",
+     "layer": 0,
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "grid_cols": "full",
+     "content": "Gradient #9EB5EC → #DCE6FA → #E8DDF8"
+    },
+    {
+     "name": "Tiêu đề Serif Lip Plumping Gloss",
+     "layer": 3,
+     "x": 0.102,
+     "y": 0.085,
+     "w": 0.796,
+     "h": 0.259,
+     "px": [
+      110,
+      92,
+      860,
+      280
+     ],
+     "grid_cols": "cột 2–11",
+     "content": "lpg__lettering__title_dark.webp"
+    },
+    {
+     "name": "Bộ Đôi Thỏi Clear & Pink Trong Khung Kính",
+     "layer": 2,
+     "x": 0.048,
+     "y": 0.381,
+     "w": 0.396,
+     "h": 0.565,
+     "px": [
+      52,
+      412,
+      428,
+      610
+     ],
+     "grid_cols": "cột 1–5",
+     "content": "lpg__product__clear + pink"
+    },
+    {
+     "name": "Volume Star Meter + Layering Tag + 2 Shades",
+     "layer": 3,
+     "x": 0.467,
+     "y": 0.381,
+     "w": 0.485,
+     "h": 0.565,
+     "px": [
+      504,
+      412,
+      524,
+      610
+     ],
+     "grid_cols": "cột 6–12",
+     "content": "volume_meter + layering_tag + 01/02"
+    }
+   ]
+  }
+ ],
+ "graphic_system": {
+  "dna": "Periwinkle-Ice Fairy Glass: thế giới băng pha lê xanh–tím ngọc trai (#8EA8E6→#E8DDF8), khung tròn hào quang trắng, chữ Editorial Serif mảnh nhẹ có sao 4 cánh, dấu thoi ❖ và thang sao Volume Control.",
+  "density": {
+   "9x16": "Khung tròn hào quang chứa ảnh mẫu + 1 chai trong suốt nổi cạnh + tiêu đề Serif + thang sao Volume Control.",
+   "4x5": "Vòng hào quang trái + 2 chai Clear & Pink phải + chữ Serif giữa + bảng Volume Control & thẻ Glossy Converter đáy.",
+   "1x1": "Nền xanh băng siêu nhạt hoặc trắng phản sáng nước + chai trong suốt khoe hạt nhũ + 2 sao 4 cánh mảnh.",
+   "16x9": "Bìa ngang xanh băng: chân dung mẫu trong hào quang trái + chữ Full Of Glitter! & cặp chai phải."
+  },
+  "layer_rules": [
+   "L0/L1: Gradient xanh băng–tím sương #9EB5EC → #EEF3FE → #E8DDF8 kết hợp hiệu ứng hạt thủy tinh/gợn nước.",
+   "L2: Chai trong suốt bắt sáng pha lê + ảnh môi căng mọng trong veo.",
+   "L3/L4: Khung hào quang trắng, chữ Editorial Serif (SFU Baskerville), sao 4 cánh xanh băng và thẻ Volume Control."
+  ],
+  "surface_pairing": "Trên nền xanh băng đậm dùng chữ trắng tinh khiết; trên nền băng nhạt #EEF3FD dùng chữ xanh đen #314169 và nhấn gradient #6F89D4→#A48CE0.",
+  "recommended_combos": [
+   "Feed 4:5 Hero: Hào quang tròn mẫu + 2 chai Clear/Pink + tiêu đề Glacial Serif + bảng Volume Control.",
+   "Layering Guide: Cặp chai Matte + Plumper + thẻ xanh băng Layering Combo."
+  ],
+  "forbidden": [
+   "KHÔNG kéo dòng Plumping Gloss sang tông hồng/đỏ ấm của Glossy Lip Tint — phải giữ bản sắc xanh băng pha lê.",
+   "KHÔNG dùng khung hộp đen nặng nề làm mất độ trong trẻo như thủy tinh."
+  ]
+ },
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "lpg__product__hero.webp"
+   ],
+   "note": "Mẫu Feed 4:5 bám lưới 12 cột 8 px, sẵn sàng thay ảnh & mã màu"
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "lpg__product__hero.webp"
+   ],
+   "note": "Mẫu Story / Reels 9:16 bám hộp an toàn x 120–888, y 288–1248"
+  },
+  {
+   "id": "card_1x1",
+   "format": "1x1",
+   "html": "templates/card_1x1.html",
+   "uses": [
+    "lpg__product__hero.webp"
+   ],
+   "note": "Bố cục 1:1 — Bộ Đôi Pha Lê Clear/Pink & Thước Sao Volume Control"
+  }
+ ],
+ "refs": [
+  {
+   "file": "refs/lpg__ref__clean_model_halo.webp",
+   "shows": "HQ Brand Model sạch (không chữ): Chân dung mẫu môi thạch căng bóng chuẩn cho khung hào quang tròn"
+  },
+  {
+   "file": "refs/lpg__ref__clean_model_trio.webp",
+   "shows": "HQ Brand Model sạch: Mẫu chụp cùng bộ 3 thỏi Lip Plumping Gloss pha lê"
+  },
+  {
+   "file": "refs/lpg__ref__hq_hero_halo_arch.webp",
+   "shows": "HQ Detail KO Hero: Khung tròn phát sáng + chữ vòng cung 'Volume Lip Maker!' trên nền xanh băng"
+  },
+  {
+   "file": "refs/lpg__ref__hq_full_of_glitter.webp",
+   "shows": "HQ Detail KO: Tiêu đề Serif 'Full Of Glitter!' + dấu thoi ❖ xanh + chai trên nền đá pha lê"
+  },
+  {
+   "file": "refs/lpg__ref__hq_volume_meter.webp",
+   "shows": "HQ Detail KO: Ảnh Before/After căng môi & thang đo sao Volume Control"
+  },
+  {
+   "file": "refs/lpg__ref__hq_layering_tip.webp",
+   "shows": "HQ Detail KO: Hướng dẫn LAYERING TIP xanh băng phối cùng Longlasting Matte Tint"
+  },
+  {
+   "file": "refs/lpg__ref__deck_hero.webp",
+   "shows": "EN Brand Intro p09 — Thỏi trong suốt trên đế acrylic khúc xạ ánh sáng xanh băng"
+  },
+  {
+   "file": "refs/lpg__ref__deck_converter.webp",
+   "shows": "EN Brand Intro p10 — Hiệu ứng Glossy Converter phối cùng 9 màu Matte Tint"
+  },
+  {
+   "file": "refs/lpg__ref__showcard.webp",
+   "shows": "Showcard chính thức #8892B2 kèm 3 điểm nhấn"
+  },
+  {
+   "file": "refs/lpg__ref__concept_crystal.webp",
+   "shows": "Concept shot pha lê nước trong trẻo"
+  },
+  {
+   "file": "refs/lpg__ref__swatch_lip.webp",
+   "shows": "Swatch môi Before / After hiệu ứng căng mọng Water Glass"
+  },
+  {
+   "file": "refs/lpg__ref__detail_hero.webp",
+   "shows": "Hero detail page Volume Lip Maker"
+  }
+ ],
+ "do": [
+  "Giữ tuyệt đối bảng màu Xanh Băng Periwinkle & Tím Oải Hương lạnh (#7B95DC · #A48CE0 · #DCE6FA · #EEF3FD) — tách biệt hoàn toàn khỏi sắc hồng của Matte/Glossy.",
+  "Dùng ảnh mẫu sạch `clean_model_halo` lồng vào khung hào quang tròn trắng phát sáng cùng 1 dòng chữ cong duy nhất 'Volume Lip Maker!'.",
+  "Luôn hiển thị rõ độ trong suốt của thân trụ acrylic và ánh nhũ vi mịn của bản 01 Crystal Clear & 02 Clear Pink.",
+  "Chèn thước đo sao 4 cánh 'Volume Control' (Độ the 2/4 · Hiệu ứng đầy 4/4) để khách yên tâm không bị cay rát.",
+  "Nhấn mạnh tính năng 'Glossy Converter' biến mọi thỏi son lì thành môi thạch thủy tinh."
+ ],
+ "dont": [
+  "KHÔNG dùng nền hồng kẹo hay đỏ berry cho trang riêng của Lip Plumping Gloss.",
+  "KHÔNG đặt trùng lặp 2 dòng chữ cong 'Volume Lip Maker!' chồng lên nhau.",
+  "KHÔNG làm đục thân chai trong suốt bằng đổ bóng đen gắt — dùng bóng xanh băng mờ nhẹ rgba(85,112,188,0.28).",
+  "KHÔNG cắt mất nắp gân pha lê trong suốt đặc trưng của sản phẩm."
+ ],
+ "imagery": {
+  "lighting": "Ánh sáng xanh trắng trong trẻo kiểu băng thủy tinh (cool high-key), có tia phản quang lấp lánh trên vỏ nhựa trong.",
+  "model": "Chân dung cận môi bóng mọng đặt trong khung tròn halo phát sáng, nền xanh băng dịu.",
+  "props": "Khối đế acrylic trong suốt, giọt gel pha lê, hạt nhũ ánh xanh-bạc siêu mịn.",
+  "composition": "Khung tròn hào quang mẫu lệch trái + 2 thỏi trong suốt đứng phải → Tiêu đề Serif giữa → Thước sao & thẻ Layering dưới.",
+  "color_grading": "Kéo sắc lạnh nhẹ (cool ice-blue tint) trên nền, giữ nguyên màu môi hồng thạch tự nhiên."
+ },
+ "copy_voice": "Mát lành, trong trẻo, kỳ diệu kiểu 'Glossy Converter'. Hook chuẩn: 'Phủ 1 lớp lên bất kỳ son lì nào → Biến hóa môi thạch pha lê căng mọng' · 'The mát dịu nhẹ ✦✦ — Căng đầy tức thì ✦✦✦✦'.",
+ "resolved_decisions": [
+  {
+   "topic": "Loại bỏ hoàn toàn màu hồng khỏi hệ nền LPG",
+   "decision": "Khóa thế giới Periwinkle-Ice (#7B95DC / #A48CE0 / #DCE6FA) làm nhận diện độc bản cho Plumping Gloss (3.5g), chỉ giữ hồng nhẹ bên trong ruột chai 02 Clear Pink.",
+   "source": "liphip-lip-plumping-gloss_detail-ko_01.jpg"
+  }
+ ],
+ "open": [],
+ "shades_note": "2 phiên bản trong suốt pha lê (3.5g) dùng độc lập hoặc phủ lên MỌI thỏi son lì (Glossy Converter): 01 Crystal Clear (trong suốt nhũ bạc ánh xanh) và 02 Clear Pink (hồng pha lê nhũ mịn dịu nhẹ).",
+ "hex_priority_rule": "Thứ tự màu LPG: (1) TUYỆT ĐỐI KHÔNG DÙNG NỀN HỒNG — giữ trọn thế giới Xanh Băng Periwinkle #7B95DC → #DCE6FA → #EEF3FD điểm Tím Oải Hương #A48CE0 → (2) Khung tròn phát sáng trắng tinh #FFFFFF → (3) Chữ xanh đen đậm #314169 đạt chuẩn tương phản.",
+ "campaign_lettering_rule": "Dùng Classical Editorial Serif chuyển sắc xanh băng–tím lavender ('Lip Plumping Gloss' + italic 'Full Of Glitter!') kết hợp chữ uốn cong trên đỉnh hào quang tròn 'Volume Lip Maker!' và sao 4 cánh ✦ / dấu thoi ❖."
+}

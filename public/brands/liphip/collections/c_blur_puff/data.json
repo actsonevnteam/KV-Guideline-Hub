@@ -1,0 +1,484 @@
+{
+ "schema": "kv-v2",
+ "brand": "LIPHIP",
+ "kind": "collection",
+ "id": "c_blur_puff",
+ "name": "Blur Powder Pact × Flocking Puff",
+ "product_type": "bộ phấn phủ nén & bông phấn nhung chuyên dụng",
+ "use_when": "Thiết kế ảnh/video cho bông phấn nhung chuyên dụng LIPHIP Blur Powder Puff hoặc bộ combo Blur Powder Pact + Puff; tuân theo hệ màu tím lavender & font của line bpp.",
+ "aliases": [
+  "Blur Powder Puff",
+  "Flocking Puff",
+  "bông phấn nhung LIPHIP",
+  "bông phấn mini tím",
+  "블러 파우더 퍼프",
+  "후로킹 퍼프",
+  "미니 퍼프"
+ ],
+ "applies_to_lines": [
+  "bpp"
+ ],
+ "shades": [
+  {
+   "code": "PUFF",
+   "name": "Mini Flocking Puff",
+   "hex": "#DEC8EF",
+   "hex_from": "LIPHIP HQ (c_blur_puff)"
+  }
+ ],
+ "story": "Bông phấn nhung chuyên dụng kích thước mini bỏ gọn trong hộp Blur Powder Pact, sở hữu bề mặt nhung flocking êm ái đàn hồi giúp lấy phấn đều, tệp mịn vào từng cánh mũi và kẽ lỗ chân lông mà không làm xê dịch lớp nền bên dưới.",
+ "mood_keywords": [
+  "Nhung mịn êm ái",
+  "Ruy-băng tím pastel",
+  "Dặm nhanh gọn tay",
+  "Không xê dịch nền"
+ ],
+ "signature": [
+  "Mở rộng thế giới Tím Oải Hương mịn mờ (#A67AC0 → #E8D4EE) của Blur Powder Pact sang bộ đôi cùng bông phấn nhung trắng có dải ruy-băng tím LIPHIP",
+  "Cụm 3 vòng tròn tím nằm ngang nối liền dấu '+' ('Hiệu ứng giấy thấm dầu + Hiệu ứng làm mờ mịn + Hiệu ứng kiềm dầu') theo đúng Detail Puff VI PSD 199MB",
+  "Hàng 3 hashtag viên thuốc viền tím mảnh (#BôngPhấnNhung #ĐànHồiÊmÁi #ChePhủSiêuTệp) dưới chữ Italic Serif 'Point 01–04'"
+ ],
+ "sources": [
+  {
+   "file": "LIPHIP_BRAND_KIT/02_Brand_Introduction_&_Guideline/liphip_brand-intro-global-ko-261218-v8_01.pdf",
+   "what": "Chiến dịch & dữ liệu bán hàng chính thức từ HQ LIPHIP"
+  },
+  {
+   "file": "LIPHIP_BRAND_KIT/Product Descriptions & Displays",
+   "what": "Banner chiến dịch, phối lớp và quy chuẩn quầy kệ"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#A67AC0",
+   "from": "Puff Hero Deep Lavender Mist",
+   "use": "Tím oải hương đầu trang làm nổi bật bông phấn nhung trắng"
+  },
+  {
+   "role": "nền",
+   "hex": "#E8D4EE",
+   "from": "Puff Soft Lilac Mid Backdrop",
+   "use": "Tím phấn mờ ảo dịu mắt"
+  },
+  {
+   "role": "nền",
+   "hex": "#F4E9F8",
+   "from": "Puff Flocking Seal Surface",
+   "use": "Tím sữa sáng cho thẻ tem công dụng bông phấn"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#6B368E",
+   "from": "VELVET FLOCKING PUFF Badge",
+   "use": "Tím nho đậm cho nhãn đỉnh & nút FLOCKING PUFF"
+  },
+  {
+   "role": "bề mặt",
+   "hex": "#D5BCE4",
+   "from": "3 Linked Circles Container",
+   "use": "Nền tím chứa 3 vòng tròn hiệu ứng liên kết '+'"
+  },
+  {
+   "role": "chữ",
+   "hex": "#4E256D",
+   "from": "Puff Primary Plum Ink",
+   "use": "Tím than đậm rõ nét trên nền tím nhạt & trắng"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "Velvet Puff Pure White & Borders",
+   "use": "Trắng nhung của bông phấn và viền ảnh 3px"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Velvet Lavender Cloud",
+   "angle": 180,
+   "stops": [
+    [
+     "#A67AC0",
+     0
+    ],
+    [
+     "#E8D4EE",
+     50
+    ],
+    [
+     "#FFFFFF",
+     100
+    ]
+   ],
+   "from": "c_blur_puff Feed & Story Backdrop"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề Editorial Serif (Eyebrow / Point)",
+   "font_original": "Adobe Caslon Pro / Cambria Italic",
+   "font_kit": "SFU Baskerville Book",
+   "font_kit_file": "fonts/SFUBaskervilleBookItalic.TTF; fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 46,
+   "tracking": 15,
+   "leading": 1.15,
+   "case": "title",
+   "color": "#A170B0",
+   "effects": "none",
+   "sample": "Point 01 · Blur Powder Pact × Flocking Puff"
+  },
+  {
+   "role": "Tiêu đề dòng Display Sans",
+   "font_original": "Paperlogy 7Bold / Gmarket Sans Bold",
+   "font_kit": "SVN-Gilroy Bold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold.otf; fonts/DFVN SVN-Gilroy SemiBold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 64,
+   "tracking": -20,
+   "leading": 1.08,
+   "case": "upper",
+   "color": "#231F20",
+   "effects": "none",
+   "sample": "BÔNG PHẤN NHUNG MỊN"
+  },
+  {
+   "role": "Headline tiếng Việt & tên màu",
+   "font_original": "Be Vietnam Pro Bold / Pretendard Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf; fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 48,
+   "tracking": -15,
+   "leading": 1.22,
+   "case": "sentence",
+   "color": "#A170B0",
+   "effects": "none",
+   "sample": "Dặm nhanh ráo mịn · Tệp chặt từng kẽ lỗ chân lông"
+  },
+  {
+   "role": "Nội dung mô tả (Body)",
+   "font_original": "Pretendard Regular / Apple SD Gothic Neo",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf; fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": -10,
+   "leading": 1.42,
+   "case": "sentence",
+   "color": "#231F20",
+   "effects": "none",
+   "sample": "Bông phấn nhung chuyên dụng kích thước mini bỏ gọn trong hộp Blur Powder Pact, sở hữu bề mặt nhung flocking êm…"
+  },
+  {
+   "role": "Nhãn badge / Thông số EN",
+   "font_original": "Montserrat Bold / Medium",
+   "font_kit": "Montserrat Medium",
+   "font_kit_file": "fonts/Montserrat-Medium.ttf; fonts/Montserrat-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 24,
+   "tracking": 60,
+   "leading": 1.15,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "FLOCKING MINI PUFF"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "c_blur_puff_lockup",
+   "text": "Point 01 · Blur Powder Puff",
+   "desc": "Tiêu đề riêng cho bộ đôi phấn phủ & bông phấn nhung: dòng Italic Serif 'Point 01 · Velvet Flocking Duo' phía trên 'Blur Powder Puff' đậm nét kèm hàng hashtag viền tím.",
+   "asset": "assets/c_blur_puff__lettering__title_dark.webp",
+   "svg": "assets/c_blur_puff__lettering__title_dark.svg",
+   "svg_source": "bcpp_spec_vector",
+   "svg_note": "SVG Lavender Velvet Duo từ Detail Puff VI PSD HQ",
+   "variants": [
+    "assets/c_blur_puff__lettering__title_white.webp"
+   ],
+   "svg_variants": [
+    "assets/c_blur_puff__lettering__title_white.svg"
+   ],
+   "font_original": "Adobe Caslon Pro Italic + Be Vietnam Pro Bold (Puff detail-vi PSD)",
+   "recipe": "Dùng SFU Baskerville Book Italic tím nhạt + Be Vietnam Pro Bold tím đậm #7D48A4 (hoặc trắng trên nền tím).",
+   "ai_prompt": "Soft lavender Korean beauty duo typography: italic serif 'Point 01 · Velvet Flocking Duo' over bold 'Blur Powder Puff' in violet, delicate purple hashtags below, airy powdery mood, transparent background.",
+   "when": "Chiến dịch tặng kèm bông phấn Flocking Puff hoặc combo cùng Blur Powder Pact",
+   "dont": [
+    "KHÔNG đổi sang nền cứng tối mất chất bông nhung êm mềm"
+   ],
+   "ink_tone": "color",
+   "light_stage_asset": "assets/c_blur_puff__lettering__title_dark.webp",
+   "dark_stage_asset": "assets/c_blur_puff__lettering__title_white.webp"
+  }
+ ],
+ "elements": [
+  {
+   "id": "cpuff_flocking_seal",
+   "name": "Tem Nhận Diện Bông Phấn Nhung 'FLOCKING PUFF'",
+   "type": "badge",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/c_blur_puff__element__flocking_seal.webp",
+   "desc": "Thanh bo tròn tím sữa gắn nhãn tím đậm 'FLOCKING PUFF' mô tả 3 ưu điểm: lấy phấn đều tay · che khe mũi · không cakey.",
+   "spec": "Đặt trên nền tím sáng hoặc trắng dưới ảnh cận bông phấn.",
+   "when": "Bài giới thiệu phụ kiện & combo Blur Pact + Puff",
+   "placement": "Dưới cụm ảnh sản phẩm",
+   "svg": "assets/c_blur_puff__element__flocking_seal.svg"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "c_blur_puff_feed_4x5",
+   "name": "Bố cục Feed 4:5 (Hero Sản phẩm & Nhãn điểm nhấn)",
+   "format": "4x5",
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "baseline": 8,
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ],
+    "formula": "48 + 12×60 + 11×24 + 48 = 1080 px"
+   },
+   "ref": "templates/feed_4x5.webp",
+   "rules": [
+    "Kế thừa trực tiếp từ dòng gốc (bpp); giữ bảng màu chiến dịch #A170B0 / #F3EAF8",
+    "Đặt cụm tiêu đề chiến dịch + logo LIPHIP thoáng gọn, không che sản phẩm hay ảnh swatch"
+   ],
+   "zones": [
+    {
+     "name": "Nền Tím Oải Hương & Tiêu Đề Blur Powder Puff",
+     "layer": 3,
+     "x": 0.052,
+     "y": 0.03,
+     "w": 0.896,
+     "h": 0.252,
+     "px": [
+      56,
+      40,
+      968,
+      340
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "c_blur_puff__lettering__title_white.webp"
+    },
+    {
+     "name": "Bộ Đôi Ảnh Bông Phấn Nhung Flocking",
+     "layer": 2,
+     "x": 0.052,
+     "y": 0.293,
+     "w": 0.896,
+     "h": 0.459,
+     "px": [
+      56,
+      396,
+      968,
+      620
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "hq_puff_hero + concept_puff"
+    },
+    {
+     "name": "Cụm 3 Vòng Tròn Tím Liên Kết '+'",
+     "layer": 3,
+     "x": 0.052,
+     "y": 0.773,
+     "w": 0.896,
+     "h": 0.194,
+     "px": [
+      56,
+      1044,
+      968,
+      262
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "bpp__element__3circles_lavender.webp"
+    }
+   ]
+  },
+  {
+   "id": "c_blur_puff_story_9x16",
+   "name": "Bố cục Story / Reels 9:16 (An toàn TikTok & IG)",
+   "format": "9x16",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "baseline": 8,
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ],
+    "formula": "120 + 6×108 + 5×24 + 192 = 1080 px"
+   },
+   "ref": "templates/story_9x16.webp",
+   "rules": [
+    "Giữ toàn bộ tiêu đề chiến dịch, logo và hình ảnh chủ lực trong hộp an toàn x 120–888, y 288–1248"
+   ],
+   "zones": [
+    {
+     "name": "Header & Lettering Blur Powder Puff",
+     "layer": 3,
+     "x": 0.089,
+     "y": 0.148,
+     "w": 0.822,
+     "h": 0.182,
+     "px": [
+      96,
+      284,
+      888,
+      350
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "c_blur_puff__lettering__title_white.webp"
+    },
+    {
+     "name": "Ảnh Cận Hộp Phấn & Bông Phấn Nhung",
+     "layer": 2,
+     "x": 0.089,
+     "y": 0.341,
+     "w": 0.822,
+     "h": 0.292,
+     "px": [
+      96,
+      654,
+      888,
+      560
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "hq_puff_hero.webp"
+    },
+    {
+     "name": "3 Vòng Tròn Tím & Thanh Chân Trắng",
+     "layer": 3,
+     "x": 0.089,
+     "y": 0.644,
+     "w": 0.822,
+     "h": 0.179,
+     "px": [
+      96,
+      1236,
+      888,
+      344
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "3circles_lavender + Bông phấn nhung mịn 10g"
+    }
+   ]
+  }
+ ],
+ "graphic_system": {
+  "dna": "Lavender Velvet Puff Studio: nền tím sương mờ, chữ Italic Serif tím, cụm 3 vòng tròn liên kết nằm ngang và cận cảnh chất bông nhung mềm trên nền hạt phấn tơi.",
+  "density": {
+   "9x16": "Tối đa 2–3 element; giữ sạch hộp an toàn x 120–888, y 424–1248.",
+   "4x5": "Ưu tiên hình ảnh bộ sản phẩm/swatch trực quan kết hợp 1 nhãn chiến dịch rõ nét."
+  },
+  "layer_rules": [
+   "L0/L1: Nền chiến dịch #F3EAF8 hoặc ảnh không gian thật.",
+   "L2–L4: Giữ cấu trúc chữ & logo đồng bộ Brand Master LIPHIP."
+  ],
+  "surface_pairing": "Nền sáng #F3EAF8 đi cùng chữ #231F20 & nhấn #A170B0; trên nền ảnh tối đảo logo sang #FFFFFF.",
+  "recommended_combos": [
+   "Feed 4:5: Visual chiến dịch Blur Powder Pact × Flocking Puff + nhãn FLOCKING MINI PUFF."
+  ],
+  "forbidden": [
+   "KHÔNG tách rời khỏi hệ nhận diện gốc của các dòng sản phẩm áp dụng."
+  ]
+ },
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "c_blur_puff__lettering__title_dark.svg"
+   ],
+   "note": "Mẫu Feed 4:5 bám lưới 12 cột 8 px, sẵn sàng thay ảnh & mã màu"
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "c_blur_puff__lettering__title_white.svg"
+   ],
+   "note": "Mẫu Story / Reels 9:16 bám hộp an toàn x 120–888, y 288–1248"
+  }
+ ],
+ "refs": [
+  {
+   "file": "refs/c_blur_puff__ref__hq_puff_hero.webp",
+   "shows": "HQ Detail Puff VI PSD Hero: Bông phấn nhung ruy-băng tím cạnh hộp phấn mở trên nền tím sương"
+  },
+  {
+   "file": "refs/c_blur_puff__ref__hq_3circles_horiz.webp",
+   "shows": "HQ Detail Puff VI PSD: 3 vòng tròn tím nằm ngang nối dấu '+' & hướng dẫn dặm phấn"
+  },
+  {
+   "file": "refs/c_blur_puff__ref__concept_puff.webp",
+   "shows": "Concept shot hộp tím xếp chồng cùng bông phấn ruy-băng LIPHIP"
+  },
+  {
+   "file": "refs/c_blur_puff__ref__puff_detail_hero.webp",
+   "shows": "Hero detail page Việt hóa Blur Powder Puff"
+  },
+  {
+   "file": "refs/c_blur_puff__ref__puff_detail_points.webp",
+   "shows": "Các điểm nổi bật #BôngPhấnNhung & hiệu ứng giấy thấm dầu"
+  },
+  {
+   "file": "refs/c_blur_puff__ref__compact_steps.webp",
+   "shows": "Concept shot hộp mở trưng bày trên bậc tím pastel"
+  }
+ ],
+ "do": [
+  "Đọc trước LINE.md của các dòng gốc (bpp) rồi áp dụng lớp nhấn chiến dịch từ hồ sơ này",
+  "Giữ đồng bộ bảng màu chiến dịch #A170B0 / #F3EAF8 và logo vector LIPHIP gốc"
+ ],
+ "dont": [
+  "KHÔNG dùng thông tin GWP, giá hoặc thời gian pop-up cũ cho bài evergreen hiện tại",
+  "KHÔNG trộn nhầm màu sắc hay sản phẩm ngoài danh sách áp dụng của chiến dịch"
+ ],
+ "imagery": {
+  "lighting": "Ánh sáng studio sạch sáng đồng nhất với các dòng sản phẩm gốc trong bộ sưu tập.",
+  "composition": "Tập trung bố cục nhóm sản phẩm / phối lớp rõ mạch câu chuyện chiến dịch."
+ },
+ "copy_voice": "Đồng bộ giọng văn trẻ trung, tự tin 'My Looks, My Rules' của LIPHIP, nhấn mạnh giá trị cốt lõi của chiến dịch Blur Powder Pact × Flocking Puff.",
+ "resolved_decisions": [
+  {
+   "topic": "Đồng bộ 100% DNA với Blur Powder Pact",
+   "decision": "Sử dụng trực tiếp file PSD Việt hóa bông phấn (`detail-puff-vi_01.psd`) làm gốc, giữ font `ACaslonPro` → SFU Baskerville Book + `Be Vietnam Pro`.",
+   "source": "liphip-blur-powder-pact_detail-puff-vi_01.psd"
+  }
+ ],
+ "open": [],
+ "shades_note": "Chiến dịch bông phấn nhung flocking chuyên dụng đi kèm Blur Powder Pact 10g — kết cấu sợi nhung ngắn mịn giúp lấy phấn đều tay, dặm tệp từng khe mũi & che mờ lỗ chân lông không vón cục."
+}

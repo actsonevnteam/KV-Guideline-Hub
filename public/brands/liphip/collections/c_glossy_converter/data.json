@@ -1,0 +1,539 @@
+{
+ "schema": "kv-v2",
+ "brand": "LIPHIP",
+ "kind": "collection",
+ "id": "c_glossy_converter",
+ "name": "Glossy Converter Layering Duo",
+ "product_type": "chiến dịch phối lớp Matte Tint + Lip Plumping Gloss",
+ "use_when": "Thiết kế nội dung hướng dẫn phối lớp hoặc combo 2+1 giữa Longlasting Lip Matte Tint (#L01–#L09) và Lip Plumping Gloss (hiệu ứng Glossy Converter biến son lì thành môi thạch căng bóng).",
+ "aliases": [
+  "Glossy Converter",
+  "Layering Duo",
+  "Matte + Plumper",
+  "Honey Combo",
+  "phối son LIPHIP",
+  "combo son lì và bóng",
+  "글로시 컨버터",
+  "꿀조합 레이어링",
+  "매트 + 플럼퍼",
+  "2+1 세트"
+ ],
+ "applies_to_lines": [
+  "llmt",
+  "lpg"
+ ],
+ "shades": [
+  {
+   "code": "L01+P",
+   "name": "Nudy Kiss + Plumping Gloss",
+   "hex": "#DF8E94",
+   "hex_from": "LIPHIP HQ (c_glossy_converter)"
+  },
+  {
+   "code": "L05+P",
+   "name": "Deep Kiss + Plumping Gloss",
+   "hex": "#C42E30",
+   "hex_from": "LIPHIP HQ (c_glossy_converter)"
+  },
+  {
+   "code": "L08+P",
+   "name": "Warm Hug + Plumping Gloss",
+   "hex": "#9D3028",
+   "hex_from": "LIPHIP HQ (c_glossy_converter)"
+  },
+  {
+   "code": "CLR",
+   "name": "Transparent Plumper",
+   "hex": "#E6E6EA",
+   "hex_from": "LIPHIP HQ (c_glossy_converter)"
+  }
+ ],
+ "story": "Chiến dịch phối màu đặc trưng nhất của LIPHIP tại cả Hàn Quốc lẫn Nhật Bản (bộ [2+1] trên liphip.jp): giữ độ bền màu cả ngày của Longlasting Lip Matte Tint làm lớp nền, rồi phủ 1 lớp Lip Plumping Gloss trong suốt để lập tức \"chuyển đổi\" sang đôi môi thạch căng bóng không trôi.",
+ "mood_keywords": [
+  "Phối lớp 2 bước",
+  "Lì bền + Bóng pha lê",
+  "Tương phản hồng–xanh băng",
+  "Môi thạch 9 công thức"
+ ],
+ "signature": [
+  "Giao thoa trực quan giữa 2 thế giới màu: Phấn hồng Matte (#FCE8ED / #B83B63) chuyển mượt sang Xanh Băng Pha Lê Plumper (#DCE7FB / #7892DC)",
+  "Khóa công thức 2 viên thuốc ngang 'MATTE TINT + PLUMPER' dưới dòng Editorial Serif nghiêng 'LAYERING TIP · 2-STEP GLASS LIPS'",
+  "Trình diễn cặp 2 chai đứng song song (thỏi vuông mờ + chai trong suốt) kèm thanh chú thích xanh băng #8FAEE0 ở đáy"
+ ],
+ "sources": [
+  {
+   "file": "LIPHIP_BRAND_KIT/02_Brand_Introduction_&_Guideline/liphip_brand-intro-global-ko-261218-v8_01.pdf",
+   "what": "Chiến dịch & dữ liệu bán hàng chính thức từ HQ LIPHIP"
+  },
+  {
+   "file": "LIPHIP_BRAND_KIT/Product Descriptions & Displays",
+   "what": "Banner chiến dịch, phối lớp và quy chuẩn quầy kệ"
+  }
+ ],
+ "palette": [
+  {
+   "role": "màu nhấn",
+   "hex": "#B83B63",
+   "from": "MATTE TINT Left Pill Accent",
+   "use": "Đỏ hồng Berry đại diện lớp nền son lì Longlasting Matte"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#7B95DC",
+   "from": "PLUMPER Right Pill & Serif Title",
+   "use": "Xanh băng Periwinkle đại diện lớp phủ bóng Lip Plumping Gloss"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#8FAEE0",
+   "from": "Converter Footer Bar",
+   "use": "Xanh băng sữa cho thanh công thức 2 bước dưới chân Feed"
+  },
+  {
+   "role": "nền",
+   "hex": "#FCE8ED",
+   "from": "Left Matte Blush Gradient Start",
+   "use": "Hồng phấn dịu phía nửa Matte"
+  },
+  {
+   "role": "nền",
+   "hex": "#DCE7FB",
+   "from": "Right Plumper Ice Gradient End",
+   "use": "Xanh pha lê phía nửa Plumper"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "Center Neutral Blend & Cards",
+   "use": "Trắng sạch chuyển giao mượt giữa 2 thế giới Matte × Plumper"
+  },
+  {
+   "role": "chữ",
+   "hex": "#231F20",
+   "from": "Equation Plus Sign & Copy Ink",
+   "use": "Đen mực sắc gọn cho dấu '+' và hướng dẫn"
+  },
+  {
+   "role": "chữ",
+   "hex": "#4E68B2",
+   "from": "Glass Lips Italic Accent",
+   "use": "Xanh đậm băng cho nhãn '✦ Glass Lips'"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Matte-to-Plumper Dual Split",
+   "angle": 135,
+   "stops": [
+    [
+     "#FCE8ED",
+     0
+    ],
+    [
+     "#FFFFFF",
+     48
+    ],
+    [
+     "#DCE7FB",
+     100
+    ]
+   ],
+   "from": "c_glossy_converter Feed 4:5 Signature Backdrop"
+  },
+  {
+   "name": "Periwinkle-to-Berry Converter",
+   "angle": 90,
+   "stops": [
+    [
+     "#B83B63",
+     0
+    ],
+    [
+     "#7B95DC",
+     100
+    ]
+   ],
+   "from": "c_glossy_converter Formula Accent"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề Editorial Serif (Eyebrow / Point)",
+   "font_original": "Adobe Caslon Pro / Cambria Italic",
+   "font_kit": "SFU Baskerville Book",
+   "font_kit_file": "fonts/SFUBaskervilleBookItalic.TTF; fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 46,
+   "tracking": 15,
+   "leading": 1.15,
+   "case": "title",
+   "color": "#B83B63",
+   "effects": "none",
+   "sample": "Point 01 · Glossy Converter Layering Duo"
+  },
+  {
+   "role": "Tiêu đề dòng Display Sans",
+   "font_original": "Paperlogy 7Bold / Gmarket Sans Bold",
+   "font_kit": "SVN-Gilroy Bold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold.otf; fonts/DFVN SVN-Gilroy SemiBold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 64,
+   "tracking": -20,
+   "leading": 1.08,
+   "case": "upper",
+   "color": "#231F20",
+   "effects": "none",
+   "sample": "GLOSSY CONVERTER"
+  },
+  {
+   "role": "Headline tiếng Việt & tên màu",
+   "font_original": "Be Vietnam Pro Bold / Pretendard Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf; fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 48,
+   "tracking": -15,
+   "leading": 1.22,
+   "case": "sentence",
+   "color": "#B83B63",
+   "effects": "none",
+   "sample": "Bền màu son lì + Căng bóng môi thạch trong 1 nét phủ"
+  },
+  {
+   "role": "Nội dung mô tả (Body)",
+   "font_original": "Pretendard Regular / Apple SD Gothic Neo",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf; fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": -10,
+   "leading": 1.42,
+   "case": "sentence",
+   "color": "#231F20",
+   "effects": "none",
+   "sample": "Chiến dịch phối màu đặc trưng nhất của LIPHIP tại cả Hàn Quốc lẫn Nhật Bản (bộ [2+1] trên liphip.jp): giữ độ b…"
+  },
+  {
+   "role": "Nhãn badge / Thông số EN",
+   "font_original": "Montserrat Bold / Medium",
+   "font_kit": "Montserrat Medium",
+   "font_kit_file": "fonts/Montserrat-Medium.ttf; fonts/Montserrat-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 24,
+   "tracking": 60,
+   "leading": 1.15,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "LAYERING TIP · 9 COMBOS"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "c_converter_lockup",
+   "text": "Glossy Converter · MATTE + PLUMPER",
+   "desc": "Cụm tiêu đề giao thoa Serif xanh băng ('Glossy Converter') kết hợp phương trình 2 pill màu nhận diện: Berry #B83B63 ('MATTE TINT') + Periwinkle #8EA8E6 ('PLUMPER').",
+   "asset": "assets/c_glossy_converter__lettering__title_dark.webp",
+   "svg": "assets/c_glossy_converter__lettering__title_dark.svg",
+   "svg_source": "bcpp_spec_vector",
+   "svg_note": "SVG Periwinkle Serif + 2-Step Formula Pills",
+   "variants": [
+    "assets/c_glossy_converter__lettering__title_white.webp"
+   ],
+   "svg_variants": [
+    "assets/c_glossy_converter__lettering__title_white.svg"
+   ],
+   "font_original": "Editorial Serif + Dual-Line Formula Pills",
+   "recipe": "SFU Baskerville Book xanh băng #7892DC phía trên cặp pill #B83B63 + #8EA8E6.",
+   "ai_prompt": "K-beauty lip layering campaign title: graceful periwinkle blue editorial serif 'Glossy Converter' with italic kicker 'LAYERING TIP', above two rounded pills 'MATTE TINT' in berry magenta and 'PLUMPER' in icy periwinkle connected by a plus sign, transparent background.",
+   "when": "Combo 2+1 Matte + Plumper, video biến hình son lì thành môi bóng gương",
+   "dont": [
+    "KHÔNG chỉ dùng 1 tông màu khiến người xem không nhận ra đây là combo phối 2 dòng sản phẩm"
+   ],
+   "ink_tone": "color",
+   "light_stage_asset": "assets/c_glossy_converter__lettering__title_dark.webp",
+   "dark_stage_asset": "assets/c_glossy_converter__lettering__title_white.webp"
+  }
+ ],
+ "elements": [
+  {
+   "id": "cconv_equation",
+   "name": "Biểu Thức Phối Son: MATTE TINT + PLUMPER = ✦ Glass Lips",
+   "type": "badge",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/c_glossy_converter__element__formula_equation.webp",
+   "desc": "Thanh công thức 3 viên thuốc tương phản Berry (#B83B63) + Periwinkle (#7B95DC) = Glass Lips giúp truyền tải ngay khái niệm Glossy Converter.",
+   "spec": "Đặt dưới tiêu đề Serif hoặc ở giữa Story.",
+   "when": "Mọi bài hướng dẫn mix son lì + son bóng plumper",
+   "placement": "Ngay dưới tiêu đề chính",
+   "svg": "assets/c_glossy_converter__element__formula_equation.svg"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "c_glossy_converter_feed_4x5",
+   "name": "Bố cục Feed 4:5 (Hero Sản phẩm & Nhãn điểm nhấn)",
+   "format": "4x5",
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "baseline": 8,
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ],
+    "formula": "48 + 12×60 + 11×24 + 48 = 1080 px"
+   },
+   "ref": "templates/feed_4x5.webp",
+   "rules": [
+    "Kế thừa trực tiếp từ dòng gốc (llmt, lpg); giữ bảng màu chiến dịch #B83B63 / #F1F2FA",
+    "Đặt cụm tiêu đề chiến dịch + logo LIPHIP thoáng gọn, không che sản phẩm hay ảnh swatch"
+   ],
+   "zones": [
+    {
+     "name": "Nền Chuyển Sắc Chéo Hồng Matte → Xanh Băng Plumper",
+     "layer": 0,
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1350
+     ],
+     "grid_cols": "full",
+     "content": "Gradient 135deg #FCE8ED → #FFFFFF → #DCE7FB"
+    },
+    {
+     "name": "Tiêu Đề Serif & Công Thức MATTE TINT + PLUMPER",
+     "layer": 3,
+     "x": 0.074,
+     "y": 0.068,
+     "w": 0.852,
+     "h": 0.215,
+     "px": [
+      80,
+      92,
+      920,
+      290
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "c_glossy_converter__lettering__title_dark.webp"
+    },
+    {
+     "name": "Khung Đôi: Hướng Dẫn Layering × Concept Thỏi Đôi",
+     "layer": 2,
+     "x": 0.052,
+     "y": 0.293,
+     "w": 0.896,
+     "h": 0.541,
+     "px": [
+      56,
+      396,
+      968,
+      730
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "hq_layering_guide + concept_duo"
+    },
+    {
+     "name": "Thanh Công Thức Xanh Băng Đáy",
+     "layer": 4,
+     "x": 0.052,
+     "y": 0.898,
+     "w": 0.896,
+     "h": 0.071,
+     "px": [
+      56,
+      1212,
+      968,
+      96
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "MATTE TINT + LIP PLUMPING GLOSS · 9 công thức phủ bóng"
+    }
+   ]
+  },
+  {
+   "id": "c_glossy_converter_story_9x16",
+   "name": "Bố cục Story / Reels 9:16 (An toàn TikTok & IG)",
+   "format": "9x16",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "baseline": 8,
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ],
+    "formula": "120 + 6×108 + 5×24 + 192 = 1080 px"
+   },
+   "ref": "templates/story_9x16.webp",
+   "rules": [
+    "Giữ toàn bộ tiêu đề chiến dịch, logo và hình ảnh chủ lực trong hộp an toàn x 120–888, y 288–1248"
+   ],
+   "zones": [
+    {
+     "name": "Thẻ Tiêu Đề Trắng Glossy Converter",
+     "layer": 3,
+     "x": 0.089,
+     "y": 0.179,
+     "w": 0.822,
+     "h": 0.146,
+     "px": [
+      96,
+      344,
+      888,
+      280
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "MATTE TINT + PLUMPER"
+    },
+    {
+     "name": "2 Ảnh Xếp Tầng Layering Guide × Concept Đôi",
+     "layer": 2,
+     "x": 0.089,
+     "y": 0.336,
+     "w": 0.822,
+     "h": 0.432,
+     "px": [
+      96,
+      646,
+      888,
+      830
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "hq_layering_guide + concept_duo"
+    },
+    {
+     "name": "Thanh Đen Đáy 2 Steps",
+     "layer": 4,
+     "x": 0.089,
+     "y": 0.78,
+     "w": 0.822,
+     "h": 0.043,
+     "px": [
+      96,
+      1498,
+      888,
+      82
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "Biến hóa mọi sắc son lì thành môi bóng pha lê"
+    }
+   ]
+  }
+ ],
+ "graphic_system": {
+  "dna": "Dual-World Layering Split: kết nối trực tiếp DNA Matte Editorial (#B83B63) với Periwinkle-Ice Fairy Glass (#8EA8E6) qua phương trình 2 bước và cặp chai song song.",
+  "density": {
+   "9x16": "Tối đa 2–3 element; giữ sạch hộp an toàn x 120–888, y 424–1248.",
+   "4x5": "Ưu tiên hình ảnh bộ sản phẩm/swatch trực quan kết hợp 1 nhãn chiến dịch rõ nét."
+  },
+  "layer_rules": [
+   "L0/L1: Nền chiến dịch #F1F2FA hoặc ảnh không gian thật.",
+   "L2–L4: Giữ cấu trúc chữ & logo đồng bộ Brand Master LIPHIP."
+  ],
+  "surface_pairing": "Nền sáng #F1F2FA đi cùng chữ #231F20 & nhấn #B83B63; trên nền ảnh tối đảo logo sang #FFFFFF.",
+  "recommended_combos": [
+   "Feed 4:5: Visual chiến dịch Glossy Converter Layering Duo + nhãn LAYERING TIP · 9 COMBOS."
+  ],
+  "forbidden": [
+   "KHÔNG tách rời khỏi hệ nhận diện gốc của các dòng sản phẩm áp dụng."
+  ]
+ },
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "c_glossy_converter__lettering__title_dark.svg"
+   ],
+   "note": "Mẫu Feed 4:5 bám lưới 12 cột 8 px, sẵn sàng thay ảnh & mã màu"
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "c_glossy_converter__lettering__title_white.svg"
+   ],
+   "note": "Mẫu Story / Reels 9:16 bám hộp an toàn x 120–888, y 288–1248"
+  }
+ ],
+ "refs": [
+  {
+   "file": "refs/c_glossy_converter__ref__hq_layering_guide.webp",
+   "shows": "HQ Detail Plumping Gloss: Hướng dẫn LAYERING TIP phối từng mã Matte + Plumper"
+  },
+  {
+   "file": "refs/c_glossy_converter__ref__9combos_deck.webp",
+   "shows": "EN Brand Intro p10 — 9 công thức phối Matte Tint + Plumping Gloss"
+  },
+  {
+   "file": "refs/c_glossy_converter__ref__concept_duo.webp",
+   "shows": "Concept shot nhóm thỏi Matte & Plumper trong ánh sáng trong suốt"
+  },
+  {
+   "file": "refs/c_glossy_converter__ref__layering_chart.webp",
+   "shows": "Bảng phối lớp chi tiết từ Detail Page Plumping Gloss"
+  },
+  {
+   "file": "refs/c_glossy_converter__ref__model_plumper.webp",
+   "shows": "Chân dung mẫu LIPHIP cùng bộ đôi Matte & Plumper"
+  }
+ ],
+ "do": [
+  "Đọc trước LINE.md của các dòng gốc (llmt, lpg) rồi áp dụng lớp nhấn chiến dịch từ hồ sơ này",
+  "Giữ đồng bộ bảng màu chiến dịch #B83B63 / #F1F2FA và logo vector LIPHIP gốc"
+ ],
+ "dont": [
+  "KHÔNG dùng thông tin GWP, giá hoặc thời gian pop-up cũ cho bài evergreen hiện tại",
+  "KHÔNG trộn nhầm màu sắc hay sản phẩm ngoài danh sách áp dụng của chiến dịch"
+ ],
+ "imagery": {
+  "lighting": "Ánh sáng studio sạch sáng đồng nhất với các dòng sản phẩm gốc trong bộ sưu tập.",
+  "composition": "Tập trung bố cục nhóm sản phẩm / phối lớp rõ mạch câu chuyện chiến dịch."
+ },
+ "copy_voice": "Đồng bộ giọng văn trẻ trung, tự tin 'My Looks, My Rules' của LIPHIP, nhấn mạnh giá trị cốt lõi của chiến dịch Glossy Converter Layering Duo.",
+ "resolved_decisions": [
+  {
+   "topic": "Ngôn ngữ giao thoa 2 thế giới màu",
+   "decision": "Chiến dịch Glossy Converter là điểm DUY NHẤT được phép chuyển sắc chéo từ Hồng Matte (#FCE8ED/#B83B63) sang Xanh Băng Plumper (#DCE7FB/#7B95DC).",
+   "source": "EN Brand Intro p10 & LPG Detail KO Layering Section"
+  }
+ ],
+ "open": [],
+ "shades_note": "Nghi thức 2 bước phối son độc quyền của LIPHIP: Son Lì Longlasting Matte (#00–#10) + Lớp phủ Lip Plumping Gloss (Crystal Clear / Clear Pink) = Đôi môi thạch pha lê không lem trôi."
+}

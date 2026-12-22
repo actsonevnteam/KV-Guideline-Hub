@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 140" width="880" height="140">
+  <rect width="880" height="140" rx="16" fill="#161415"/>
+  <g font-family="'SVN-Gilroy',sans-serif">
+    <rect x="20" y="22" width="198" height="96" rx="10" fill="#221D1F" stroke="#B83B63" stroke-width="1.5"/>
+    <text x="119" y="66" text-anchor="middle" font-weight="800" font-size="28" fill="#F16A79">14+ Countries</text>
+    <text x="119" y="96" text-anchor="middle" font-family="'Be Vietnam Pro',sans-serif" font-size="14" fill="#D4C5CA">Normal EU · Global</text>
+
+    <rect x="234" y="22" width="198" height="96" rx="10" fill="#221D1F" stroke="#B83B63" stroke-width="1.5"/>
+    <text x="333" y="66" text-anchor="middle" font-weight="800" font-size="28" fill="#F16A79">#1 Coupang</text>
+    <text x="333" y="96" text-anchor="middle" font-family="'Be Vietnam Pro',sans-serif" font-size="14" fill="#D4C5CA">7.072+ Reviews</text>
+
+    <rect x="448" y="22" width="198" height="96" rx="10" fill="#221D1F" stroke="#B83B63" stroke-width="1.5"/>
+    <text x="547" y="66" text-anchor="middle" font-weight="800" font-size="28" fill="#F16A79">Qoo10 TOP 10</text>
+    <text x="547" y="96" text-anchor="middle" font-family="'Be Vietnam Pro',sans-serif" font-size="14" fill="#D4C5CA">Japan Mega Debut</text>
+
+    <rect x="662" y="22" width="198" height="96" rx="10" fill="#221D1F" stroke="#B83B63" stroke-width="1.5"/>
+    <text x="761" y="66" text-anchor="middle" font-weight="800" font-size="28" fill="#F16A79">300+ Stores</text>
+    <text x="761" y="96" text-anchor="middle" font-family="'Be Vietnam Pro',sans-serif" font-size="14" fill="#D4C5CA">MUSINSA · SammiShop</text>
+  </g>
+</svg>

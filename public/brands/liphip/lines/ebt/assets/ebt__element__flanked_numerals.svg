@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 160" width="740" height="160">
+  <g transform="translate(0,0)">
+    <line x1="40" y1="80" x2="112" y2="80" stroke="#5B4035" stroke-width="2"/>
+    <circle cx="150" cy="80" r="28" fill="#5B4035"/><text x="150" y="90" text-anchor="middle" font-family="'SVN-Gilroy',sans-serif" font-weight="700" font-size="28" fill="#FFF">1</text>
+    <line x1="188" y1="80" x2="260" y2="80" stroke="#5B4035" stroke-width="2"/>
+    <line x1="290" y1="80" x2="362" y2="80" stroke="#5B4035" stroke-width="2"/>
+    <circle cx="400" cy="80" r="28" fill="#5B4035"/><text x="400" y="90" text-anchor="middle" font-family="'SVN-Gilroy',sans-serif" font-weight="700" font-size="28" fill="#FFF">2</text>
+    <line x1="438" y1="80" x2="510" y2="80" stroke="#5B4035" stroke-width="2"/>
+    <line x1="540" y1="80" x2="612" y2="80" stroke="#5B4035" stroke-width="2"/>
+    <circle cx="650" cy="80" r="28" fill="#865445"/><text x="650" y="90" text-anchor="middle" font-family="'SVN-Gilroy',sans-serif" font-weight="700" font-size="28" fill="#FFF">✓</text>
+  </g>
+</svg>

@@ -35,7 +35,7 @@
   const liveMatches = $derived.by((): { brand: BrandSlug; res: SearchResult }[] => {
     const q = liveQ.trim();
     if (!q) return [];
-    return (['hince', 'bbia'] as BrandSlug[])
+    return (BRAND_LIST.map(b => b.slug) as BrandSlug[])
       .map(slug => ({ brand: slug, res: findUnit(q, allIndexes[slug], slug) }))
       .filter(x => x.res.match !== null);
   });
@@ -47,9 +47,10 @@
   const brandSwatches: Record<BrandSlug, string[]> = {
     hince: ['#A36D6A', '#CFC7C0', '#E3D3D2', '#5E4E4E', '#2B2121'],
     bbia: ['#E44B55', '#EAA09C', '#D6C9CA', '#524846', '#231815'],
+    liphip: ['#B83B63', '#F16A79', '#FCEEF2', '#E6DCC6', '#231F20'],
   };
 
-  const quickQueries = ['chill voyage R037', 'over glaze 14', 'downy cheek 01'];
+  const quickQueries = ['chill voyage R037', 'over glaze 14', 'glossy tint L24'];
 
   const copy = $derived(i18n.lang === 'en' ? {
     kicker: 'KV.ARCHIVE // DESIGN SYSTEM & AI SPEC CONSOLE',
@@ -58,7 +59,7 @@
     promptPh: 'line, collection, or shade code…',
     enter: 'enter studio',
     ai_kicker: 'AI AGENT PROTOCOL // STRICT PER-BRAND ISOLATION',
-    ai_desc: 'Agents resolve target brand via /brands.json or /llms.txt, then load ONLY that brand subtree (/brands/hince/ or /brands/bbia/) — zero cross-brand leakage.',
+    ai_desc: 'Agents resolve target brand via /brands.json or /llms.txt, then load ONLY that brand subtree (/brands/hince/, /brands/bbia/, or /brands/liphip/) — zero cross-brand leakage.',
   } : i18n.lang === 'ko' ? {
     kicker: 'KV.ARCHIVE // 멀티 브랜드 디자인 & AI 스펙 콘솔',
     title: '브랜드 KV & 디자인 콘솔',
@@ -74,7 +75,7 @@
     promptPh: 'tìm dòng SP, bộ sưu tập hoặc mã màu…',
     enter: 'mở sổ tay',
     ai_kicker: 'GIAO THỨC AI AGENT // CÔ LẬP NGỮ CẢNH THEO TỪNG BRAND',
-    ai_desc: 'AI Agent đọc /brands.json hoặc /llms.txt rồi đi thẳng vào cây dữ liệu riêng của từng thương hiệu (/brands/hince/ hoặc /brands/bbia/) — không bao giờ trộn nhầm màu, font hay đồ họa.',
+    ai_desc: 'AI Agent đọc /brands.json hoặc /llms.txt rồi đi thẳng vào cây dữ liệu riêng của từng thương hiệu (/brands/hince/, /brands/bbia/ hoặc /brands/liphip/) — không bao giờ trộn nhầm màu, font hay đồ họa.',
   });
 
   function dataUrl(slug: BrandSlug, rel: string): string {
@@ -192,15 +193,15 @@
           </div>
           <div class="hub-spec-cell">
             <div class="hub-spec-k">IG COVERS</div>
-            <div class="hub-spec-v">08 TYPES</div>
+            <div class="hub-spec-v">{String(BRAND_LIST.length * 4).padStart(2, '0')} TYPES</div>
           </div>
           <div class="hub-spec-cell">
             <div class="hub-spec-k">SNS GIVEAWAY</div>
-            <div class="hub-spec-v">08 POSTS</div>
+            <div class="hub-spec-v">{String(BRAND_LIST.length * 4).padStart(2, '0')} POSTS</div>
           </div>
           <div class="hub-spec-cell">
             <div class="hub-spec-k">SEARCH PARITY</div>
-            <div class="hub-spec-v">42 / 42</div>
+            <div class="hub-spec-v">66 / 66</div>
           </div>
           <div class="hub-spec-cell">
             <div class="hub-spec-k">LANGUAGES</div>
@@ -223,7 +224,7 @@
       {@const lineCnt = idx.units.filter(u => u.kind === 'line').length}
       {@const colCnt = idx.units.filter(u => u.kind === 'collection').length}
       {@const thumbs = brandSamples[b.slug] || []}
-      <article class="hub-brand-card" class:is-hince={b.slug === 'hince'} class:is-bbia={b.slug === 'bbia'}>
+      <article class="hub-brand-card" class:is-hince={b.slug === 'hince'} class:is-bbia={b.slug === 'bbia'} class:is-liphip={b.slug === 'liphip'}>
         <div class="hub-brand-top">
           <img src={dataUrl(b.slug, studio.theme === 'dark' ? b.logoWhiteSvg : b.logoSvg)} alt={b.name} />
           <span class="badge badge-accent">~/kv/{b.slug} [{lineCnt + colCnt + 1}]</span>

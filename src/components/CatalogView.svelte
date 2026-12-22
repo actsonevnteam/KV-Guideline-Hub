@@ -58,6 +58,10 @@
     <div class="bbia-tab">
       <img src={dataUrl(brand.logoWhiteSvg)} alt="BBIA" />
     </div>
+  {:else if brandSlug === 'liphip'}
+    <div class="liphip-tab">
+      <img src={dataUrl(brand.logoWhiteSvg)} alt="LIPHIP" />
+    </div>
   {/if}
 
   <div class="spec-rail">
@@ -82,7 +86,9 @@
     <h1 class="cover-title">
       {@html brandSlug === 'hince'
         ? i18n.t('cat_title_hince', { lines: lines.length, cols: cols.length })
-        : i18n.t('cat_title_bbia', { lines: lines.length, cols: cols.length })}
+        : brandSlug === 'liphip'
+          ? i18n.t('cat_title_liphip', { lines: lines.length, cols: cols.length })
+          : i18n.t('cat_title_bbia', { lines: lines.length, cols: cols.length })}
     </h1>
     <p class="cover-lead">{@html i18n.t('cat_lead', { brand: brand.name })}</p>
 

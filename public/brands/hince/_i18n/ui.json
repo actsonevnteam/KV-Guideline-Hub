@@ -1365,6 +1365,53 @@
       "vi": "Đã chép JSON kết quả truy vấn",
       "en": "Copied query result JSON",
       "ko": "검색 결과 JSON 복사 완료"
+    },
+    "subtitle_liphip": {
+      "vi": "MY LOOKS, MY RULES · Sổ tay nhận diện & KV",
+      "en": "MY LOOKS, MY RULES · Identity & KV Guidebook",
+      "ko": "MY LOOKS, MY RULES · 브랜드 & KV 가이드북"
+    },
+    "search_placeholder_liphip": {
+      "vi": "Tìm dòng, BST, mã màu… (vd: \"glossy L24\", \"matte L05\", \"blur powder\")",
+      "en": "Search line, collection, shade… (e.g. \"glossy L24\", \"matte L05\", \"blur powder\")",
+      "ko": "라인, 컬렉션, 컬러 코드 검색… (예: \"glossy L24\", \"누디키스\", \"블러 팩트\")"
+    },
+    "brand_title_liphip": {
+      "vi": "LIPHIP · Sổ tay nhận diện & KV Master",
+      "en": "LIPHIP · Brand Identity & KV Master",
+      "ko": "LIPHIP · 브랜드 아이덴티티 & KV 마스터"
+    },
+    "presets_liphip": {
+      "vi": [
+        "My Looks, My Rules · Bền màu chuẩn sắc Hàn Quốc",
+        "#L24 Instagram Goddess · Màng nước căng mọng 12H",
+        "LIPHIP Blur Powder Pact · Kiềm dầu mịn mờ"
+      ],
+      "en": [
+        "My Looks, My Rules · K-Beauty Color Identity",
+        "#L24 Instagram Goddess · 12H Melting Water-Gloss",
+        "LIPHIP Blur Powder Pact · Pore Cover & Oil Control"
+      ],
+      "ko": [
+        "My Looks, My Rules · 나만의 뷰티 컬러 립힙",
+        "#L24 인스타여신 · 12시간 지속 물막 글로시 틴트",
+        "립힙 블러 파우더 팩트 · 모공 커버 & 오일 컨트롤"
+      ]
+    },
+    "fmt_title_liphip": {
+      "vi": "LIPHIP · Design Grid 8 px & Khổ ảnh chuẩn",
+      "en": "LIPHIP · 8 px Design Grids & Platform Formats",
+      "ko": "LIPHIP · 8px 디자인 그리드 & 플랫폼 규격"
+    },
+    "cat_title_liphip": {
+      "vi": "Thư viện LIPHIP · {lines} dòng sản phẩm & {cols} bộ sưu tập",
+      "en": "LIPHIP Visual Catalog · {lines} lines & {cols} collections",
+      "ko": "LIPHIP 비주얼 카탈로그 · {lines}개 라인 & {cols}개 컬렉션"
+    },
+    "ai_title_liphip": {
+      "vi": "Giao thức AI Agent · LIPHIP Isolated Context",
+      "en": "AI Agent Protocol · LIPHIP Isolated Context",
+      "ko": "AI 에이전트 프로토콜 · LIPHIP 전용 격리 컨텍스트"
     }
   },
   "imagery_keys": {

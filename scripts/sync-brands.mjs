@@ -19,7 +19,7 @@ const BCPP_TASK = process.env.BCPP_KV_EXEC ||
 const KIT4 = path.join(BCPP_TASK, 'kit4');
 const I18N_PACKS = path.join(BCPP_TASK, 'i18n', 'packs');
 
-const GH_OWNER = process.env.KV_GH_OWNER || 'marketingactsonevn-dot';
+const GH_OWNER = process.env.KV_GH_OWNER || 'actsonevnteam';
 const HUB_REPO = process.env.KV_HUB_REPO || 'KV-Guideline-Hub';
 const RELEASE_TAG = process.env.KV_RELEASE_TAG || 'v4-20261202';
 const SITE_ORIGIN = (process.env.KV_SITE_URL || `https://${GH_OWNER}.github.io`).replace(/\/$/, '');
@@ -80,6 +80,21 @@ const BRAND_DEFS = [
       'SVN-Univers Regular.ttf', 'SVN-Univers Bold.ttf',
       'BeVietnamPro-Regular.ttf', 'BeVietnamPro-SemiBold.ttf', 'BeVietnamPro-Bold.ttf', 'BeVietnamPro-ExtraBold.ttf',
       'FC-DK-Cool-Crayon.otf',
+    ],
+  },
+  {
+    slug: 'liphip',
+    name: 'LIPHIP',
+    kitDir: 'LIPHIP_KV_GUIDELINE_v4',
+    i18nDir: 'LIPHIP',
+    zipName: 'LIPHIP-KV-Guideline-Kit-v4.zip',
+    tagline: 'My Looks, My Rules · LIP & HIP K-Beauty',
+    accent: '#B83B63',
+    uiFonts: [
+      'SFUBaskervilleBookRegular.TTF', 'SFUBaskervilleBookItalic.TTF', 'SFUBaskervilleBookMedium.TTF',
+      'DFVN SVN-Gilroy Medium.otf', 'DFVN SVN-Gilroy SemiBold.otf', 'DFVN SVN-Gilroy Bold.otf',
+      'BeVietnamPro-Regular.ttf', 'BeVietnamPro-SemiBold.ttf', 'BeVietnamPro-Bold.ttf',
+      'Montserrat-Regular.ttf', 'Montserrat-Medium.ttf',
     ],
   },
 ];
@@ -313,7 +328,7 @@ const rootLlms = [
   `> Machine Brand Registry: ${HUB_BASE}brands.json`,
   '',
   '## How AI Agents Should Use This Hub',
-  '1. Identify the target brand from the user request (e.g., `hince` or `BBIA`).',
+  '1. Identify the target brand from the user request (e.g., `hince`, `BBIA`, or `LIPHIP`).',
   '2. Load ONLY that brand\'s isolated `llms.txt` or `agents.json` — never mix rules, hex palettes, fonts, or campaign assets across brands.',
   '3. Every dossier page (`/<brand>/<unit_id>/`) is pre-rendered static HTML with embedded JSON-LD and `<script type="application/json" id="unit-data-json">`.',
   '',

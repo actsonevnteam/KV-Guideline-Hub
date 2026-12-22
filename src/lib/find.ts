@@ -3,7 +3,7 @@
  */
 import type { BrandIndex, BrandSlug, IndexUnit, SearchResult } from './types';
 
-const STOP = new Set(['hince', 'bbia', 'edition', 'collection', 'series', 'line', 'ban', 'phien', 'mau', 'son']);
+const STOP = new Set(['hince', 'bbia', 'liphip', 'edition', 'collection', 'series', 'line', 'ban', 'phien', 'mau', 'son']);
 const SPLIT_RE = /[\s,;/+'’()\-]+/;
 const QSPLIT_RE = /[\s,;/+'’]+/;
 

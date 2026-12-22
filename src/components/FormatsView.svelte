@@ -25,15 +25,17 @@
   const usc = $derived(fmt.universal_short_cover);
   const gaw = $derived(fmt.giveaway_formats);
 
+  const brandRuleKey = $derived(brandSlug === 'hince' ? 'hince' : brandSlug === 'liphip' ? 'LIPHIP' : 'BBIA');
+
   const brandCoverRule = $derived.by(() => {
     if (!usc?.brand_rules) return '';
-    return brandSlug === 'hince' ? (usc.brand_rules.hince || '') : (usc.brand_rules.BBIA || '');
+    return usc.brand_rules[brandRuleKey] || '';
   });
 
   const brandArchetypes = $derived.by(() => {
     const map = usc?.archetypes;
     if (!map) return [];
-    return (brandSlug === 'hince' ? map.hince : map.BBIA) || [];
+    return map[brandRuleKey] || [];
   });
 
   function archetypeMeta(id: string) {
@@ -106,6 +108,10 @@
     <div class="bbia-tab">
       <img src={dataUrl(brand.logoWhiteSvg)} alt="BBIA" />
     </div>
+  {:else if brandSlug === 'liphip'}
+    <div class="liphip-tab">
+      <img src={dataUrl(brand.logoWhiteSvg)} alt="LIPHIP" />
+    </div>
   {/if}
 
   <div class="spec-rail">
@@ -131,7 +137,11 @@
 
     <div class="kicker">00 // {i18n.t('fmt_kicker')}</div>
     <h1 class="cover-title">
-      {@html brandSlug === 'hince' ? i18n.t('fmt_title_hince') : i18n.t('fmt_title_bbia')}
+      {@html brandSlug === 'hince'
+        ? i18n.t('fmt_title_hince')
+        : brandSlug === 'liphip'
+          ? i18n.t('fmt_title_liphip')
+          : i18n.t('fmt_title_bbia')}
     </h1>
     <p class="cover-lead">{@html i18n.t('fmt_lead', { brand: brand.name })}</p>
 

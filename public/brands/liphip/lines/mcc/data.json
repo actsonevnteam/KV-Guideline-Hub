@@ -1,0 +1,1113 @@
+{
+ "schema": "kv-v2",
+ "brand": "LIPHIP",
+ "kind": "line",
+ "id": "mcc",
+ "name": "LIPHIP Magic Cover Concealer",
+ "product_type": "bảng che khuyết điểm 3 màu (3-color concealer palette)",
+ "catalog": "LIPHIP/mcc",
+ "use_when": "Thiết kế ảnh/video cho LIPHIP Magic Cover Concealer (3 bảng 3 ô màu hình tròn: 01 Basic Corrector, 02 Beige Contour, 03 Multi Effect — triệt sắc đỏ/thâm, che phủ mụn & tạo khối 3in1).",
+ "aliases": [
+  "Magic Cover Concealer",
+  "Concealer Palette",
+  "3-Color Concealer",
+  "che khuyết điểm 3 ô LIPHIP",
+  "bảng triệt sắc LIPHIP",
+  "매직 커버 컨실러",
+  "3색 컨실러",
+  "컨실러 팔레트",
+  "MCC",
+  "01 Basic Collector",
+  "02 Beige Contour",
+  "03 Multi Effect",
+  "베이직 컬렉터",
+  "베이지 컨투어",
+  "멀티 이펙트",
+  "01 Basic Corrector",
+  "Basic Corrector"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Basic Corrector",
+   "hex": "#E6C5AE",
+   "tone": "Neutral",
+   "finish": "Soft Cream Matte",
+   "vn_chart": "Bảng triệt sắc quốc dân xử lý đồng thời thâm mụn, ửng đỏ cánh mũi & quầng thâm mắt.",
+   "hex_from": "LIPHIP Magic Cover Concealer Detail KO & Texture Swatch 01",
+   "pans": [
+    {
+     "num": "①",
+     "name": "Light Beige",
+     "hex": "#E6C5AE",
+     "use": "Che đốm thâm, vết mụn & vùng da tối"
+    },
+    {
+     "num": "②",
+     "name": "Light Green",
+     "hex": "#A3BE98",
+     "use": "Triệt sắc ửng đỏ cánh mũi & mụn viêm"
+    },
+    {
+     "num": "③",
+     "name": "Light Peach",
+     "hex": "#E7A384",
+     "use": "Trung hòa quầng thâm mắt xanh tím"
+    }
+   ]
+  },
+  {
+   "code": "02",
+   "name": "Beige Contour",
+   "hex": "#D9B293",
+   "tone": "Warm",
+   "finish": "Soft Cream Matte",
+   "vn_chart": "Bộ 3 sắc be-nâu chuyên che phủ tự nhiên, nâng sáng gò má & tạo khối gọn sống mũi.",
+   "hex_from": "LIPHIP Magic Cover Concealer Detail KO & Texture Swatch 02",
+   "pans": [
+    {
+     "num": "①",
+     "name": "Upright Beige",
+     "hex": "#F0DAC7",
+     "use": "Bắt sáng vùng hốc mắt, khóe mũi & cằm"
+    },
+    {
+     "num": "②",
+     "name": "Neutral Beige",
+     "hex": "#D9B293",
+     "use": "Che khuyết điểm diện rộng tệp màu da"
+    },
+    {
+     "num": "③",
+     "name": "Deep Brown",
+     "hex": "#9D745A",
+     "use": "Tạo khối sống mũi, hốc má & viền hàm"
+    }
+   ]
+  },
+  {
+   "code": "03",
+   "name": "Multi Effect",
+   "hex": "#C4ABD9",
+   "tone": "Cool",
+   "finish": "Radiant Corrector",
+   "vn_chart": "Bộ 3 sắc hiệu chỉnh ánh sáng: khử vàng xỉn, bắt sáng 3D trong trẻo & má hồng đào nhẹ.",
+   "hex_from": "LIPHIP Magic Cover Concealer Detail KO & Texture Swatch 03",
+   "pans": [
+    {
+     "num": "①",
+     "name": "Lavender Bright",
+     "hex": "#C4ABD9",
+     "use": "Khử sắc vàng xỉn vùng chữ T & trán"
+    },
+    {
+     "num": "②",
+     "name": "Pure White",
+     "hex": "#F4F1EE",
+     "use": "Bắt sáng sống mũi, gò má & nhân trung"
+    },
+    {
+     "num": "③",
+     "name": "Coral Pink",
+     "hex": "#EEAEBA",
+     "use": "Che quầng thâm nhạt & má hồng trong"
+    }
+   ]
+  }
+ ],
+ "story": "Bảng che khuyết điểm đa năng 3 ô màu hình tròn viền đen nắp trong suốt in chữ cọ LIPHIP cực kỳ nổi bật. Mỗi hộp (52×21×67 mm) giải quyết trọn gói từng nhu cầu làn da: 01 Basic Corrector triệt sắc ửng đỏ & quầng thâm, 02 Beige Contour che phủ & tạo khối tự nhiên, 03 Multi Effect nâng sáng vùng xỉn màu & bắt sáng.",
+ "mood_keywords": [
+  "Studio cát ấm #E6D3C7",
+  "Xám đá dịu #E4E5DF",
+  "Bảng 3 ngăn hình tròn đen",
+  "Sơ đồ triệt sắc khuôn mặt ①②③",
+  "Tương phản BEFORE | AFTER",
+  "3in1 All in One tối giản"
+ ],
+ "signature": [
+  "Thế giới trung tính tinh tế theo sắc da: Nền chuyển sắc Cát Ấm #E6D3C7 (Hero chân dung) kết hợp nền Xám Đá Dịu #E4E5DF (khu vực 3in1 All in One & thẻ gợi ý trắng)",
+  "Tiêu đề Hero siêu tối giản chuẩn studio cao cấp: Logo cọ LIPHIP đen + 2 dòng IN HOA đen 'MAGIC COVER / CONCEALER' + phụ đề cam đào '3in1 All in One' (#DFAA8B)",
+  "Sơ đồ ánh xạ 3 vùng khuôn mặt với chấm tròn đánh số ① ② ③ đặt song song với 3 vệt kem màu thật cho cả 3 bảng: 01 Basic Corrector (Be/Xanh/Đào), 02 Beige Contour, 03 Multi Effect (Tím/Trắng/Hồng)",
+  "Thẻ gợi ý viên thuốc trắng bo tròn (Rounded White Recommendation Pills) trên nền xám đá #E4E5DF",
+  "Thanh chia đôi tương phản cao BEFORE (xám nhạt #F2F2EE) | AFTER (đen tuyền #231F20)"
+ ],
+ "sources": [
+  {
+   "file": "LIPHIP_BRAND_KIT/LIPHIP Magic Cover Concealer/",
+   "what": "Kho asset HQ chính thức (Concept Shot, Description, Nukki, SKU, Swatch)"
+  },
+  {
+   "file": "LIPHIP_BRAND_KIT/02_Brand_Introduction_&_Guideline/liphip_brand-intro-global-ko-261218-v8_01.pdf",
+   "what": "Thông số SKU, mã JAN, doanh số & vị thế phân phối toàn cầu"
+  },
+  {
+   "file": "LIPHIP_BRAND_KIT/05_Print_Collateral/liphip_print-showcard-260929_01.pdf",
+   "what": "Mã màu định danh dòng & 3 điểm nhấn Showcard chính thức"
+  },
+  {
+   "file": "OFFICIAL_WEB/liphip.co.kr · liphip.jp · liphip.vn",
+   "what": "Đối chiếu bảng màu & tên gọi chính thức đa quốc gia"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#E6D3C7",
+   "from": "MCC Detail KO Hero Backdrop (y=0–1600)",
+   "use": "Nền cát ấm studio cho phần Hero chân dung mẫu & viền hộp đen"
+  },
+  {
+   "role": "nền",
+   "hex": "#F3E6DD",
+   "from": "MCC Detail KO Hero Gradient Bottom",
+   "use": "Cát phấn sáng chuyển mượt xuống khung sản phẩm"
+  },
+  {
+   "role": "nền",
+   "hex": "#E4E5DF",
+   "from": "MCC Detail KO 3in1 Stone Gray Section",
+   "use": "Nền xám đá trung tính bắt buộc cho sơ đồ kỹ thuật & thẻ gợi ý trắng"
+  },
+  {
+   "role": "bề mặt",
+   "hex": "#FAF6F3",
+   "from": "MCC Face Mapping Card Surface",
+   "use": "Nền thẻ sơ đồ mặt ①②③ sạch ấm giúp màu kem nổi bật"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#DFAA8B",
+   "from": "MCC '3in1 All in One' & POINT 01/02",
+   "use": "Cam đào đất ấm cho phụ đề 3in1, eyebrow POINT và nhấn mục"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#AD7C6B",
+   "from": "Showcard Official Line Color (p08)",
+   "use": "Nâu đào chuẩn Showcard LIPHIP định danh riêng dòng Concealer"
+  },
+  {
+   "role": "chữ",
+   "hex": "#1F1F1F",
+   "from": "MAGIC COVER CONCEALER Hero Title & Compact Rim",
+   "use": "Đen than sắc nét cho tiêu đề chính, viền hộp tròn & thanh AFTER"
+  },
+  {
+   "role": "chữ",
+   "hex": "#4E433D",
+   "from": "MCC Detail Body & Pan Explanation",
+   "use": "Nâu xám đậm dễ đọc cho hướng dẫn sử dụng từng ngăn ①②③"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#FFFFFF",
+   "from": "MCC Rounded Recommendation Pills",
+   "use": "Viên thuốc trắng bo tròn đặt nổi trên nền xám đá #E4E5DF"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#F2F2EE",
+   "from": "MCC BEFORE Split Bar Left",
+   "use": "Nền xám ngà nhạt cho nửa BEFORE trong thanh so sánh"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#A3BE98",
+   "from": "01 Basic Corrector — Pan ② Light Green",
+   "use": "Xanh bạc hà pastel triệt sắc đỏ cánh mũi & mụn viêm"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#E7A384",
+   "from": "01 Basic Corrector — Pan ③ Light Peach",
+   "use": "Đào trung hòa quầng thâm mắt xanh tím"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#9D745A",
+   "from": "02 Beige Contour — Pan ③ Deep Brown",
+   "use": "Nâu đất tự nhiên tạo khối sống mũi & xương hàm"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#C4ABD9",
+   "from": "03 Multi Effect — Pan ① Lavender Bright",
+   "use": "Tím oải hương sáng khử sắc da vàng xỉn"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Warm Sand Studio Hero",
+   "angle": 180,
+   "stops": [
+    [
+     "#E6D3C7",
+     0
+    ],
+    [
+     "#F3E6DD",
+     100
+    ]
+   ],
+   "from": "MCC Detail KO Hero Backdrop"
+  },
+  {
+   "name": "Stone Neutral Split",
+   "angle": 180,
+   "stops": [
+    [
+     "#E6D3C7",
+     0
+    ],
+    [
+     "#E6D3C7",
+     52
+    ],
+    [
+     "#E4E5DF",
+     52
+    ],
+    [
+     "#E4E5DF",
+     100
+    ]
+   ],
+   "from": "MCC 2-Zone Editorial Feed & Story Stage"
+  },
+  {
+   "name": "Apricot Corrector Sheen",
+   "angle": 135,
+   "stops": [
+    [
+     "#F0DAC7",
+     0
+    ],
+    [
+     "#DFAA8B",
+     55
+    ],
+    [
+     "#AD7C6B",
+     100
+    ]
+   ],
+   "from": "MCC Showcard & Badge Highlight"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề Hero Studio (MAGIC COVER CONCEALER)",
+   "font_original": "GmarketSansBold / Paperlogy-7Bold CAPS",
+   "font_kit": "SVN-Gilroy Bold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 68,
+   "tracking": 12,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#1F1F1F",
+   "effects": "canh trái hoặc giữa gọn gàng ngay dưới logo cọ LIPHIP đen",
+   "sample": "MAGIC COVER CONCEALER",
+   "from": "MCC Detail KO Hero (top block)"
+  },
+  {
+   "role": "Phụ đề chiến dịch (3in1 All in One)",
+   "font_original": "Pretendard Bold / Paperlogy-7Bold",
+   "font_kit": "SVN-Gilroy Bold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 38,
+   "tracking": -10,
+   "leading": 1.12,
+   "case": "title",
+   "color": "#DFAA8B",
+   "effects": "đặt trực tiếp dưới tiêu đề đen hoặc trên nền xám đá #E4E5DF",
+   "sample": "3in1 All in One · Color Correcting",
+   "from": "MCC Detail KO 3in1 Section"
+  },
+  {
+   "role": "Eyebrow & Số POINT (POINT 01 / 02 / 03)",
+   "font_original": "Montserrat SemiBold / Medium CAPS",
+   "font_kit": "Montserrat Medium",
+   "font_kit_file": "fonts/Montserrat-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": 140,
+   "leading": 1.1,
+   "case": "upper",
+   "color": "#AD7C6B",
+   "effects": "letter-spacing rộng 0.14em tạo nhịp studio kỹ thuật",
+   "sample": "POINT 01 · FACE MAPPING SYSTEM",
+   "from": "MCC Detail KO Section Dividers"
+  },
+  {
+   "role": "Tên bảng & Nhãn ngăn ①②③",
+   "font_original": "Pretendard Bold / SemiBold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf; fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 26,
+   "tracking": -15,
+   "leading": 1.28,
+   "case": "sentence",
+   "color": "#1F1F1F",
+   "effects": "đi kèm chấm tròn đúng HEX từng ngăn kem",
+   "sample": "① Light Beige · ② Light Green · ③ Light Peach",
+   "from": "MCC Detail KO 3-Pan Guide"
+  },
+  {
+   "role": "Thẻ gợi ý viên thuốc & Nội dung hướng dẫn",
+   "font_original": "Pretendard Regular / Medium",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf; fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": -5,
+   "leading": 1.48,
+   "case": "sentence",
+   "color": "#4E433D",
+   "effects": "đặt trong pill trắng #FFFFFF bo 999px trên nền xám đá #E4E5DF",
+   "sample": "Dùng đầu ngón tay chấm nhẹ ô xanh mint lên cánh mũi ửng đỏ rồi dặm tệp.",
+   "from": "MCC Detail KO Recommend Pills & How-To"
+  },
+  {
+   "role": "Thanh so sánh BEFORE | AFTER & Spec",
+   "font_original": "SVN-Gilroy Bold / Roboto BoldCondensed",
+   "font_kit": "Roboto Condensed Bold",
+   "font_kit_file": "fonts/Roboto-BoldCondensed.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 20,
+   "tracking": 80,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#231F20",
+   "effects": "chia đôi tương phản #F2F2EE (BEFORE) | #231F20 (AFTER)",
+   "sample": "BEFORE · THÂM & MẨN ĐỎ  |  AFTER · MỊN TỆP KHÔNG CỘM",
+   "from": "MCC Detail KO Before/After Bar"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "mcc_3pan_studio",
+   "text": "MAGIC COVER CONCEALER",
+   "desc": "Tiêu đề studio Hàn Quốc tối giản sắc nét: kicker nhỏ '3IN1 COLOR CORRECTING' màu cát đào phía trên khối chữ IN HOA căn giữa 'MAGIC COVER / CONCEALER' sạch tuyệt đối (tách riêng sơ đồ 3 ngăn sang Ch.04).",
+   "asset": "assets/mcc__lettering__title_dark.webp",
+   "svg": "assets/mcc__lettering__title_dark.svg",
+   "svg_source": "bcpp_spec_vector",
+   "svg_note": "SVG Clean Studio Header + 3-Pan Color Correcting Compact",
+   "variants": [
+    "assets/mcc__lettering__title_white.webp"
+   ],
+   "svg_variants": [
+    "assets/mcc__lettering__title_white.svg"
+   ],
+   "font_original": "Clean Geometric Sans + 3-Pan Diagram (MCC Detail HQ)",
+   "recipe": "SVN-Gilroy Bold đen cho MAGIC COVER CONCEALER, cam đào #DFAA8B cho 3in1 All in One, đặt cạnh hộp tròn 3 ngăn chia góc 120°.",
+   "ai_prompt": "Minimalist warm sand cosmetics typography: crisp bold uppercase 'MAGIC COVER CONCEALER' in charcoal black above warm apricot '3in1 All in One', paired with a clean circular 3-pan color correcting compact icon (beige, mint green, peach), transparent background.",
+   "when": "Hero Feed, Story phân vùng che khuyết điểm, bảng 3 palette 01/02/03",
+   "dont": [
+    "KHÔNG thêm hoa văn cầu kỳ làm rối sơ đồ triệt sắc 3 ngăn"
+   ],
+   "ink_tone": "dark",
+   "light_stage_asset": "assets/mcc__lettering__title_dark.webp",
+   "dark_stage_asset": "assets/mcc__lettering__title_white.webp",
+   "source_font": "Minimalist Architectural Geometric Sans (MCC Detail HQ)"
+  },
+  {
+   "id": "mcc_3in1_badge",
+   "text": "3in1 All in One · Multi Concealer Palette",
+   "desc": "Tiêu đề phụ tinh gọn màu cát đào '3in1 All in One' kết hợp đường kẻ mảnh và phụ đề 'MULTI CONCEALER PALETTE' sạch hiện đại chuẩn HQ Hàn Quốc.",
+   "asset": "assets/mcc__lettering__3in1_badge.webp",
+   "svg": "assets/mcc__lettering__3in1_badge.svg",
+   "svg_source": "bcpp_spec_vector",
+   "svg_note": "SVG Lockup 3in1 All in One + 3 Compact Color Wheels",
+   "variants": [],
+   "svg_variants": [],
+   "font_original": "Geometric Display + Color Wheel Diagram",
+   "recipe": "Dùng cho slide giữa Carousel, đầu mục bảng 3 ngăn 1:1 hoặc section kỹ thuật Detail Page.",
+   "ai_prompt": "Clean K-beauty cosmetics graphic lockup reading '3in1 All in One' in warm apricot #DFAA8B with a black pill '3-PAN SYSTEM' and three minimalist circular 3-section color correcting compact icons beside it, sand cream card background.",
+   "when": "Carousel giới thiệu 3 bảng 01/02/03, ảnh 1:1 TMĐT, section kỹ thuật",
+   "dont": [
+    "KHÔNG đổi màu 3 bánh xe nhỏ sang màu giả ngoài 9 ô kem chuẩn"
+   ],
+   "ink_tone": "dark",
+   "light_stage_asset": "assets/mcc__lettering__3in1_badge.webp",
+   "dark_stage_asset": "assets/mcc__lettering__3in1_badge_white.webp",
+   "source_font": "Warm Sand Minimalist Display (MCC Detail HQ)"
+  }
+ ],
+ "elements": [
+  {
+   "id": "mcc_face_map_diagram",
+   "name": "Sơ Đồ Khuôn Mặt Triệt Sắc ① ② ③ (Face Mapping)",
+   "type": "chart",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/mcc__element__face_map_diagram.webp",
+   "desc": "Minh họa đường nét khuôn mặt tối giản gắn chấm màu ① Light Beige (đốm thâm), ② Light Green (cánh mũi đỏ), ③ Light Peach (quầng thâm mắt) kèm bảng chú thích HEX.",
+   "spec": "Đặt trên nền xám đá #E4E5DF hoặc cát phấn #FAF6F3 ở lớp L3.",
+   "when": "Feed giáo dục cách triệt sắc, Story hướng dẫn, Carousel chi tiết bảng 01",
+   "placement": "Nửa dưới Feed 4:5 hoặc slide 2 Carousel",
+   "svg": "assets/mcc__element__face_map_diagram.svg"
+  },
+  {
+   "id": "mcc_3palettes_wheel",
+   "name": "Bánh Xe 9 Ô Màu Của Cả 3 Bảng (01 · 02 · 03)",
+   "type": "chart",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/mcc__element__3palettes_wheel.webp",
+   "desc": "Hệ 3 hộp tròn chia góc 120° hiển thị chuẩn xác cả 9 ô kem + mã HEX từng ngăn cho 01 Basic Corrector, 02 Beige Contour và 03 Multi Effect.",
+   "spec": "Dùng nguyên khối ngang 3 cột trên nền xám đá #E4E5DF.",
+   "when": "Bảng chọn màu nhanh, ảnh 1:1 chọn phân loại Shopee/TikTok Shop",
+   "placement": "Chân trang ảnh chọn màu hoặc Carousel so sánh 3 bảng",
+   "svg": "assets/mcc__element__3palettes_wheel.svg"
+  },
+  {
+   "id": "mcc_before_after_bar",
+   "name": "Thanh So Sánh BEFORE | AFTER Tương Phản Cao",
+   "type": "divider",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/mcc__element__before_after_bar.webp",
+   "desc": "Thanh chia đôi đặc trưng của MCC: trái xám ngà #F2F2EE (BEFORE) · phải đen tuyền #231F20 (AFTER).",
+   "spec": "Đặt sát mép dưới ảnh so sánh nửa mặt hoặc chân sơ đồ triệt sắc.",
+   "when": "Mọi ảnh demo độ che phủ Before/After",
+   "placement": "Đáy khối ảnh so sánh",
+   "svg": "assets/mcc__element__before_after_bar.svg"
+  },
+  {
+   "id": "mcc_recommend_pills",
+   "name": "Bộ Thẻ Viên Thuốc Gợi Ý Chọn Bảng (01 / 02 / 03)",
+   "type": "badge",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/mcc__element__recommend_pills.webp",
+   "desc": "3 thẻ pill trắng bo tròn tuyệt đối trên nền xám đá, chấm màu đại diện ở đầu dòng chỉ rõ nhu cầu da tương ứng từng bảng.",
+   "spec": "Dùng trên nền #E4E5DF, giữ khoảng thở 16px giữa các pill.",
+   "when": "Carousel tư vấn chọn màu, Story Q&A",
+   "placement": "Giữa hoặc nửa dưới Story 9:16",
+   "svg": "assets/mcc__element__recommend_pills.svg"
+  },
+  {
+   "id": "mcc_prod_01",
+   "name": "Hộp Mở + Vệt Kem 01 Basic Corrector (RGBA)",
+   "type": "product",
+   "origin": "hq_psd",
+   "asset": "assets/mcc__product__01_basic.webp",
+   "desc": "Ảnh tách nền hộp tròn 01 Basic Corrector mở nắp cùng 3 vệt kem Be · Xanh Mint · Đào phía sau.",
+   "spec": "Nền trong suốt RGBA, giữ trọn 3 vệt kem thật phía sau nắp.",
+   "when": "Card 1:1 phân loại 01, Carousel chi tiết bảng 01",
+   "placement": "Trung tâm thẻ bảng 01 (L2)"
+  },
+  {
+   "id": "mcc_prod_02",
+   "name": "Hộp Mở + Vệt Kem 02 Beige Contour (RGBA)",
+   "type": "product",
+   "origin": "hq_psd",
+   "asset": "assets/mcc__product__02_contour.webp",
+   "desc": "Ảnh tách nền hộp tròn 02 Beige Contour mở nắp cùng 3 vệt kem sáng · trung tính · tạo khối nâu.",
+   "spec": "Nền trong suốt RGBA, độ sắc nét cao.",
+   "when": "Card 1:1 phân loại 02, hướng dẫn tạo khối",
+   "placement": "Trung tâm thẻ bảng 02 (L2)"
+  },
+  {
+   "id": "mcc_prod_03",
+   "name": "Hộp Mở + Vệt Kem 03 Multi Effect (RGBA)",
+   "type": "product",
+   "origin": "hq_psd",
+   "asset": "assets/mcc__product__03_multi.webp",
+   "desc": "Ảnh tách nền hộp tròn 03 Multi Effect mở nắp cùng 3 vệt kem Tím Lavender · Trắng bắt sáng · Hồng đào.",
+   "spec": "Nền trong suốt RGBA, độ sắc nét cao.",
+   "when": "Card 1:1 phân loại 03, hướng dẫn bắt sáng 3D",
+   "placement": "Trung tâm thẻ bảng 03 (L2)"
+  },
+  {
+   "id": "mcc_3pan_guide",
+   "name": "Sơ Đồ Triệt Sắc 3 Ngăn ① ② ③",
+   "type": "chart",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/mcc__element__3pan_face_guide.webp",
+   "svg": "assets/mcc__element__3pan_face_guide.svg",
+   "desc": "Thẻ giải thích trực quan 3 ô màu trong 1 hộp tròn: ① Light Beige (đốm thâm) · ② Light Green (mẩn đỏ cánh mũi) · ③ Light Peach (quầng thâm mắt).",
+   "spec": "Đặt cạnh ảnh cận nửa khuôn mặt có chấm số ①②③ hoặc cạnh ảnh 3 hộp mở nắp.",
+   "when": "Mọi bài giáo dục cách triệt sắc bằng bảng 3 ô",
+   "placement": "Bên phải ảnh 3 hộp hoặc nửa dưới Story"
+  },
+  {
+   "id": "mcc_product_hero",
+   "name": "Nukki sản phẩm chính — Magic Cover Concealer",
+   "type": "product",
+   "origin": "hq_psd",
+   "asset": "assets/mcc__product__hero.webp",
+   "desc": "Ảnh tách nền trong suốt (Nukki RGBA) của LIPHIP Magic Cover Concealer.",
+   "spec": "Nền trong suốt hoàn toàn, canh trục thẳng, sẵn sàng đặt lên lớp L2.",
+   "when": "Ảnh chính sàn TMĐT, Feed 4:5, Story 9:16 và bảng so sánh dòng",
+   "placement": "Trung tâm hoặc lệch trục 1/3 ở lớp L2"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "mcc_feed_4x5",
+   "name": "Bố cục Feed 4:5 — Cát Ấm & Xám Đá 3-Pan Color Correcting",
+   "format": "4x5",
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "baseline": 8,
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ],
+    "formula": "48 + 12×60 + 11×24 + 48 = 1080 px"
+   },
+   "ref": "templates/feed_4x5.webp",
+   "rules": [
+    "L0/L1: Chia tách rành mạch nền cát ấm #E6D3C7 và nền xám đá #E4E5DF — giữ độ trung tính để màu triệt sắc (xanh, tím, đào, be) hiện chính xác tuyệt đối.",
+    "L2: Hộp tròn nắp trong viền đen mở nắp khoe 3 ngăn hình quạt 120° + ảnh cận nửa mặt.",
+    "L3/L4: Chấm số ①②③, thẻ gợi ý viên thuốc trắng và thanh BEFORE | AFTER."
+   ],
+   "zones": [
+    {
+     "name": "Nền Cát Ấm Hero (Trên)",
+     "layer": 0,
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.495,
+     "px": [
+      0,
+      0,
+      1080,
+      668
+     ],
+     "grid_cols": "full",
+     "content": "Gradient #E6D3C7 → #F3E6DD"
+    },
+    {
+     "name": "Nền Xám Đá Kỹ Thuật (Dưới)",
+     "layer": 0,
+     "x": 0.0,
+     "y": 0.495,
+     "w": 1.0,
+     "h": 0.505,
+     "px": [
+      0,
+      668,
+      1080,
+      682
+     ],
+     "grid_cols": "full",
+     "content": "Màu #E4E5DF chuẩn trung tính"
+    },
+    {
+     "name": "Logo & Tiêu đề MAGIC COVER + 3in1",
+     "layer": 3,
+     "x": 0.048,
+     "y": 0.033,
+     "w": 0.467,
+     "h": 0.252,
+     "px": [
+      52,
+      44,
+      504,
+      340
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "Logo LIPHIP đen + SVN-Gilroy Bold CAPS + phụ đề #DFAA8B"
+    },
+    {
+     "name": "3 Pill Gợi Ý Bảng 01 / 02 / 03",
+     "layer": 3,
+     "x": 0.048,
+     "y": 0.311,
+     "w": 0.444,
+     "h": 0.145,
+     "px": [
+      52,
+      420,
+      480,
+      196
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "3 thẻ viên thuốc trắng gắn chấm màu đại diện"
+    },
+    {
+     "name": "Ảnh Model Sạch Cầm Hộp Tròn",
+     "layer": 2,
+     "x": 0.541,
+     "y": 0.033,
+     "w": 0.411,
+     "h": 0.43,
+     "px": [
+      584,
+      44,
+      444,
+      580
+     ],
+     "grid_cols": "cột 7–12",
+     "content": "mcc__ref__clean_model_eye.webp (không chữ gốc)"
+    },
+    {
+     "name": "Ảnh Studio 3 Hộp Mở Nắp",
+     "layer": 2,
+     "x": 0.048,
+     "y": 0.566,
+     "w": 0.363,
+     "h": 0.338,
+     "px": [
+      52,
+      764,
+      392,
+      456
+     ],
+     "grid_cols": "cột 1–5",
+     "content": "mcc__ref__clean_studio_trio_warm.webp"
+    },
+    {
+     "name": "Sơ Đồ Khuôn Mặt Triệt Sắc ①②③",
+     "layer": 3,
+     "x": 0.431,
+     "y": 0.566,
+     "w": 0.52,
+     "h": 0.338,
+     "px": [
+      466,
+      764,
+      562,
+      456
+     ],
+     "grid_cols": "cột 6–12",
+     "content": "mcc__element__face_map_diagram.webp (SVG)"
+    },
+    {
+     "name": "Thanh Tương Phản BEFORE | AFTER",
+     "layer": 4,
+     "x": 0.048,
+     "y": 0.921,
+     "w": 0.904,
+     "h": 0.05,
+     "px": [
+      52,
+      1244,
+      976,
+      68
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "#F2F2EE (BEFORE) | #231F20 (AFTER)"
+    }
+   ]
+  },
+  {
+   "id": "mcc_story_9x16",
+   "name": "Bố cục Story 9:16 — 3in1 All in One & Sơ Đồ Mặt ①②③",
+   "format": "9x16",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "baseline": 8,
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ],
+    "formula": "120 + 6×108 + 5×24 + 192 = 1080 px"
+   },
+   "ref": "templates/story_9x16.webp",
+   "rules": [
+    "Nửa trên cát ấm (tiêu đề + ảnh chân dung & 3 hộp), nửa dưới xám đá (sơ đồ ①②③ + thanh BEFORE/AFTER).",
+    "Nền cát ấm/xám đá đi chữ đen #1F1F1F và nhấn cam đào #DFAA8B; chỉ dùng đúng màu của từng ô kem cho các chấm tròn ①②③."
+   ],
+   "zones": [
+    {
+     "name": "Nền Chia Đôi Cát Ấm × Xám Đá",
+     "layer": 0,
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "grid_cols": "full",
+     "content": "53% trên #E6D3C7 · 47% dưới #E4E5DF"
+    },
+    {
+     "name": "Logo LIPHIP & Nhãn 3IN1",
+     "layer": 4,
+     "x": 0.089,
+     "y": 0.148,
+     "w": 0.822,
+     "h": 0.023,
+     "px": [
+      96,
+      284,
+      888,
+      44
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "Logo đen trái · nhãn đen 3IN1 ALL IN ONE phải"
+    },
+    {
+     "name": "Lettering MAGIC COVER + 3-Pan Wheel",
+     "layer": 3,
+     "x": 0.089,
+     "y": 0.183,
+     "w": 0.822,
+     "h": 0.146,
+     "px": [
+      96,
+      352,
+      888,
+      280
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "mcc__lettering__title_dark.webp"
+    },
+    {
+     "name": "Bộ Đôi Ảnh Sạch (Model × 3 Hộp Mở)",
+     "layer": 2,
+     "x": 0.089,
+     "y": 0.339,
+     "w": 0.822,
+     "h": 0.229,
+     "px": [
+      96,
+      650,
+      888,
+      440
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "clean_model_eye + clean_studio_trio_cool"
+    },
+    {
+     "name": "Sơ Đồ Mặt ①②③ & Thanh BEFORE/AFTER",
+     "layer": 3,
+     "x": 0.089,
+     "y": 0.578,
+     "w": 0.822,
+     "h": 0.245,
+     "px": [
+      96,
+      1110,
+      888,
+      470
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "mcc__element__face_map_diagram + BEFORE | AFTER"
+    }
+   ]
+  },
+  {
+   "id": "mcc_ecom_1x1",
+   "name": "Bố cục 1:1 — Bảng Ma Trận 3 Palette (01 · 02 · 03) & 9 Ô Triệt Sắc",
+   "format": "1x1",
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "baseline": 8,
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ],
+    "formula": "48 + 12×60 + 11×24 + 48 = 1080 px"
+   },
+   "ref": "templates/card_1x1.webp",
+   "rules": [
+    "Mẫu vuông 1:1 chuyên biệt của riêng dòng LIPHIP Magic Cover Concealer — trưng bày sản phẩm sạch kết hợp infographic & mã màu đặc trưng.",
+    "Bám lưới 12 cột 8 px (biên 48 px), sẵn sàng xuất ảnh sàn TMĐT, Carousel Instagram hoặc Catalog sản phẩm."
+   ],
+   "zones": [
+    {
+     "name": "Nền Chia Cát Ấm (27%) × Xám Đá (73%)",
+     "layer": 0,
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "grid_cols": "full",
+     "content": "#E6D3C7 đỉnh · #E4E5DF thân"
+    },
+    {
+     "name": "Header Logo & MAGIC COVER CONCEALER",
+     "layer": 3,
+     "x": 0.044,
+     "y": 0.039,
+     "w": 0.911,
+     "h": 0.141,
+     "px": [
+      48,
+      42,
+      984,
+      152
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "Tiêu đề studio + pill '3 BẢNG · 9 Ô MÀU'"
+    },
+    {
+     "name": "Thẻ Palette 01 Basic Corrector",
+     "layer": 2,
+     "x": 0.044,
+     "y": 0.207,
+     "w": 0.291,
+     "h": 0.63,
+     "px": [
+      48,
+      224,
+      314,
+      680
+     ],
+     "grid_cols": "cột 1–4",
+     "content": "Nukki RGBA 01 + 3 vệt kem & 3 ô ①②③"
+    },
+    {
+     "name": "Thẻ Palette 02 Beige Contour",
+     "layer": 2,
+     "x": 0.354,
+     "y": 0.207,
+     "w": 0.293,
+     "h": 0.63,
+     "px": [
+      382,
+      224,
+      316,
+      680
+     ],
+     "grid_cols": "cột 5–8",
+     "content": "Nukki RGBA 02 + 3 vệt kem & 3 ô ①②③"
+    },
+    {
+     "name": "Thẻ Palette 03 Multi Effect",
+     "layer": 2,
+     "x": 0.665,
+     "y": 0.207,
+     "w": 0.291,
+     "h": 0.63,
+     "px": [
+      718,
+      224,
+      314,
+      680
+     ],
+     "grid_cols": "cột 9–12",
+     "content": "Nukki RGBA 03 + 3 vệt kem & 3 ô ①②③"
+    },
+    {
+     "name": "Thanh BEFORE | AFTER",
+     "layer": 4,
+     "x": 0.044,
+     "y": 0.856,
+     "w": 0.911,
+     "h": 0.106,
+     "px": [
+      48,
+      924,
+      984,
+      114
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "mcc__element__before_after_bar.webp"
+    }
+   ]
+  }
+ ],
+ "graphic_system": {
+  "dna": "Warm Sand-Beige & Stone Neutral Studio: chia 2 bề mặt sạch (cát ấm #E6D3C7 cho ảnh chân dung × xám đá #E4E5DF cho sơ đồ kỹ thuật 3in1), tập trung tối đa vào sơ đồ 3 ô triệt sắc ①②③ và thanh BEFORE/AFTER tương phản cao.",
+  "density": {
+   "9x16": "Nửa trên cát ấm (tiêu đề + ảnh chân dung & 3 hộp), nửa dưới xám đá (sơ đồ ①②③ + thanh BEFORE/AFTER).",
+   "4x5": "Khối trên cát ấm (MAGIC COVER + 3 pill bảng màu + mẫu), khối dưới xám đá (3 hộp mở + sơ đồ ①②③ + thanh BEFORE/AFTER).",
+   "1x1": "Nền cát ấm/trắng + 1 hộp mở nắp nghiêng khoe rõ 3 ô màu + 3 vệt kem song song.",
+   "16x9": "Bìa ngang: 3 hộp mở nắp trái + sơ đồ triệt sắc 3 màu phải."
+  },
+  "layer_rules": [
+   "L0/L1: Chia tách rành mạch nền cát ấm #E6D3C7 và nền xám đá #E4E5DF — giữ độ trung tính để màu triệt sắc (xanh, tím, đào, be) hiện chính xác tuyệt đối.",
+   "L2: Hộp tròn nắp trong viền đen mở nắp khoe 3 ngăn hình quạt 120° + ảnh cận nửa mặt.",
+   "L3/L4: Chấm số ①②③, thẻ gợi ý viên thuốc trắng và thanh BEFORE | AFTER."
+  ],
+  "surface_pairing": "Nền cát ấm/xám đá đi chữ đen #1F1F1F và nhấn cam đào #DFAA8B; chỉ dùng đúng màu của từng ô kem cho các chấm tròn ①②③.",
+  "recommended_combos": [
+   "Feed 4:5 Split: Trên cát ấm chân dung × Dưới xám đá sơ đồ ①②③ & BEFORE/AFTER.",
+   "Carousel 3 Palettes: Mỗi slide 1 bảng (01 Basic Corrector · 02 Beige Contour · 03 Multi Effect) cùng sơ đồ mặt."
+  ],
+  "forbidden": [
+   "KHÔNG phủ filter ấm/lạnh mạnh làm sai lệch sắc xanh lá/tím lavender triệt sắc của sản phẩm.",
+   "KHÔNG dùng đồ họa rườm rà hay chữ 3D bóng của dòng son."
+  ]
+ },
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "mcc__product__hero.webp"
+   ],
+   "note": "Mẫu Feed 4:5 bám lưới 12 cột 8 px, sẵn sàng thay ảnh & mã màu"
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "mcc__product__hero.webp"
+   ],
+   "note": "Mẫu Story / Reels 9:16 bám hộp an toàn x 120–888, y 288–1248"
+  },
+  {
+   "id": "card_1x1",
+   "format": "1x1",
+   "html": "templates/card_1x1.html",
+   "uses": [
+    "mcc__product__hero.webp"
+   ],
+   "note": "Bố cục 1:1 — Bảng Ma Trận 3 Palette (01 · 02 · 03) & 9 Ô Triệt Sắc"
+  }
+ ],
+ "refs": [
+  {
+   "file": "refs/mcc__ref__clean_model_eye.webp",
+   "shows": "HQ Brand Model sạch (không chữ): Mẫu cầm hộp tròn trong suốt LIPHIP che một bên mắt"
+  },
+  {
+   "file": "refs/mcc__ref__clean_studio_trio_warm.webp",
+   "shows": "HQ Concept Studio sạch (không chữ): 3 hộp mở nắp 01/02/03 đổ bóng mềm trên nền cát"
+  },
+  {
+   "file": "refs/mcc__ref__clean_studio_trio_cool.webp",
+   "shows": "HQ Concept Studio sạch (không chữ): Cận cảnh 3 hộp mở lộ rõ cả 9 ô màu pastel triệt sắc"
+  },
+  {
+   "file": "refs/mcc__ref__clean_model_smile.webp",
+   "shows": "HQ Brand Model sạch: Mẫu cười rạng rỡ cầm 2 hộp Magic Cover Concealer"
+  },
+  {
+   "file": "refs/mcc__ref__hq_hero_sand.webp",
+   "shows": "HQ Detail KO Hero: Nền cát ấm #E6D3C7 + MAGIC COVER CONCEALER tối giản + mẫu cầm hộp 3 ngăn"
+  },
+  {
+   "file": "refs/mcc__ref__hq_3in1_all_in_one.webp",
+   "shows": "HQ Detail KO: Nền xám đá #E4E5DF + tiêu đề cam đào 3in1 All in One + 3 hộp mở nắp"
+  },
+  {
+   "file": "refs/mcc__ref__hq_face_zone_01.webp",
+   "shows": "HQ Detail KO: Sơ đồ mặt ①②③ kết hợp 3 vệt kem thật bảng 01 Basic Corrector"
+  },
+  {
+   "file": "refs/mcc__ref__hq_face_zone_02_03.webp",
+   "shows": "HQ Detail KO: Sơ đồ mặt & 3 vệt kem bảng 02 Beige Contour & 03 Multi Effect"
+  },
+  {
+   "file": "refs/mcc__ref__deck_hero.webp",
+   "shows": "EN Brand Intro p26 — Bộ 3 hộp tròn 3 ô màu trên nền ngà sạch"
+  },
+  {
+   "file": "refs/mcc__ref__deck_3palettes.webp",
+   "shows": "EN Brand Intro p28 — Bản đồ chấm màu Face Mapping cho cả 3 bảng 01/02/03"
+  },
+  {
+   "file": "refs/mcc__ref__showcard.webp",
+   "shows": "Showcard chính thức #AD7C6B"
+  },
+  {
+   "file": "refs/mcc__ref__concept_trio.webp",
+   "shows": "Concept shot 3 hộp Magic Cover Concealer góc chụp từ trên xuống"
+  },
+  {
+   "file": "refs/mcc__ref__texture_01.webp",
+   "shows": "Ảnh vệt chất kem mịn 3 màu 01 Basic Collector"
+  },
+  {
+   "file": "refs/mcc__ref__detail_hero.webp",
+   "shows": "Hero detail page Magic Cover Concealer"
+  }
+ ],
+ "do": [
+  "Luôn tách rành mạch 2 vùng nền trung tính: Cát ấm #E6D3C7 (Hero chân dung) × Xám đá #E4E5DF (Sơ đồ 3 ngăn & thẻ gợi ý trắng) để 9 màu kem pastel hiện chuẩn tuyệt đối.",
+  "Ưu tiên dùng ảnh model & concept studio KHÔNG chữ gốc (`clean_model_eye`, `clean_studio_trio_warm`) để đặt typography Việt hóa sạch, tránh lặp chồng tiêu đề tiếng Hàn trong ảnh.",
+  "Luôn mở nắp lộ góc 120° của 3 ô màu kèm sơ đồ khuôn mặt ①②③ giúp khách nhìn 3 giây hiểu ngay ô nào chấm vùng nào.",
+  "Dùng đúng bộ 3 mã màu thật của từng bảng (01: `#E6C5AE/#A3BE98/#E7A384` · 02: `#F0DAC7/#D9B293/#9D745A` · 03: `#C4ABD9/#F4F1EE/#EEAEBA`).",
+  "Gắn nhãn chú thích nhỏ '*Hình ảnh minh họa hiệu ứng' khi sử dụng ảnh mô phỏng da cận cảnh theo chuẩn Detail Page HQ."
+ ],
+ "dont": [
+  "KHÔNG dùng filter Instagram/VSCO kéo ấm hoặc kéo lạnh làm sai màu xanh mint (#A3BE98) hay tím lavender (#C4ABD9).",
+  "KHÔNG chụp hộp đóng kín che mất 3 ô kem hoặc đặt chữ lên trên phần nắp trong suốt in logo LIPHIP.",
+  "KHÔNG dùng nhầm chính tả cũ 'Basic Collector' trên ấn phẩm Việt Nam — chuẩn hóa thành '01 Basic Corrector' (chỉ giữ Collector trong từ khóa tìm kiếm).",
+  "KHÔNG mượn trái tim 3D Y2K, chữ bóng bay hay nền hồng kẹo của dòng son bóng sang Magic Cover Concealer."
+ ],
+ "imagery": {
+  "lighting": "Ánh sáng studio trung tính 5500K (CRI ≥ 95), bóng đổ mềm có hướng nhẹ, tuyệt đối không ám vàng hay ám hồng.",
+  "model": "Mẫu K-Beauty nền da bán lì trong trẻo, cầm hộp tròn che một bên mắt tinh nghịch hoặc ảnh cận da có chấm số ①②③ rõ vùng cánh mũi/quầng mắt.",
+  "props": "Bề mặt đá/giấy mờ tông cát ấm #E6D3C7 hoặc xám đá #E4E5DF, 3 vệt kem quẹt song song mượt mịn phía sau hộp mở.",
+  "composition": "Bố cục 2 tầng chia rành mạch (Hero cảm xúc bên trên × Sơ đồ kỹ thuật 3-pan bên dưới) hoặc lưới 3 cột ngang cho 3 phân loại 01/02/03.",
+  "color_grading": "Giữ da thật sạch mịn, cân bằng trắng chuẩn để xanh mint, đào và tím lavender đúng sắc độ tự nhiên."
+ },
+ "copy_voice": "Chuyên gia trang điểm thực dụng, ngắn gọn, đi thẳng vào vấn đề da. Công thức hook chuẩn: '1 hộp tròn — Xóa sạch đỏ, thâm & xỉn màu' · 'Chọn đúng ô màu, tệp mịn không cộm nền' · '① Che mụn · ② Triệt đỏ · ③ Xóa quầng thâm'.",
+ "resolved_decisions": [
+  {
+   "topic": "Chuẩn hóa tên phân loại 01",
+   "decision": "Dùng '01 Basic Corrector' trên toàn bộ headline, bao bì & bảng màu Việt Nam (sửa lỗi chính tả Konglish 'Basic Collector' trên một số slide cũ); giữ 'Basic Collector' trong aliases tìm kiếm.",
+   "source": "EN Brand Intro & KO Detail Page cross-check"
+  },
+  {
+   "topic": "Hệ 9 ô màu chuẩn trên 3 bảng",
+   "decision": "Khóa trọn bộ 9 mã HEX thực tế trích từ Swatch/Texture HQ (01: Light Beige/Light Green/Light Peach; 02: Upright Beige/Neutral Beige/Deep Brown; 03: Lavender Bright/Pure White/Coral Pink).",
+   "source": "LIPHIP Magic Cover Concealer Texture HQ 01–03"
+  },
+  {
+   "topic": "Tách riêng ảnh sạch không chữ cho template",
+   "decision": "Template 4:5, 9:16 và 1:1 bắt buộc dùng ảnh model/concept sạch không dính chữ Hàn để tránh lặp tiêu đề MAGIC COVER CONCEALER.",
+   "source": "03_Brand_Model_&_Video + Concept Shot HQ"
+  }
+ ],
+ "open": [],
+ "shades_note": "Mỗi hộp Magic Cover Concealer (52×21×67 mm) chứa 3 ngăn kem chia góc 120° với công dụng riêng biệt (tổng 9 ô màu trên 3 bảng). Nhấn vào từng bảng bên dưới để sao chép đầy đủ mã HEX cả 3 ngăn.",
+ "hex_priority_rule": "Thứ tự màu MCC: (1) Hai bề mặt nền trung tính bắt buộc tách bạch: Cát ấm #E6D3C7 (Hero chân dung) × Xám đá #E4E5DF (Sơ đồ kỹ thuật 3in1) → (2) Giữ nguyên tuyệt đối mã màu thực tế của 9 ô kem triệt sắc (đặc biệt Xanh mint #A3BE98, Tím lavender #C4ABD9, Đào #E7A384) — không phủ filter ám màu → (3) Tiêu đề đen than #1F1F1F + nhấn cam đào #DFAA8B.",
+ "campaign_lettering_rule": "MCC dùng ngôn ngữ Editorial Studio tối giản sạch tuyệt đối: logo cọ LIPHIP đen + tiêu đề IN HOA sắc nét 'MAGIC COVER CONCEALER' (SVN-Gilroy Bold) + phụ đề cam đào '3in1 All in One' (#DFAA8B) đi kèm icon hộp tròn chia 3 góc 120°. Tuyệt đối không mượn chữ bóng 3D hay họa tiết Y2K của dòng son."
+}

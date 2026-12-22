@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 120" width="940" height="120">
+  <g font-family="'SVN-Gilroy',sans-serif" font-weight="700" font-size="14.5" fill="#C81E4A">
+    <rect x="14"  y="28" width="218" height="64" rx="32" fill="#FFFFFF" stroke="#FFB5C8" stroke-width="2.5"/><circle cx="44"  cy="60" r="13" fill="#C9533D"/><text x="66"  y="65">#L26 Nude Peach</text>
+    <rect x="246" y="28" width="218" height="64" rx="32" fill="#FFFFFF" stroke="#FFB5C8" stroke-width="2.5"/><circle cx="276" cy="60" r="13" fill="#CC6269"/><text x="298" y="65">#L27 Fig Compote</text>
+    <rect x="478" y="28" width="218" height="64" rx="32" fill="#FFFFFF" stroke="#FFB5C8" stroke-width="2.5"/><circle cx="508" cy="60" r="13" fill="#D45A5C"/><text x="530" y="65">#L28 Jujube Melting</text>
+    <rect x="710" y="28" width="216" height="64" rx="32" fill="#FFFFFF" stroke="#FFB5C8" stroke-width="2.5"/><circle cx="740" cy="60" r="13" fill="#C75F6C"/><text x="762" y="65">#L29 Nude Mauve</text>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 150" width="360" height="150">
+  <defs>
+    <linearGradient id="npG" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FF83A2"/><stop offset="48%" stop-color="#F23B66"/><stop offset="100%" stop-color="#C61A46"/></linearGradient>
+    <filter id="npF" x="-15%" y="-15%" width="130%" height="145%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#D72652" flood-opacity="0.32"/></filter>
+  </defs>
+  <g filter="url(#npF)">
+    <rect x="44" y="28" width="272" height="86" rx="43" fill="url(#npG)"/>
+    <ellipse cx="180" cy="46" rx="92" ry="11" fill="#FFFFFF" opacity="0.52"/>
+    <text x="180" y="84" text-anchor="middle" font-family="'SVN-Gilroy','Be Vietnam Pro',sans-serif" font-weight="800" font-size="40" letter-spacing="4" fill="#FFFFFF">NEW</text>
+  </g>
+</svg>

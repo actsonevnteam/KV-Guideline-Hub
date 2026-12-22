@@ -58,7 +58,7 @@
       cmd: 'status',
       lines: [
         'KV.ARCHIVE Creative Studio Console · actsone.production v1.0 · ready.',
-        'Commands: find <query> | palette | shades | brief [9x16|4x5|1x1|16x9] | tokens | switch <hince|bbia> | app <hub|bcpp|studio> | theme | lang <vi|en|ko> | clear',
+        'Commands: find <query> | palette | shades | brief [9x16|4x5|1x1|16x9] | tokens | switch <hince|bbia|liphip> | app <hub|bcpp|studio> | theme | lang <vi|en|ko> | clear',
       ],
     },
   ]);
@@ -105,7 +105,7 @@
           'shades                    List catalog shade lineup of active dossier',
           'brief [9x16|4x5|1x1|16x9] Copy AI Design Brief for active dossier',
           'tokens                    Copy CSS custom properties for active dossier',
-          'switch <hince|bbia|kv>    Jump to brand portal or KV Archive root',
+          'switch <hince|bbia|liphip|kv>  Jump to brand portal or KV Archive root',
           'app <hub|bcpp|studio>     Jump to another app in the actsone.production suite',
           'theme                     Toggle Daylight Paper <-> Midnight Darkroom',
           'lang <vi|en|ko>           Switch active UI & dossier language',
@@ -168,7 +168,7 @@
         location.href = `${bp}${langSuffix}`;
         return;
       }
-      if (t === 'hince' || t === 'bbia') {
+      if (t === 'hince' || t === 'bbia' || t === 'liphip') {
         location.href = `${bp}${t}/${langSuffix}`;
         return;
       }
@@ -178,7 +178,7 @@
         location.href = `${bp}${slug}/${route}/${langSuffix}`;
         return;
       }
-      pushLog({ cmd: raw, lines: [`Unknown target "${arg}". Try: switch hince | switch bbia | switch kv | app studio`] });
+      pushLog({ cmd: raw, lines: [`Unknown target "${arg}". Try: switch hince | switch bbia | switch liphip | switch kv | app studio`] });
       return;
     }
 
@@ -249,13 +249,13 @@
       pushLog({ cmd: raw, lines: ['Usage: find <line / collection / shade>'] });
       return;
     }
-    const scopes: BrandSlug[] = brandSlug === 'hub' ? ['hince', 'bbia'] : [brandSlug];
+    const scopes: BrandSlug[] = brandSlug === 'hub' ? ['hince', 'bbia', 'liphip'] : [brandSlug];
     const hits = scopes
       .map(slug => ({ slug, res: findUnit(q, allIndexes[slug], slug) }))
       .filter(h => h.res.match !== null);
 
     if (!hits.length) {
-      pushLog({ cmd: raw, lines: [`No match for "${q}". Try "find chill voyage R037" or "find over glaze 14".`] });
+      pushLog({ cmd: raw, lines: [`No match for "${q}". Try "find chill voyage R037", "find over glaze 14" or "find glossy tint L24".`] });
       return;
     }
     const lines: string[] = [];

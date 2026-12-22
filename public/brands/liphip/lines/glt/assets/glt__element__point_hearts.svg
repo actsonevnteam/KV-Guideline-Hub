@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 220" width="780" height="220">
+  <g transform="translate(98,108)">
+    <path d="M0 68 C0 68 -70 24 -70 -22 C-70 -50 -48 -68 -24 -68 C-8 -68 0 -58 0 -46 C0 -58 8 -68 24 -68 C48 -68 70 -50 70 -22 C70 24 0 68 0 68Z" fill="#FA5F82"/>
+    <text y="-8" text-anchor="middle" font-family="'SFU Baskerville',serif" font-style="italic" font-size="21" fill="#FFF">Point</text>
+    <text y="26" text-anchor="middle" font-family="'SVN-Gilroy',sans-serif" font-weight="800" font-size="30" fill="#FFF">01</text>
+  </g>
+  <g transform="translate(288,108)">
+    <path d="M0 68 C0 68 -70 24 -70 -22 C-70 -50 -48 -68 -24 -68 C-8 -68 0 -58 0 -46 C0 -58 8 -68 24 -68 C48 -68 70 -50 70 -22 C70 24 0 68 0 68Z" fill="#FA5F82"/>
+    <text y="-8" text-anchor="middle" font-family="'SFU Baskerville',serif" font-style="italic" font-size="21" fill="#FFF">Point</text>
+    <text y="26" text-anchor="middle" font-family="'SVN-Gilroy',sans-serif" font-weight="800" font-size="30" fill="#FFF">02</text>
+  </g>
+  <g transform="translate(478,108)">
+    <path d="M0 68 C0 68 -70 24 -70 -22 C-70 -50 -48 -68 -24 -68 C-8 -68 0 -58 0 -46 C0 -58 8 -68 24 -68 C48 -68 70 -50 70 -22 C70 24 0 68 0 68Z" fill="#FA5F82"/>
+    <text y="-8" text-anchor="middle" font-family="'SFU Baskerville',serif" font-style="italic" font-size="21" fill="#FFF">Point</text>
+    <text y="26" text-anchor="middle" font-family="'SVN-Gilroy',sans-serif" font-weight="800" font-size="30" fill="#FFF">03</text>
+  </g>
+  <g transform="translate(668,108)">
+    <path d="M0 68 C0 68 -70 24 -70 -22 C-70 -50 -48 -68 -24 -68 C-8 -68 0 -58 0 -46 C0 -58 8 -68 24 -68 C48 -68 70 -50 70 -22 C70 24 0 68 0 68Z" fill="#FA5F82"/>
+    <text y="-8" text-anchor="middle" font-family="'SFU Baskerville',serif" font-style="italic" font-size="21" fill="#FFF">Point</text>
+    <text y="26" text-anchor="middle" font-family="'SVN-Gilroy',sans-serif" font-weight="800" font-size="30" fill="#FFF">04</text>
+  </g>
+</svg>

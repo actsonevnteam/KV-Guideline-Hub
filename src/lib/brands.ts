@@ -1,9 +1,10 @@
 import type { BrandConfig, BrandSlug, IndexUnit } from './types';
 
-const GH_OWNER = import.meta.env?.PUBLIC_KV_GH_OWNER || 'marketingactsonevn-dot';
+const GH_OWNER = import.meta.env?.PUBLIC_KV_GH_OWNER || 'actsonevnteam';
 const HUB_REPO = import.meta.env?.PUBLIC_KV_HUB_REPO || 'KV-Guideline-Hub';
 const RELEASE_TAG = import.meta.env?.PUBLIC_KV_RELEASE_TAG || 'v4-20261202';
 const DRIVE_ASSET_BRAND = 'https://drive.google.com/drive/folders/1rlJ6wZzeMDB_xtfU6KQYnsc8dOXSd9RH';
+const DRIVE_ASSET_LIPHIP = 'https://drive.google.com/drive/folders/1s6lPPoZ-pt8htwmmoHaI5YdDxVJKUeix';
 const BASE_PATH = (import.meta.env?.BASE_URL || '/').replace(/\/?$/, '/');
 
 export const BRANDS: Record<BrandSlug, BrandConfig> = {
@@ -53,6 +54,29 @@ export const BRANDS: Record<BrandSlug, BrandConfig> = {
     sampleQueries: ['over glaze 14 maple syrup', 'glow tint watercolor 21', 'milky juicy 09', 'never die mascara', 'downy cheek 01', 'hearting'],
     faviconSvg: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23DF3545'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='20' fill='%23FFFFFF'%3EB%3C/text%3E%3C/svg%3E",
   },
+  liphip: {
+    slug: 'liphip',
+    name: 'LIPHIP',
+    title: 'LIPHIP · KV & Design Guideline v4',
+    subtitle: {
+      vi: 'Sổ tay nhận diện & KV thương hiệu',
+      en: 'Brand Identity & KV Guidebook',
+      ko: '브랜드 아이덴티티 & KV 가이드북',
+    },
+    tagline: 'My Looks, My Rules · LIP & HIP',
+    quote: 'My Looks, My Rules · Show yourself the way you are',
+    accent: '#B83B63',
+    logoSvg: 'brand/assets/liphip__logo__black.svg',
+    logoWhiteSvg: 'brand/assets/liphip__logo__white.svg',
+    zipName: 'LIPHIP-KV-Guideline-Kit-v4.zip',
+    releaseUrl: `https://github.com/${GH_OWNER}/${HUB_REPO}/releases/download/${RELEASE_TAG}/LIPHIP-KV-Guideline-Kit-v4.zip`,
+    fontsZipName: 'LIPHIP-Fonts-v4.zip',
+    fontsZipBytes: 2486252,
+    fontsReleaseUrl: `https://github.com/${GH_OWNER}/${HUB_REPO}/releases/download/${RELEASE_TAG}/LIPHIP-Fonts-v4.zip`,
+    driveAssetBrandUrl: DRIVE_ASSET_LIPHIP,
+    sampleQueries: ['glossy tint L24', 'longlasting matte L00', 'blur powder 02', 'eyelash serum vegan', 'tone up sunscreen', 'magic cover concealer'],
+    faviconSvg: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23B83B63'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-style='italic' font-size='17' fill='%23FFFFFF'%3ELH%3C/text%3E%3C/svg%3E",
+  },
 };
 
 export const BRAND_LIST: BrandConfig[] = Object.values(BRANDS);
@@ -63,14 +87,14 @@ export function withBase(rel: string): string {
 }
 
 export function cleanName(name: string): string {
-  return String(name || '').replace(/^(hince|BBIA)\s+/i, '').trim();
+  return String(name || '').replace(/^(hince|BBIA|LIPHIP)\s+/i, '').trim();
 }
 
 export function catGroupKey(u: Pick<IndexUnit, 'name' | 'product_type'>): 'cat_lip' | 'cat_eye' | 'cat_cheek' | 'cat_base' | 'cat_other' {
   const t = `${u.product_type || ''} ${u.name || ''}`.toLowerCase();
-  if (/tint|gloss|lipstick|lip |môi|son/.test(t)) return 'cat_lip';
-  if (/eye|mascara|liner|brow|aegyo|mắt|mày/.test(t)) return 'cat_eye';
+  if (/tint|gloss|lipstick|lip |môi|son|plump/.test(t)) return 'cat_lip';
+  if (/eye|mascara|liner|brow|lash|aegyo|mắt|mày|mi/.test(t)) return 'cat_eye';
   if (/cheek|blush|balm|highlighter|contour|má|tạo khối/.test(t)) return 'cat_cheek';
-  if (/cushion|foundation|concealer|powder|primer|base|nền|phấn phủ|kem lót/.test(t)) return 'cat_base';
+  if (/cushion|foundation|concealer|powder|primer|sunscreen|sun care|tone up|base|nền|phấn phủ|kem lót|chống nắng/.test(t)) return 'cat_base';
   return 'cat_other';
 }

@@ -2,7 +2,7 @@ import { asArr, type BrandIndex, type BrandSlug, type FormatsSpec, type LangCode
 
 function absUrl(rel: string): string {
   try {
-    return new URL(rel, typeof location !== 'undefined' ? location.href : 'https://marketingactsonevn-dot.github.io/').href;
+    return new URL(rel, typeof location !== 'undefined' ? location.href : 'https://actsonevnteam.github.io/').href;
   } catch {
     return rel;
   }
@@ -74,6 +74,7 @@ export function buildAIDesignBrief(params: {
     ty: '### Primary Typography',
     noteH: '- hince rule: always lowercase `hince`; enable `font-variant-numeric: lining-nums` on Constantia.',
     noteB: '- BBIA rule: always uppercase `BBIA`; canonical logo black is `#231815`.',
+    noteL: '- LIPHIP rule: always uppercase `LIPHIP` using original brush SVG/WebP (`#231F20` / `#FFFFFF` / `#B83B63`); never translate "My Looks, My Rules".',
     s5: '## 5. Lettering (Use real SVG/WebP assets — NEVER retype)',
     s6: '## 6. Graphic System & Elements',
     s7: '## 7. Closest HTML Starter Templates',
@@ -90,6 +91,7 @@ export function buildAIDesignBrief(params: {
     ty: '### 주요 타이포그래피',
     noteH: '- hince 규정: 로고 `hince`는 항상 소문자 표기; Constantia 폰트는 `font-variant-numeric: lining-nums` 필수 적용.',
     noteB: '- BBIA 규정: 로고 `BBIA`는 항상 대문자 표기; 표준 블랙 로고는 `#231815`.',
+    noteL: '- LIPHIP 규정: 로고 `LIPHIP`는 항상 원본 브러시 SVG/WebP(`#231F20`/`#FFFFFF`/`#B83B63`) 사용; "My Looks, My Rules" 원문 유지.',
     s5: '## 5. 레터링 (반드시 SVG/WebP 에셋 사용 — 폰트 타이핑 금지)',
     s6: '## 6. 그래픽 시스템 & 엘리먼트',
     s7: '## 7. 참고 HTML 스타터 템플릿',
@@ -106,6 +108,7 @@ export function buildAIDesignBrief(params: {
     ty: '### Typography chính',
     noteH: '- Lưu ý hince: chữ `hince` luôn viết thường; Constantia bật `font-variant-numeric: lining-nums`.',
     noteB: '- Lưu ý BBIA: chữ `BBIA` luôn viết HOA; đen logo chuẩn `#231815`.',
+    noteL: '- Lưu ý LIPHIP: luôn dùng logo cọ vẽ tay SVG/WebP gốc (`#231F20` / `#FFFFFF` / `#B83B63`), không gõ lại bằng font; giữ nguyên slogan "My Looks, My Rules".',
     s5: '## 5. Lettering (dùng file SVG/WebP, KHÔNG gõ lại bằng font)',
     s6: '## 6. Hệ đồ họa & Element',
     s7: '## 7. Template HTML tham khảo gần nhất',
@@ -138,7 +141,7 @@ export function buildAIDesignBrief(params: {
     H.s4,
     palLines || '- See brand/data.json',
     typoLines ? `\n${H.ty}\n${typoLines}` : '',
-    isHince ? H.noteH : H.noteB,
+    isHince ? H.noteH : (brandSlug === 'liphip' ? H.noteL : H.noteB),
     '',
     letLines ? `${H.s5}\n${letLines}\n` : '',
     gs.dna ? `${H.s6}\n- DNA: ${tx(gs.dna)}\n${asArr(gs.forbidden).map(x => `- ${tx(x)}`).join('\n')}\n` : '',
@@ -168,7 +171,9 @@ export function buildCSSTokens(brandName: string, brandSlug: BrandSlug, d: UnitD
   });
   lines.push(brandSlug === 'hince'
     ? `  --font-display: 'Constantia', Georgia, serif;\n  --font-body: 'Noto Sans', sans-serif;`
-    : `  --font-display: 'SVN-Univers Extended', 'Be Vietnam Pro', sans-serif;\n  --font-body: 'Be Vietnam Pro', sans-serif;`);
+    : brandSlug === 'liphip'
+      ? `  --font-display: 'SVN-Gilroy', 'Be Vietnam Pro', sans-serif;\n  --font-editorial: 'SFU Baskerville', Georgia, serif;\n  --font-body: 'Be Vietnam Pro', sans-serif;`
+      : `  --font-display: 'SVN-Univers Extended', 'Be Vietnam Pro', sans-serif;\n  --font-body: 'Be Vietnam Pro', sans-serif;`);
   lines.push('}');
   return lines.join('\n');
 }

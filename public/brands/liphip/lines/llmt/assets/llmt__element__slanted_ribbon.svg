@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260">
+  <g transform="rotate(-14 180 130)">
+    <rect x="40" y="88" width="290" height="62" rx="6" fill="#C97E77"/>
+    <text x="185" y="127" text-anchor="middle" font-family="'SVN-Gilroy',sans-serif" font-weight="800" font-size="26" letter-spacing="2" fill="#FFFFFF">ORIGIN NUDY</text>
+  </g>
+  <g transform="rotate(-14 500 130)">
+    <rect x="360" y="96" width="290" height="62" rx="6" fill="#BE2C3E"/>
+    <text x="505" y="135" text-anchor="middle" font-family="'SVN-Gilroy',sans-serif" font-weight="800" font-size="26" letter-spacing="2" fill="#FFFFFF">DEEP KISS</text>
+  </g>
+</svg>

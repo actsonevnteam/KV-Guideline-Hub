@@ -24,6 +24,7 @@ const favicon = brand?.faviconSvg ||
 
 const hf = (f: string) => withBase(`brands/hince/fonts/${encodeURIComponent(f)}`);
 const bf = (f: string) => withBase(`brands/bbia/fonts/${encodeURIComponent(f)}`);
+const lf = (f: string) => withBase(`brands/liphip/fonts/${encodeURIComponent(f)}`);
 
 const fontCss = `
 @font-face { font-family: 'Constantia'; src: url('${hf('constan.ttf')}') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
@@ -33,16 +34,34 @@ const fontCss = `
 @font-face { font-family: 'Noto Sans'; src: url('${hf('NotoSans-Regular.ttf')}') format('truetype'); font-weight: 400; font-display: swap; }
 @font-face { font-family: 'Noto Sans'; src: url('${hf('NotoSans-Medium.ttf')}') format('truetype'); font-weight: 500; font-display: swap; }
 @font-face { font-family: 'Noto Sans'; src: url('${hf('NotoSans-SemiBold.ttf')}') format('truetype'); font-weight: 600 700; font-display: swap; }
-@font-face { font-family: 'Be Vietnam Pro'; src: url('${bf('BeVietnamPro-Regular.ttf')}') format('truetype'); font-weight: 400; font-display: swap; }
-@font-face { font-family: 'Be Vietnam Pro'; src: url('${bf('BeVietnamPro-SemiBold.ttf')}') format('truetype'); font-weight: 600; font-display: swap; }
-@font-face { font-family: 'Be Vietnam Pro'; src: url('${bf('BeVietnamPro-Bold.ttf')}') format('truetype'); font-weight: 700; font-display: swap; }
-@font-face { font-family: 'Be Vietnam Pro'; src: url('${bf('BeVietnamPro-ExtraBold.ttf')}') format('truetype'); font-weight: 800; font-display: swap; }
+@font-face { font-family: 'Be Vietnam Pro'; src: url('${lf('BeVietnamPro-Light.ttf')}') format('truetype'); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Be Vietnam Pro'; src: url('${bf('BeVietnamPro-Regular.ttf')}') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Be Vietnam Pro'; src: url('${lf('BeVietnamPro-Medium.ttf')}') format('truetype'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Be Vietnam Pro'; src: url('${bf('BeVietnamPro-SemiBold.ttf')}') format('truetype'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Be Vietnam Pro'; src: url('${bf('BeVietnamPro-Bold.ttf')}') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Be Vietnam Pro'; src: url('${lf('BeVietnamPro-BoldItalic.ttf')}') format('truetype'); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Be Vietnam Pro'; src: url('${bf('BeVietnamPro-ExtraBold.ttf')}') format('truetype'); font-weight: 800; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Be Vietnam Pro'; src: url('${lf('BeVietnamPro-Black.ttf')}') format('truetype'); font-weight: 900; font-style: normal; font-display: swap; }
 @font-face { font-family: 'SVN-Univers'; src: url('${bf('SVN-Univers Regular.ttf')}') format('truetype'); font-weight: 400; font-display: swap; }
 @font-face { font-family: 'SVN-Univers'; src: url('${bf('SVN-Univers Bold.ttf')}') format('truetype'); font-weight: 700; font-display: swap; }
 @font-face { font-family: 'SVN-Univers Extended'; src: url('${bf('SVN-Univers Extended Regular.ttf')}') format('truetype'); font-weight: 400; font-display: swap; }
 @font-face { font-family: 'SVN-Univers Extended'; src: url('${bf('SVN-Univers Extended Bold.ttf')}') format('truetype'); font-weight: 700; font-display: swap; }
 @font-face { font-family: 'SVN-Univers Extended'; src: url('${bf('SVN-Univers Extended Black.ttf')}') format('truetype'); font-weight: 900; font-display: swap; }
 @font-face { font-family: 'FC-DK-Cool-Crayon'; src: url('${bf('FC-DK-Cool-Crayon.otf')}') format('opentype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'SFU Baskerville Book'; src: url('${lf('SFUBaskervilleBookRegular.TTF')}') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'SFU Baskerville Book'; src: url('${lf('SFUBaskervilleBookItalic.TTF')}') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'SFU Baskerville Book'; src: url('${lf('SFUBaskervilleBookMedium.TTF')}') format('truetype'); font-weight: 600 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'SFU Baskerville Book'; src: url('${lf('SFUBaskervilleBookMediumItalic.TTF')}') format('truetype'); font-weight: 600 700; font-style: italic; font-display: swap; }
+@font-face { font-family: 'SVN-Gilroy'; src: url('${lf('DFVN SVN-Gilroy Light.otf')}') format('opentype'); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: 'SVN-Gilroy'; src: url('${lf('DFVN SVN-Gilroy Medium.otf')}') format('opentype'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'SVN-Gilroy'; src: url('${lf('DFVN SVN-Gilroy SemiBold.otf')}') format('opentype'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'SVN-Gilroy'; src: url('${lf('DFVN SVN-Gilroy SemiBold Italic.otf')}') format('opentype'); font-weight: 600; font-style: italic; font-display: swap; }
+@font-face { font-family: 'SVN-Gilroy'; src: url('${lf('DFVN SVN-Gilroy Bold.otf')}') format('opentype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'SVN-Gilroy'; src: url('${lf('DFVN SVN-Gilroy Bold Italic.otf')}') format('opentype'); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Montserrat'; src: url('${lf('Montserrat-Regular.ttf')}') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Montserrat'; src: url('${lf('Montserrat-Medium.ttf')}') format('truetype'); font-weight: 500 600; font-display: swap; }
+@font-face { font-family: 'Roboto Condensed'; src: url('${lf('Roboto-Condensed.ttf')}') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Roboto Condensed'; src: url('${lf('Roboto-BoldCondensed.ttf')}') format('truetype'); font-weight: 700; font-display: swap; }
 `;
 
 function safeJson(obj: unknown): string {
