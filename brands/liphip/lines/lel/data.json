@@ -1,0 +1,762 @@
+{
+ "schema": "kv-v2",
+ "brand": "LIPHIP",
+ "kind": "line",
+ "id": "lel",
+ "name": "LIPHIP Liquid Eyeliner",
+ "product_type": "bút kẻ mắt nước đầu cọ mảnh (liquid eyeliner)",
+ "catalog": "LIPHIP/lel",
+ "use_when": "Thiết kế ảnh/video cho LIPHIP Liquid Eyeliner (2 màu Black & Brown, đầu cọ đàn hồi siêu mảnh, multi-proof chống nước/mồ hôi/dầu).",
+ "aliases": [
+  "Liquid Eyeliner",
+  "Liquid Eye Liner",
+  "kẻ mắt nước LIPHIP",
+  "bút kẻ mắt nước",
+  "리퀴드 아이라이너",
+  "붓펜 아이라이너",
+  "LEL",
+  "Liquid Black",
+  "Liquid Brown",
+  "블랙 아이라이너",
+  "브라운 아이라이너"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Sexy Black",
+   "hex": "#111111",
+   "tone": "Cool",
+   "finish": "Satin Jet Ink",
+   "vn_chart": "Đen mực sâu sắc nét, lên màu chuẩn ngay từ đường kẻ đầu tiên.",
+   "hex_from": "LEL Detail KO & Ink Swatch Black"
+  },
+  {
+   "code": "02",
+   "name": "Daily Brown",
+   "hex": "#53372D",
+   "tone": "Warm",
+   "finish": "Soft Espresso Ink",
+   "vn_chart": "Nâu espresso dịu mắt, giúp ánh nhìn sâu tự nhiên cho phong cách hằng ngày.",
+   "hex_from": "LEL Detail KO & Ink Swatch Brown"
+  }
+ ],
+ "story": "Bút kẻ mắt nước đầu cọ lông siêu mảnh có độ đàn hồi cao, giúp điều chỉnh linh hoạt từ đường viền sát chân mi tinh tế đến nét đuôi mắt sắc sảo chỉ trong một lần lướt. Công thức Multi-Proof chống lem trước nước, mồ hôi và dầu thừa, vỏ bút đen–nâu tối giản điểm vòng kim loại ánh đồng sang trọng.",
+ "mood_keywords": [
+  "Tương phản đen-trắng sắc nét",
+  "Nét cọ mực vòng lượn",
+  "Số đánh dấu đỏ gạch 01–04",
+  "Mặt nháy mắt test chống nước",
+  "Đầu cọ đàn hồi siêu mảnh",
+  "Tối giản tạp chí mực"
+ ],
+ "signature": [
+  "Tương phản tuyệt đối Đen tuyền #111111 trên nền Trắng tinh khiết #FFFFFF (đúng chất mực nước kẻ mắt) — sửa sạch lỗi gõ cũ 'LIPQUID' → 'LIQUID'",
+  "Dấu hiệu nhận diện độc nhất: Nét cọ mực vẽ lượn vòng mảnh (Calligraphic Ink Loop Flourish) kèm chữ 'BLACK' / 'BROWN' gạch chân đặt ngay góc trên-phải ảnh mẫu",
+  "Cột số thứ tự đánh dấu 01 / 02 / 03 / 04 màu đỏ gạch san hô #E15A4B đặt cạnh cây bút nghiêng 24°",
+  "Bức ảnh test chống nước & dầu biểu tượng: vẽ mặt cười nháy mắt bằng bút kẻ mắt trực tiếp lên mu bàn tay rồi xịt nước/dầu",
+  "Ảnh minh họa độ mảnh → đậm của đầu cọ đàn hồi trong một nét lướt cong + lưới hướng dẫn TIPS & GUIDE 4 bước"
+ ],
+ "sources": [
+  {
+   "file": "LIPHIP_BRAND_KIT/LIPHIP Liquid Eyeliner/",
+   "what": "Kho asset HQ chính thức (Concept Shot, Description, Nukki, SKU, Swatch)"
+  },
+  {
+   "file": "LIPHIP_BRAND_KIT/02_Brand_Introduction_&_Guideline/liphip_brand-intro-global-ko-261218-v8_01.pdf",
+   "what": "Thông số SKU, mã JAN, doanh số & vị thế phân phối toàn cầu"
+  },
+  {
+   "file": "LIPHIP_BRAND_KIT/05_Print_Collateral/liphip_print-showcard-260929_01.pdf",
+   "what": "Mã màu định danh dòng & 3 điểm nhấn Showcard chính thức"
+  },
+  {
+   "file": "OFFICIAL_WEB/liphip.co.kr · liphip.jp · liphip.vn",
+   "what": "Đối chiếu bảng màu & tên gọi chính thức đa quốc gia"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "LEL Detail KO Pure White Studio",
+   "use": "Nền trắng tinh khiết tôn tuyệt đối nét mực đen & nâu siêu mảnh"
+  },
+  {
+   "role": "bề mặt",
+   "hex": "#FAFAFA",
+   "from": "LEL Pen Showcase & Callout Card",
+   "use": "Trắng xám cực sạch cho ô trưng bày bút & thẻ 01–03"
+  },
+  {
+   "role": "chữ",
+   "hex": "#111111",
+   "from": "LIQUID EYELINER & Jet Ink Loop",
+   "use": "Đen mực thuần cho tiêu đề, kẻ ngang 3px, nét cọ thư pháp & nhãn đen"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#E15A4B",
+   "from": "LEL Coral-Red Numbered Callouts 01–04",
+   "use": "Đỏ san hô năng động duy nhất dùng cho con số 01–04 & thông số 0.1mm"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#53372D",
+   "from": "LEL 02 Daily Brown Ink Loop",
+   "use": "Nâu sâu chuẩn mực cho vòng cọ BROWN & mô tả phụ"
+  },
+  {
+   "role": "nền",
+   "hex": "#E3ECEB",
+   "from": "LEL Clean Model Cool Mint-Gray Backdrop",
+   "use": "Xanh xám mát dịu sau chân dung mẫu tạo sự hiện đại sắc nét"
+  },
+  {
+   "role": "viền",
+   "hex": "#E5E5E5",
+   "from": "LEL Studio Spec Frame Lines",
+   "use": "Viền mảnh 1px tách khung ảnh test và bút nghiêng"
+  },
+  {
+   "role": "chữ",
+   "hex": "#666666",
+   "from": "LEL Body Supporting Copy",
+   "use": "Xám trung tính cân bằng nhịp đọc dưới tiêu đề đen đậm"
+  },
+  {
+   "role": "bề mặt",
+   "hex": "#FAF6F4",
+   "from": "LEL Waterproof Wink Badge Card",
+   "use": "Nền kem sáng dịu cho minh họa mặt nháy mắt chống nước/dầu"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D79E87",
+   "from": "LEL Rose-Gold Ferrule Accent",
+   "use": "Ánh đồng vàng hồng trên phần cổ thân bút đen-nâu"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Studio Ink Contrast",
+   "angle": 180,
+   "stops": [
+    [
+     "#FFFFFF",
+     0
+    ],
+    [
+     "#F6F6F6",
+     100
+    ]
+   ],
+   "from": "LEL Clean White-to-Light-Gray Stage"
+  },
+  {
+   "name": "Black-to-Brown Ink Dual",
+   "angle": 90,
+   "stops": [
+    [
+     "#111111",
+     0
+    ],
+    [
+     "#53372D",
+     100
+    ]
+   ],
+   "from": "LEL 01 Black × 02 Brown Accent"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề Tương Phản Dày × Mảnh (LIQUID EYELINER)",
+   "font_original": "SVN-Gilroy Bold + Light CAPS",
+   "font_kit": "SVN-Gilroy Bold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold.otf; fonts/DFVN SVN-Gilroy Light.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 72,
+   "tracking": 20,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#111111",
+   "effects": "LIQUID dùng Bold 700, EYELINER dùng Light 300 giãn tracking +60",
+   "sample": "LIQUID EYELINER",
+   "from": "LEL Detail KO Hero Header"
+  },
+  {
+   "role": "Cụm Số Tính Năng San Hô Đỏ (01 / 02 / 03 / 04)",
+   "font_original": "GmarketSansBold / SVN-Gilroy Bold",
+   "font_kit": "SVN-Gilroy Bold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 42,
+   "tracking": -10,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#E15A4B",
+   "effects": "số san hô đỏ đặt cạnh tiêu đề tính năng đen đậm",
+   "sample": "01 KHÔNG LEM NƯỚC & DẦU · 02 ĐẦU CỌ 0.1MM",
+   "from": "LEL Detail KO Point Callouts"
+  },
+  {
+   "role": "Nhãn Nét Cọ Thư Pháp (BLACK / BROWN)",
+   "font_original": "Montserrat Medium / SVN-Gilroy SemiBold",
+   "font_kit": "SVN-Gilroy SemiBold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy SemiBold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": 120,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#111111",
+   "effects": "gạch chân đậm 3px nối tiếp vòng cọ mực uốn lượn",
+   "sample": "BLACK  |  BROWN",
+   "from": "LEL Detail KO Top-Right Model Mark"
+  },
+  {
+   "role": "Tiêu đề Tính năng Việt hóa",
+   "font_original": "Pretendard Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 24,
+   "tracking": -10,
+   "leading": 1.25,
+   "case": "upper",
+   "color": "#111111",
+   "effects": "gọn 1 dòng ngay bên phải số san hô đỏ",
+   "sample": "ĐẦU CỌ SIÊU MẢNH ĐÀN HỒI 0.1MM",
+   "from": "LEL Detail KO Feature List"
+  },
+  {
+   "role": "Mô tả & Nhãn Kiểm Chứng Test",
+   "font_original": "Pretendard Regular / Medium",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 20,
+   "tracking": 0,
+   "leading": 1.45,
+   "case": "sentence",
+   "color": "#555555",
+   "effects": "none",
+   "sample": "Bám chắc suốt ngày bất chấp nước, mồ hôi và dầu thừa vùng mí mắt.",
+   "from": "LEL Detail KO Test Notes"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "lel_ink_loop_header",
+   "text": "LIQUID EYELINER",
+   "desc": "Tương phản đậm/mảnh sắc lẹm phong cách Seoul monochrome: 'LIQUID' Black đậm chắc xếp trên 'EYELINER' nét siêu mảnh tracking rộng, kết nối bằng 1 đường phẩy mực cọ vuốt nhọn chấm san hô.",
+   "asset": "assets/lel__lettering__title_dark.webp",
+   "svg": "assets/lel__lettering__title_dark.svg",
+   "svg_source": "bcpp_spec_vector",
+   "svg_note": "SVG Ink Contrast + Calligraphic Loop Flourish (đã sửa lỗi chính tả HQ cũ LIPQUID → LIQUID)",
+   "variants": [
+    "assets/lel__lettering__title_white.webp"
+   ],
+   "svg_variants": [
+    "assets/lel__lettering__title_white.svg"
+   ],
+   "font_original": "High-Contrast Geometric Sans + Hand-Drawn Ink Brush Loop",
+   "recipe": "LIQUID dùng SVN-Gilroy Bold, EYELINER dùng SVN-Gilroy Light giãn chữ +60; số 01–04 dùng màu #E15A4B; nét cọ vòng lượn đặt góc ảnh mẫu.",
+   "ai_prompt": "High-contrast minimalist black-and-white cosmetics typography: bold 'LIQUID' over light wide-tracked 'EYELINER', coral-red '01' accent, and a delicate calligraphic black ink brush loop flourish leading into underlined 'BLACK', transparent background.",
+   "when": "Hero Feed, ảnh so sánh 01 Black vs 02 Brown, video hướng dẫn kẻ mắt nước",
+   "dont": [
+    "KHÔNG lặp lỗi chính tả cũ 'LIPQUID EYELINER' — bắt buộc viết 'LIQUID EYELINER'",
+    "KHÔNG thêm màu nền rực rỡ làm giảm độ sắc tương phản đen-trắng"
+   ],
+   "ink_tone": "dark",
+   "light_stage_asset": "assets/lel__lettering__title_dark.webp",
+   "dark_stage_asset": "assets/lel__lettering__title_white.webp",
+   "source_font": "Ultra-Bold × Hairline Thin Monochrome + Tapered Ink Flick (LEL Detail HQ)"
+  }
+ ],
+ "elements": [
+  {
+   "id": "lel_brush_precision",
+   "name": "Sơ Đồ Đầu Cọ Siêu Mảnh Đàn Hồi 0.1mm",
+   "type": "chart",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/lel__element__brush_precision.webp",
+   "desc": "Minh họa vector đầu cọ vuốt nhọn 0.1mm cùng đường mực mảnh uốn lượn & nhãn đỏ san hô 0.1 mm.",
+   "spec": "Đặt trên nền trắng sạch khung viền đen 2px.",
+   "when": "Slide kỹ thuật đầu cọ, card 1:1 TMĐT",
+   "placement": "Nửa trên hoặc chân card 1:1",
+   "svg": "assets/lel__element__brush_precision.svg"
+  },
+  {
+   "id": "lel_wink_proof_badge",
+   "name": "Huy Hiệu Mặt Nháy Mắt Double-Proof (Chống Nước & Dầu)",
+   "type": "sticker",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/lel__element__wink_proof_badge.webp",
+   "desc": "Biểu tượng mặt cười nháy mắt vẽ bằng nét bút nước đen (trích từ bài test nước/dầu kinh điển của LEL) kèm nhãn DOUBLE PROOF.",
+   "spec": "Dùng thay ảnh crop có chữ Hàn để minh họa chống nước & chống dầu siêu gọn sạch.",
+   "when": "Feed 4:5, Story 9:16, Card 1:1",
+   "placement": "Góc dưới khung ảnh hoặc card 1:1",
+   "svg": "assets/lel__element__wink_proof_badge.svg"
+  },
+  {
+   "id": "lel_ink_loop",
+   "name": "Dấu Nét Cọ Mực Vòng Lượn (BLACK & BROWN)",
+   "type": "sticker",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/lel__element__ink_loop_mark.webp",
+   "svg": "assets/lel__element__ink_loop_mark.svg",
+   "desc": "Nét mực vẽ lượn sóng mảnh dẫn sang nhãn gạch chân BLACK (#111) và BROWN (#53372D) đặt ở góc trên-phải ảnh mẫu.",
+   "spec": "Đặt ở góc trên-phải ảnh chân dung mẫu hoặc cạnh mắt macro.",
+   "when": "Phân biệt nhanh 2 màu 01 Black & 02 Brown trên ảnh mẫu",
+   "placement": "Góc trên-phải ảnh chân dung"
+  },
+  {
+   "id": "lel_coral_01_03",
+   "name": "Cột Số Điểm Nhấn Đỏ Gạch 01–03",
+   "type": "badge",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/lel__element__coral_callouts.webp",
+   "svg": "assets/lel__element__coral_callouts.svg",
+   "desc": "Danh sách ưu điểm đánh số lớn màu đỏ gạch #E15A4B cạnh cây bút nghiêng.",
+   "spec": "Xếp dọc 3–4 mục sát bên phải ảnh cây bút nghiêng.",
+   "when": "Tóm tắt công dụng chống lem nước, đầu cọ đàn hồi, 2 sắc mực",
+   "placement": "Cột phải cạnh ảnh bút đặt nghiêng"
+  },
+  {
+   "id": "lel_product_hero",
+   "name": "Nukki sản phẩm chính — Liquid Eyeliner",
+   "type": "product",
+   "origin": "hq_psd",
+   "asset": "assets/lel__product__hero.webp",
+   "desc": "Ảnh tách nền trong suốt (Nukki RGBA) của LIPHIP Liquid Eyeliner.",
+   "spec": "Nền trong suốt hoàn toàn, canh trục thẳng, sẵn sàng đặt lên lớp L2.",
+   "when": "Ảnh chính sàn TMĐT, Feed 4:5, Story 9:16 và bảng so sánh dòng",
+   "placement": "Trung tâm hoặc lệch trục 1/3 ở lớp L2"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "lel_feed_4x5",
+   "name": "Bố cục Feed 4:5 — Studio Mực Đen Trắng & Cột Đỏ 01–03",
+   "format": "4x5",
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "baseline": 8,
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ],
+    "formula": "48 + 12×60 + 11×24 + 48 = 1080 px"
+   },
+   "ref": "templates/feed_4x5.webp",
+   "rules": [
+    "L0/L1: Trắng tuyệt đối #FFFFFF, phân khu bằng đường kẻ đen 2–3px sắc gọn.",
+    "L2: Bút kẻ mắt đặt góc nghiêng 24° hoặc chéo nhau + ảnh cận đường kẻ mắt sắc nét + ảnh mặt nháy mắt test nước/dầu.",
+    "L3/L4: Chữ mực đen tương phản đậm/mảnh, số 01–04 màu #E15A4B, dấu cọ vòng lượn góc ảnh."
+   ],
+   "zones": [
+    {
+     "name": "Header Đường Kẻ Đen 3px & LIQUID EYELINER",
+     "layer": 4,
+     "x": 0.052,
+     "y": 0.033,
+     "w": 0.896,
+     "h": 0.068,
+     "px": [
+      56,
+      44,
+      968,
+      92
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "Logo đen trái · LIQUID EYELINER + 0.1MM phải"
+    },
+    {
+     "name": "Ảnh Mẫu Sạch + Vòng Cọ Thư Pháp BLACK/BROWN",
+     "layer": 2,
+     "x": 0.052,
+     "y": 0.121,
+     "w": 0.465,
+     "h": 0.559,
+     "px": [
+      56,
+      164,
+      502,
+      754
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "clean_model_brand + ink_loop_mark không nền"
+    },
+    {
+     "name": "Ảnh Bút Vẽ Vòng Mực + Cụm Số San Hô Đỏ 01–03",
+     "layer": 3,
+     "x": 0.541,
+     "y": 0.121,
+     "w": 0.407,
+     "h": 0.559,
+     "px": [
+      584,
+      164,
+      440,
+      754
+     ],
+     "grid_cols": "cột 7–12",
+     "content": "clean_ink_loop_studio + 01/02/03 #E15A4B"
+    },
+    {
+     "name": "Huy Hiệu Double-Proof + Sơ Đồ 0.1mm × Ảnh Bút Chéo",
+     "layer": 3,
+     "x": 0.052,
+     "y": 0.707,
+     "w": 0.896,
+     "h": 0.262,
+     "px": [
+      56,
+      954,
+      968,
+      354
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "wink_proof_badge + brush_precision + concept_diagonal"
+    }
+   ]
+  },
+  {
+   "id": "lel_story_9x16",
+   "name": "Bố cục Story 9:16 — Nét Cọ Vòng Lượn & Test Chống Nước",
+   "format": "9x16",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "baseline": 8,
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ],
+    "formula": "120 + 6×108 + 5×24 + 192 = 1080 px"
+   },
+   "ref": "templates/story_9x16.webp",
+   "rules": [
+    "Đầu trang trắng kẻ đen 3px + chân dung mẫu + cột đỏ gạch 01–03 + 2 ô test nước/dầu & bút chéo.",
+    "Nền trắng #FFFFFF + mực đen #111111 + nhấn tiết chế đỏ gạch #E15A4B. Không pha màu pastel hồng/tím."
+   ],
+   "zones": [
+    {
+     "name": "Header & Lettering LIQUID EYELINER + Vòng Cọ",
+     "layer": 3,
+     "x": 0.089,
+     "y": 0.149,
+     "w": 0.822,
+     "h": 0.182,
+     "px": [
+      96,
+      286,
+      888,
+      350
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "lel__lettering__title_dark.webp"
+    },
+    {
+     "name": "Ảnh Chân Dung Mẫu & Cụm Số San Hô 01–03",
+     "layer": 2,
+     "x": 0.089,
+     "y": 0.342,
+     "w": 0.822,
+     "h": 0.365,
+     "px": [
+      96,
+      656,
+      888,
+      700
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "Ảnh mẫu + coral_callouts"
+    },
+    {
+     "name": "Hàng Đáy: Kiểm Chứng Test & Bút Chéo",
+     "layer": 3,
+     "x": 0.089,
+     "y": 0.714,
+     "w": 0.822,
+     "h": 0.109,
+     "px": [
+      96,
+      1370,
+      888,
+      210
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "Waterproof/Oilproof + 01 Black / 02 Brown"
+    }
+   ]
+  },
+  {
+   "id": "lel_ecom_1x1",
+   "name": "Bố cục 1:1 — Đầu Cọ 0.1mm Siêu Đàn Hồi & Huy Hiệu Double-Proof",
+   "format": "1x1",
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "baseline": 8,
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ],
+    "formula": "48 + 12×60 + 11×24 + 48 = 1080 px"
+   },
+   "ref": "templates/card_1x1.webp",
+   "rules": [
+    "Mẫu vuông 1:1 chuyên biệt của riêng dòng LIPHIP Liquid Eyeliner — trưng bày sản phẩm sạch kết hợp infographic & mã màu đặc trưng.",
+    "Bám lưới 12 cột 8 px (biên 48 px), sẵn sàng xuất ảnh sàn TMĐT, Carousel Instagram hoặc Catalog sản phẩm."
+   ],
+   "zones": [
+    {
+     "name": "Header Kẻ Đen 3px LIQUID EYELINER",
+     "layer": 4,
+     "x": 0.048,
+     "y": 0.039,
+     "w": 0.904,
+     "h": 0.061,
+     "px": [
+      52,
+      42,
+      976,
+      66
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "Logo đen + LIQUID EYELINER"
+    },
+    {
+     "name": "Ảnh Studio Bút Vẽ Vòng Mực Sạch",
+     "layer": 2,
+     "x": 0.048,
+     "y": 0.122,
+     "w": 0.441,
+     "h": 0.578,
+     "px": [
+      52,
+      132,
+      476,
+      624
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "lel__ref__clean_ink_loop_studio.webp"
+    },
+    {
+     "name": "Vòng Cọ + Huy Hiệu Mặt Nháy Mắt + Số 01–03",
+     "layer": 3,
+     "x": 0.509,
+     "y": 0.122,
+     "w": 0.443,
+     "h": 0.578,
+     "px": [
+      550,
+      132,
+      478,
+      624
+     ],
+     "grid_cols": "cột 7–12",
+     "content": "ink_loop_mark + wink_proof_badge + coral_callouts"
+    },
+    {
+     "name": "Sơ Đồ Đầu Cọ Đàn Hồi 0.1mm",
+     "layer": 3,
+     "x": 0.048,
+     "y": 0.722,
+     "w": 0.904,
+     "h": 0.235,
+     "px": [
+      52,
+      780,
+      976,
+      254
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "lel__element__brush_precision.webp"
+    }
+   ]
+  }
+ ],
+ "graphic_system": {
+  "dna": "High-Contrast Crisp Studio Ink: trắng tinh khiết × đen mực sắc lẹm với đường kẻ phân khung 3px, điểm nhấn duy nhất bằng số thứ tự 01–04 đỏ gạch #E15A4B và dấu nét cọ vòng lượn mực ở góc ảnh.",
+  "density": {
+   "9x16": "Đầu trang trắng kẻ đen 3px + chân dung mẫu + cột đỏ gạch 01–03 + 2 ô test nước/dầu & bút chéo.",
+   "4x5": "Khung lưới đen-trắng chia đôi: trái ảnh mẫu có dấu nét cọ BLACK; phải cây bút nghiêng + 01–03 đỏ gạch; đáy 2 ô test mặt nháy mắt & bút chéo.",
+   "1x1": "Nền trắng + 2 cây bút đặt chéo + nét cọ mảnh chuyển đậm uốn cong.",
+   "16x9": "Bìa ngang tương phản trắng/đen: ảnh mắt sắc nét + dấu cọ vòng lượn."
+  },
+  "layer_rules": [
+   "L0/L1: Trắng tuyệt đối #FFFFFF, phân khu bằng đường kẻ đen 2–3px sắc gọn.",
+   "L2: Bút kẻ mắt đặt góc nghiêng 24° hoặc chéo nhau + ảnh cận đường kẻ mắt sắc nét + ảnh mặt nháy mắt test nước/dầu.",
+   "L3/L4: Chữ mực đen tương phản đậm/mảnh, số 01–04 màu #E15A4B, dấu cọ vòng lượn góc ảnh."
+  ],
+  "surface_pairing": "Nền trắng #FFFFFF + mực đen #111111 + nhấn tiết chế đỏ gạch #E15A4B. Không pha màu pastel hồng/tím.",
+  "recommended_combos": [
+   "Feed 4:5 Ink Studio: Ảnh mẫu có dấu cọ vòng lượn + bút nghiêng + số 01–03 đỏ gạch + ảnh test mặt nháy mắt.",
+   "Guide Carousel: TIPS bảo quản nằm ngang + GUIDE 4 bước kẻ mí trong & đuôi mắt."
+  ],
+  "forbidden": [
+   "KHÔNG lặp lỗi chính tả 'LIPQUID' từ file KO cũ.",
+   "KHÔNG làm mềm mờ bố cục bằng màu pastel loãng làm mất cảm giác sắc nét của kẻ mắt nước."
+  ]
+ },
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "lel__product__hero.webp"
+   ],
+   "note": "Mẫu Feed 4:5 bám lưới 12 cột 8 px, sẵn sàng thay ảnh & mã màu"
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "lel__product__hero.webp"
+   ],
+   "note": "Mẫu Story / Reels 9:16 bám hộp an toàn x 120–888, y 288–1248"
+  },
+  {
+   "id": "card_1x1",
+   "format": "1x1",
+   "html": "templates/card_1x1.html",
+   "uses": [
+    "lel__product__hero.webp"
+   ],
+   "note": "Bố cục 1:1 — Đầu Cọ 0.1mm Siêu Đàn Hồi & Huy Hiệu Double-Proof"
+  }
+ ],
+ "refs": [
+  {
+   "file": "refs/lel__ref__clean_ink_loop_studio.webp",
+   "shows": "HQ Concept Studio sạch (không chữ): 2 bút Liquid Eyeliner vẽ vòng mực đen trên nền trắng"
+  },
+  {
+   "file": "refs/lel__ref__clean_model_pen.webp",
+   "shows": "HQ Model sạch (không chữ): Mẫu cầm bút nước LIPHIP kẻ đuôi mắt sắc nét"
+  },
+  {
+   "file": "refs/lel__ref__clean_model_brand.webp",
+   "shows": "HQ Brand Model sạch: Chân dung mẫu cầm Liquid Eyeliner trên nền xanh xám dịu"
+  },
+  {
+   "file": "refs/lel__ref__hq_hero_ink.webp",
+   "shows": "HQ Detail KO Hero: nền trắng tương phản đen tuyền + mẫu cầm bút (sửa LIPQUID → LIQUID)"
+  },
+  {
+   "file": "refs/lel__ref__hq_red_01_04_loop.webp",
+   "shows": "HQ Detail KO: Cột số 01–04 đỏ gạch #E15A4B cạnh bút nghiêng + nét cọ vòng lượn góc ảnh"
+  },
+  {
+   "file": "refs/lel__ref__hq_wink_test.webp",
+   "shows": "HQ Detail KO: Mặt cười nháy mắt vẽ bằng bút kẻ mắt test nước & dầu biểu tượng"
+  },
+  {
+   "file": "refs/lel__ref__hq_brush_loop_model.webp",
+   "shows": "HQ Detail KO: Cận mắt màu Brown & ảnh mẫu gắn nét cọ vòng lượn BLACK/BROWN"
+  },
+  {
+   "file": "refs/lel__ref__deck_hero.webp",
+   "shows": "EN Brand Intro p22 — Bố cục đường chéo 45° chia đôi nền trắng tối giản"
+  },
+  {
+   "file": "refs/lel__ref__deck_points.webp",
+   "shows": "EN Brand Intro p23 — Mẫu nữ cầm bút kẻ mắt & 6 ưu điểm Multi-Proof"
+  },
+  {
+   "file": "refs/lel__ref__showcard.webp",
+   "shows": "Showcard chính thức (lưu ý sửa typo \"Lipquid\" → \"Liquid\")"
+  },
+  {
+   "file": "refs/lel__ref__concept_diagonal.webp",
+   "shows": "Concept shot bút kẻ mắt cắt đường chéo mảnh sắc nét"
+  },
+  {
+   "file": "refs/lel__ref__model_look.webp",
+   "shows": "Ảnh mẫu áp dụng Liquid Eyeliner sát cận mặt"
+  },
+  {
+   "file": "refs/lel__ref__detail_hero.webp",
+   "shows": "Detail page so sánh Black & Brown"
+  }
+ ],
+ "do": [
+  "Luôn giữ độ tương phản cực cao Trắng #FFFFFF × Đen #111111 × Đỏ San Hô #E15A4B (chỉ dùng cho số 01–04 & nhãn 0.1mm).",
+  "Dùng vòng cọ mực thư pháp không nền (`background: transparent`) nổi thanh thoát trên nền sáng góc phải ảnh mẫu.",
+  "Dùng ảnh sạch `clean_model_brand` và `clean_ink_loop_studio` trong template để loại bỏ hoàn toàn chữ Hàn cắt dở.",
+  "Giữ đúng chính tả 'LIQUID EYELINER' trên mọi thiết kế."
+ ],
+ "dont": [
+  "KHÔNG bao giờ lặp lỗi chính tả 'LIPQUID EYELINER' từ bản ảnh cũ.",
+  "KHÔNG đặt khung hộp trắng đục che thô sau vòng cọ mực thư pháp.",
+  "KHÔNG pha thêm quá nhiều màu pastel sến làm mất độ sắc bén của bút mực."
+ ],
+ "imagery": {
+  "lighting": "Ánh sáng studio trắng sạch, độ nét cao làm rõ đường kẻ đuôi mắt sắc lẹm và vỏ bút đen ánh đồng.",
+  "model": "Mẫu cầm bút sát khóe mắt trên nền xám bạc/xanh dịu, tôn đường eyeliner mảnh thanh thoát.",
+  "props": "Vòng mực đen/nâu vẽ tự do trực tiếp trên bề mặt trắng tinh khiết, giọt nước trong suốt.",
+  "composition": "Header kẻ ngang 3px sắc → Lưới đối xứng ảnh mẫu × bút nghiêng + số 01–03 san hô đỏ → Đáy sơ đồ cọ 0.1mm & Double Proof.",
+  "color_grading": "Trắng sạch, tương phản mạnh vùng đen mực, da mẫu sáng trong."
+ },
+ "copy_voice": "Dứt khoát, chính xác, sắc gọn từng milimet. Hook chuẩn: 'Một nét cọ 0.1mm — Sắc bén, không lem nước & dầu suốt ngày' · '01 Sexy Black · 02 Daily Brown — Kẻ siêu mảnh, bền màu bất chấp mí dầu'.",
+ "resolved_decisions": [
+  {
+   "topic": "Sửa lỗi chính tả 'LIPQUID' → 'LIQUID'",
+   "decision": "Toàn bộ lettering, template và tài liệu chuẩn hóa 'LIQUID EYELINER' tuyệt đối không giữ chữ P thừa.",
+   "source": "Forensic check Detail KO & Official SKU"
+  }
+ ],
+ "open": [],
+ "shades_note": "2 sắc mực đậm chuẩn nét cho đầu cọ siêu mảnh đàn hồi 0.1mm: 01 Sexy Black (đen mực sắc sảo) và 02 Daily Brown (nâu espresso mềm mại tự nhiên).",
+ "hex_priority_rule": "Thứ tự màu LEL: (1) Tương phản mực in tối đa: Trắng tinh khiết #FFFFFF × Đen mực #111111 → (2) Điểm nhấn duy nhất Đỏ San Hô #E15A4B cho cụm số 01–04 → (3) Nâu Espresso #53372D cho nhánh sắc 02 Daily Brown.",
+ "campaign_lettering_rule": "Tương phản dày-mảnh 'LIQUID' (Bold 800) × 'EYELINER' (Light 300) kèm vòng cọ mực thư pháp tự do nối vào chữ 'BLACK / BROWN' có gạch chân, đi cùng cụm số Đỏ San Hô 01–04. Luôn sửa lỗi chính tả cũ 'LIPQUID' → 'LIQUID'."
+}

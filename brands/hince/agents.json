@@ -4,23 +4,23 @@
  "version": "v4",
  "entrypoints": {
   "workflow": "START_HERE.md",
-  "llms_txt": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/llms.txt",
-  "index_json": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/index.json",
+  "llms_txt": "https://actsonevnteam.github.io/KV-Guideline-Hub/brands/hince/llms.txt",
+  "index_json": "https://actsonevnteam.github.io/KV-Guideline-Hub/brands/hince/index.json",
   "index_md": "INDEX.md",
-  "formats_json": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/_shared/FORMATS.json",
+  "formats_json": "https://actsonevnteam.github.io/KV-Guideline-Hub/brands/hince/_shared/FORMATS.json",
   "formats_md": "FORMATS.md",
   "brand_master_md": "brand/BRAND.md",
   "brand_master_json": "brand/data.json",
   "search_cli": "find.py",
-  "brand_portal": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/hince/",
-  "llms_full_txt": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/llms-full.txt",
-  "agents_json": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/agents.json",
-  "start_here_md": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/START_HERE.md",
-  "i18n_ui": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/_i18n/ui.json",
-  "i18n_unit_template": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/_i18n/{lang}/{unit_id}.json",
+  "brand_portal": "https://actsonevnteam.github.io/KV-Guideline-Hub/hince/",
+  "llms_full_txt": "https://actsonevnteam.github.io/KV-Guideline-Hub/brands/hince/llms-full.txt",
+  "agents_json": "https://actsonevnteam.github.io/KV-Guideline-Hub/brands/hince/agents.json",
+  "start_here_md": "https://actsonevnteam.github.io/KV-Guideline-Hub/brands/hince/START_HERE.md",
+  "i18n_ui": "https://actsonevnteam.github.io/KV-Guideline-Hub/brands/hince/_i18n/ui.json",
+  "i18n_unit_template": "https://actsonevnteam.github.io/KV-Guideline-Hub/brands/hince/_i18n/{lang}/{unit_id}.json",
   "browser_api": "window.KVAgentAPI",
-  "fonts_manifest": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/fonts/fonts.json",
-  "fonts_md": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/fonts/FONTS.md"
+  "fonts_manifest": "https://actsonevnteam.github.io/KV-Guideline-Hub/brands/hince/fonts/fonts.json",
+  "fonts_md": "https://actsonevnteam.github.io/KV-Guideline-Hub/brands/hince/fonts/FONTS.md"
  },
  "design_workflow": [
   "1. Resolve target unit via `python3 find.py \"<brief>\" --json` (or `shade_lookup`/`alias_lookup` below, or site `?q=<brief>`).",
@@ -4456,11 +4456,11 @@
    "vbo"
   ]
  },
- "hub_root": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/",
- "live_site": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/hince/",
- "data_root": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/brands/hince/",
- "release_zip_url": "https://github.com/marketingactsonevn-dot/KV-Guideline-Hub/releases/download/v4-20261202/hince-KV-Guideline-Kit-v4.zip",
- "search_url_template": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/hince/?q={query}",
+ "hub_root": "https://actsonevnteam.github.io/KV-Guideline-Hub/",
+ "live_site": "https://actsonevnteam.github.io/KV-Guideline-Hub/hince/",
+ "data_root": "https://actsonevnteam.github.io/KV-Guideline-Hub/brands/hince/",
+ "release_zip_url": "https://github.com/actsonevnteam/KV-Guideline-Hub/releases/download/v4-20261202/hince-KV-Guideline-Kit-v4.zip",
+ "search_url_template": "https://actsonevnteam.github.io/KV-Guideline-Hub/hince/?q={query}",
  "languages": [
   "vi",
   "en",
@@ -4468,7 +4468,7 @@
  ],
  "default_language": "vi",
  "canonical_ai_language": "vi",
- "lang_url_template": "https://marketingactsonevn-dot.github.io/KV-Guideline-Hub/hince/?lang={vi|en|ko}",
- "fonts_zip_url": "https://github.com/marketingactsonevn-dot/KV-Guideline-Hub/releases/download/v4-20261202/hince-Fonts-v4.zip",
+ "lang_url_template": "https://actsonevnteam.github.io/KV-Guideline-Hub/hince/?lang={vi|en|ko}",
+ "fonts_zip_url": "https://github.com/actsonevnteam/KV-Guideline-Hub/releases/download/v4-20261202/hince-Fonts-v4.zip",
  "drive_asset_brand_url": "https://drive.google.com/drive/folders/1rlJ6wZzeMDB_xtfU6KQYnsc8dOXSd9RH"
 }

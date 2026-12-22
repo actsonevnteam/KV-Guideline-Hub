@@ -1,0 +1,779 @@
+{
+ "schema": "kv-v2",
+ "brand": "LIPHIP",
+ "kind": "line",
+ "id": "tgs",
+ "name": "LIPHIP Natural Tone Up Glow Sunscreen",
+ "product_type": "kem chống nắng nâng tông căng bóng (tone-up glow sunscreen SPF50+ PA++++, 35g)",
+ "catalog": "LIPHIP/tgs",
+ "use_when": "Thiết kế ảnh/video cho LIPHIP Natural Tone Up Glow Sunscreen (SPF50+ PA++++, Tranexamic Acid 1% / 10,000 ppm, sản xuất tại Kolmar BNH Hàn Quốc, nâng tông tự nhiên cho cả nam & nữ).",
+ "aliases": [
+  "Natural Tone Up Glow Sunscreen",
+  "Tone Up Glow Suncream",
+  "Glow Sunscreen",
+  "kem chống nắng LIPHIP",
+  "kem chống nắng nâng tông LIPHIP",
+  "내츄럴 톤업 글로우 선크림",
+  "내추럴 톤업 글로우 선스크린",
+  "톤업 선크림",
+  "트라넥삼산 선크림",
+  "TGS",
+  "SPF50+ PA++++",
+  "Tranexamic Acid",
+  "Kolmar BNH"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Natural Tone",
+   "hex": "#F8C8B4",
+   "tone": "Neutral",
+   "finish": "Pink Tone-Up Glow",
+   "vn_chart": "Kem chống nắng nâng tông hồng đào trong trẻo như da mộc căng bóng, không vệt trắng, phù hợp cả nữ & nam (35g · Kolmar BNH).",
+   "hex_from": "TGS Detail VI PSB & Cream Texture HQ"
+  }
+ ],
+ "story": "Kem chống nắng lai (hybrid UV) 3 tác động — Dưỡng sáng, hỗ trợ giảm nếp nhăn và chống nắng SPF50+ PA++++ — được sản xuất bởi Kolmar BNH Hàn Quốc. Chứa Tranexamic Acid 1% (10.000 ppm) kết hợp Adenosine, nâng tông sáng trong tức thì không bết trắng hay xuống tông, phù hợp cho cả nữ và nam.",
+ "mood_keywords": [
+  "Ánh nắng cam mơ – san hô",
+  "Serif pha chữ đứng & nghiêng",
+  "Con dấu đỏ SPF50+ PA++++",
+  "Con dấu mặt trời 3 tác động",
+  "Vòng cung hài lòng 100%",
+  "Vòng chấm bi tỏa sáng gò má"
+ ],
+ "signature": [
+  "Tiêu đề chữ Serif pha trộn Đứng + Nghiêng độc nhất ('Natural Tone Up / Glow Sunscreen' — chữ 'Tone' & 'Sunscreen' nghiêng thanh mảnh) tô gradient ánh nắng cam mơ → đỏ san hô (#F8A66D → #EC675B)",
+  "Vòng chấm bi ánh nắng trắng tỏa sáng trên gò má mẫu (Glow Halo Dotted Ring) với đường mảnh chú thích 4 tác động",
+  "Bộ đôi con dấu tròn đặc trưng: (1) Con dấu đỏ san hô 'Mỹ phẩm 3 tác động' có biểu tượng mặt trời + 8 tia ở giữa; (2) Con dấu nghiêng -12° đỏ rượu 'TEST COMPLETED · SPF 50+ PA++++'",
+  "Biểu đồ vòng cung mũi tên chuyển sắc cam→đỏ bao quanh số '100% Mức độ hài lòng' + vòng khoanh bầu dục vẽ tay đỏ nhấn từ khóa + chữ dọc khổng lồ 'SUNCARE' xoay 90°",
+  "Bệ cung bán nguyệt hồng nắng (#FBC9C9) đặt sau tuýp kem chống nắng 35g + sơ đồ phản xạ/hấp thụ tia UV (màng lọc lai vật lý & hóa học) + dải Kolmar BNH ESG"
+ ],
+ "sources": [
+  {
+   "file": "LIPHIP_BRAND_KIT/LIPHIP Natural Tone Up Glow Sunscreen/",
+   "what": "Kho asset HQ chính thức (Concept Shot, Description, Nukki, SKU, Swatch)"
+  },
+  {
+   "file": "LIPHIP_BRAND_KIT/02_Brand_Introduction_&_Guideline/liphip_brand-intro-global-ko-261218-v8_01.pdf",
+   "what": "Thông số SKU, mã JAN, doanh số & vị thế phân phối toàn cầu"
+  },
+  {
+   "file": "LIPHIP_BRAND_KIT/05_Print_Collateral/liphip_print-showcard-260929_01.pdf",
+   "what": "Mã màu định danh dòng & 3 điểm nhấn Showcard chính thức"
+  },
+  {
+   "file": "OFFICIAL_WEB/liphip.co.kr · liphip.jp · liphip.vn",
+   "what": "Đối chiếu bảng màu & tên gọi chính thức đa quốc gia"
+  }
+ ],
+ "palette": [
+  {
+   "role": "màu nhấn",
+   "hex": "#F8A66D",
+   "from": "TGS Detail VI PSB Sun Gradient Start",
+   "use": "Cam mơ bình minh mở đầu chuyển sắc chữ Serif & biểu đồ vòng cung 100%"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#EB6B59",
+   "from": "TGS Detail VI PSB Coral Sun Accent",
+   "use": "Đỏ san hô nắng ấm cho đuôi chữ Serif, con dấu 3 tác động & hashtag hoạt chất"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#9D3535",
+   "from": "TGS Tilted TEST COMPLETED SPF50+ Stamp",
+   "use": "Đỏ rượu đậm riêng cho con dấu kiểm nghiệm nghiêng -12° SPF50+ PA++++"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D5776B",
+   "from": "Showcard Official Line Color (p10)",
+   "use": "Hồng san hô đất chuẩn Showcard LIPHIP định danh dòng Sunscreen"
+  },
+  {
+   "role": "nền",
+   "hex": "#FCE8E9",
+   "from": "TGS Detail VI PSB Morning Blush Canvas",
+   "use": "Hồng phấn bình minh ấm áp cho toàn bộ nền trang & Story"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFF5F3",
+   "from": "TGS Soft Peach-White Mid Glow",
+   "use": "Trắng ánh đào dịu giữ bố cục thoáng sáng ngập nắng"
+  },
+  {
+   "role": "bề mặt",
+   "hex": "#FBC9C9",
+   "from": "TGS Pink Semicircle Pedestal Arch",
+   "use": "Hồng đào mềm tạo bệ vòm bán nguyệt tôn tuýp kem 35g ở trung tâm"
+  },
+  {
+   "role": "bề mặt",
+   "hex": "#FFFFFF",
+   "from": "TGS Active Ingredient & 100% Arc Cards",
+   "use": "Trắng sạch cho hộp chứa vòng cung 100% và thanh 3 hoạt chất"
+  },
+  {
+   "role": "viền",
+   "hex": "#F6C8C4",
+   "from": "TGS Warm Coral Hairline Border",
+   "use": "Viền hồng san hô nhạt 1.5px cho thẻ hoạt chất & thông số"
+  },
+  {
+   "role": "chữ",
+   "hex": "#3B2823",
+   "from": "TGS Warm Espresso Sun Ink",
+   "use": "Nâu đen ấm dễ đọc cho số 100% & mô tả hoạt chất"
+  },
+  {
+   "role": "chữ",
+   "hex": "#5D4642",
+   "from": "TGS Secondary Muted Cocoa Copy",
+   "use": "Nâu dịu cho chú thích Tranexamic Acid 10.000 ppm & Hybrid UV"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#F8C8B4",
+   "from": "TGS Natural Tone Cream Swatch",
+   "use": "Màu kem dưỡng nâng tông hồng đào mịn bóng thật"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Sun-Kissed Apricot-Coral Title",
+   "angle": 110,
+   "stops": [
+    [
+     "#F8A66D",
+     0
+    ],
+    [
+     "#EB6B59",
+     100
+    ]
+   ],
+   "from": "TGS Detail VI PSB 'Natural Tone Up Glow Sunscreen'"
+  },
+  {
+   "name": "Morning Blush Sun Stage",
+   "angle": 180,
+   "stops": [
+    [
+     "#FCE8E9",
+     0
+    ],
+    [
+     "#FFF5F3",
+     52
+    ],
+    [
+     "#FCE1E1",
+     100
+    ]
+   ],
+   "from": "TGS Detail VI PSB Page Backdrop"
+  },
+  {
+   "name": "100% Satisfaction Coral Arc",
+   "angle": 135,
+   "stops": [
+    [
+     "#F9BC79",
+     0
+    ],
+    [
+     "#EB5D52",
+     100
+    ]
+   ],
+   "from": "TGS Detail VI PSB Circular Gauge"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề Serif Pha Đứng × Nghiêng (Natural Tone Up Glow Sunscreen)",
+   "font_original": "ACaslonPro-Semibold + ACaslonPro-BoldItalic",
+   "font_kit": "SFU Baskerville Book Medium",
+   "font_kit_file": "fonts/SFUBaskervilleBookMedium.TTF; fonts/SFUBaskervilleBookMediumItalic.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 82,
+   "tracking": 0,
+   "leading": 1.12,
+   "case": "title",
+   "color": "#EB6B59",
+   "effects": "Natural/Up/Glow đứng + Tone/Sunscreen nghiêng, tô gradient #F8A66D→#EB6B59",
+   "sample": "Natural Tone Up Glow Sunscreen",
+   "from": "TGS Detail VI PSB (extracted ACaslonPro)"
+  },
+  {
+   "role": "Chữ Dọc Khổng Lồ SUNCARE (90°)",
+   "font_original": "GmarketSansBold / SVN-Gilroy Bold CAPS",
+   "font_kit": "SVN-Gilroy Bold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 88,
+   "tracking": 80,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#F27B63",
+   "effects": "xoay dọc 90° độ mờ 18–55% đặt bên mép trái/phải bệ vòm",
+   "sample": "SUNCARE",
+   "from": "TGS Detail VI PSB Side Watermark"
+  },
+  {
+   "role": "Con Dấu Tròn Kiểm Nghiệm (SPF50+ PA++++ & 3 Tác Động)",
+   "font_original": "Montserrat Bold + SVN-Gilroy Bold CAPS",
+   "font_kit": "Montserrat Medium",
+   "font_kit_file": "fonts/Montserrat-Medium.ttf; fonts/DFVN SVN-Gilroy Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 26,
+   "tracking": 120,
+   "leading": 1.05,
+   "case": "upper",
+   "color": "#9D3535",
+   "effects": "xoay nghiêng -12° trong khung 2 vòng tròn đỏ rượu #9D3535",
+   "sample": "TEST COMPLETED · SPF 50+ PA++++",
+   "from": "TGS Detail VI PSB (extracted Montserrat-Bold)"
+  },
+  {
+   "role": "Con Số Biểu Đồ 100% & Hashtag Hoạt Chất",
+   "font_original": "Be Vietnam Pro ExtraBold / Bold (native HQ PSB!)",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf; fonts/BeVietnamPro-ExtraBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 44,
+   "tracking": -20,
+   "leading": 1.1,
+   "case": "sentence",
+   "color": "#EB6B59",
+   "effects": "số 100% đen ấm trong vòng cung mũi tên cam→đỏ; hashtag màu san hô",
+   "sample": "100% · #TranexamicAcid 10.000 ppm · #Niacinamide",
+   "from": "TGS Detail VI PSB (native BeVietnamPro)"
+  },
+  {
+   "role": "Nội dung Hướng dẫn & Bảo vệ UV",
+   "font_original": "Be Vietnam Pro Regular / Medium",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf; fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 20,
+   "tracking": -5,
+   "leading": 1.44,
+   "case": "sentence",
+   "color": "#5D4642",
+   "effects": "none",
+   "sample": "Nâng tông tệp mịn tự nhiên như làn da mộc · Sản xuất bởi Kolmar BNH Hàn Quốc.",
+   "from": "TGS Detail VI PSB Body"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "tgs_mixed_serif_sun",
+   "text": "Natural Tone Up Glow Sunscreen",
+   "desc": "Chữ editorial serif xen kẽ chữ cái đứng & nghiêng chuẩn PSD gốc Hàn Quốc ('Nat u ral To n e Up / G l ow S u nscreen') phủ chuyển sắc mơ đào – san hô hồng — không dính con dấu hay phụ đề thừa.",
+   "asset": "assets/tgs__lettering__title_dark.webp",
+   "svg": "assets/tgs__lettering__title_dark.svg",
+   "svg_source": "bcpp_spec_vector",
+   "svg_note": "SVG Mixed Upright/Italic Gradient Serif + Tilted SPF50+ Stamp từ PSB VI HQ",
+   "variants": [
+    "assets/tgs__lettering__title_white.webp"
+   ],
+   "svg_variants": [
+    "assets/tgs__lettering__title_white.svg"
+   ],
+   "font_original": "Mixed Regular+Italic Editorial Serif (Sunscreen detail-vi PSB)",
+   "recipe": "Gõ 'Natural' & 'Up' & 'Glow' bằng SFU Baskerville Regular, 'Tone' & 'Sunscreen' bằng Italic; tô gradient #F7A168→#EA5F56; ghép con dấu SPF50+ nghiêng -12° góc phải.",
+   "ai_prompt": "Sun-kissed Korean skincare editorial typography: 'Natural Tone Up / Glow Sunscreen' in refined serif mixing upright and italic words with warm apricot-to-coral gradient (#F7A168 to #EA5F56), paired with a tilted burgundy circular stamp reading 'TEST COMPLETED SPF 50+ PA++++', transparent background.",
+   "when": "Feed 4:5, Story 9:16, Banner chống nắng mùa hè & Detail Page Tone Up Glow Sunscreen",
+   "dont": [
+    "KHÔNG đổi toàn bộ chữ sang Sans đều nhau làm mất nhịp điệu đứng/nghiêng đặc trưng",
+    "KHÔNG thiếu chỉ số SPF50+ PA++++ và lưu ý cảm nhận tùy cơ địa khi dùng số liệu 100%"
+   ],
+   "ink_tone": "color",
+   "light_stage_asset": "assets/tgs__lettering__title_dark.webp",
+   "dark_stage_asset": "assets/tgs__lettering__title_white.webp",
+   "source_font": "Bodoni High-Contrast Mixed Upright/Italic Silk Serif (TGS Detail HQ)"
+  }
+ ],
+ "elements": [
+  {
+   "id": "tgs_active_ingredients",
+   "name": "Thanh 3 Hoạt Chất Vàng (#TranexamicAcid · #Niacinamide · #HybridUV)",
+   "type": "chart",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/tgs__element__active_ingredients.webp",
+   "desc": "Thanh 3 cột trắng viền san hô liệt kê chuẩn xác 3 trụ cột công thức: #TranexamicAcid 1% (10.000 ppm), #Niacinamide & Glutathione, #Hybrid UV SPF50+ PA++++.",
+   "spec": "Đặt ngang ở chân bố cục Feed 4:5 hoặc Card 1:1.",
+   "when": "Feed 4:5, Card 1:1, ảnh thông số thành phần",
+   "placement": "Chân trang bố cục",
+   "svg": "assets/tgs__element__active_ingredients.svg"
+  },
+  {
+   "id": "tgs_3action_seal",
+   "name": "Con Dấu Mặt Trời 'Mỹ Phẩm 3 Tác Động'",
+   "type": "badge",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/tgs__element__3action_sun_seal.webp",
+   "svg": "assets/tgs__element__3action_sun_seal.svg",
+   "desc": "Con dấu tròn đỏ san hô #EB6B59 có biểu tượng mặt trời 8 tia ở tâm — biểu trưng 3 chức năng: Dưỡng sáng · Hỗ trợ giảm nếp nhăn · Chống nắng.",
+   "spec": "Đặt cạnh chân tuýp kem chống nắng 35g trên nền hồng nắng.",
+   "when": "Hero sản phẩm, giới thiệu công thức 3 trong 1",
+   "placement": "Góc dưới-phải hoặc trái tuýp kem"
+  },
+  {
+   "id": "tgs_spf50_stamp",
+   "name": "Con Dấu Kiểm Nghiệm 'TEST COMPLETED SPF50+ PA++++'",
+   "type": "badge",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/tgs__element__spf50_stamp.webp",
+   "svg": "assets/tgs__element__spf50_stamp.svg",
+   "desc": "Con dấu đỏ rượu #9D3535 viền đôi xoay nghiêng -12° chứng thực khả năng bảo vệ UV phổ rộng SPF50+ PA++++.",
+   "spec": "Xoay -12° chồng nhẹ góc trên tuýp kem hoặc góc trên-phải Story.",
+   "when": "Mọi ấn phẩm truyền thông độ bảo vệ chống nắng",
+   "placement": "Góc trên-phải ảnh sản phẩm / chân dung"
+  },
+  {
+   "id": "tgs_100pct_arc",
+   "name": "Biểu Đồ Vòng Cung Mũi Tên '100% Hài Lòng'",
+   "type": "chart",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/tgs__element__100pct_arc.webp",
+   "svg": "assets/tgs__element__100pct_arc.svg",
+   "desc": "Vòng cung mũi tên chuyển sắc cam mơ → đỏ san hô bao quanh số '100% Mức độ hài lòng' (kèm lưu ý tùy cơ địa).",
+   "spec": "Đặt trên nền trắng hoặc góc trái khung sản phẩm.",
+   "when": "Social proof trải nghiệm nâng tông tự nhiên không xuống tông",
+   "placement": "Khối giữa hoặc góc trái Feed"
+  },
+  {
+   "id": "tgs_product_hero",
+   "name": "Nukki sản phẩm chính — Natural Tone Up Glow Sunscreen",
+   "type": "product",
+   "origin": "hq_psd",
+   "asset": "assets/tgs__product__hero.webp",
+   "desc": "Ảnh tách nền trong suốt (Nukki RGBA) của LIPHIP Natural Tone Up Glow Sunscreen.",
+   "spec": "Nền trong suốt hoàn toàn, canh trục thẳng, sẵn sàng đặt lên lớp L2.",
+   "when": "Ảnh chính sàn TMĐT, Feed 4:5, Story 9:16 và bảng so sánh dòng",
+   "placement": "Trung tâm hoặc lệch trục 1/3 ở lớp L2"
+  },
+  {
+   "id": "tgs__texture__cream",
+   "name": "Vệt chất kem chống nắng nâng tông ánh đào",
+   "type": "texture",
+   "origin": "hq_psd",
+   "asset": "assets/tgs__texture__cream.webp",
+   "desc": "Tài nguyên HQ gốc của dòng LIPHIP Natural Tone Up Glow Sunscreen.",
+   "spec": "Nền trong suốt chuẩn alpha WebP.",
+   "when": "Dùng kèm sản phẩm chính trên Feed, Story hoặc Detail Page",
+   "placement": "Lớp L1 (vệt texture) hoặc L2 (sản phẩm) hoặc L4 (badge)"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "tgs_feed_4x5",
+   "name": "Bố cục Feed 4:5 — Cung Bán Nguyệt Hồng, Con Dấu 3 Tác Động & SPF50+",
+   "format": "4x5",
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "baseline": 8,
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ],
+    "formula": "48 + 12×60 + 11×24 + 48 = 1080 px"
+   },
+   "ref": "templates/feed_4x5.webp",
+   "rules": [
+    "L0/L1: Nền hồng nắng #FCE8E9, bệ cung bán nguyệt #FBC9C9 và chữ dọc mờ 'SUNCARE'.",
+    "L2: Tuýp kem trắng chuyển sắc cam đào ở chân (35g) + vệt kem đào mềm + chân dung ánh nắng gò má sáng.",
+    "L3/L4: Tiêu đề Serif đứng/nghiêng chuyển sắc, con dấu mặt trời, con dấu SPF50+ nghiêng -12° và thẻ 3 hoạt chất (#TranexamicAcid #Niacinamide #Glutathione)."
+   ],
+   "zones": [
+    {
+     "name": "Nền Hồng Đào Bình Minh & Bệ Bán Nguyệt + SUNCARE",
+     "layer": 0,
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0,
+     "px": [
+      0,
+      0,
+      1080,
+      1350
+     ],
+     "grid_cols": "full",
+     "content": "#FCE8E9 + bán nguyệt #FBC9C9 + chữ dọc SUNCARE"
+    },
+    {
+     "name": "Tiêu Đề Serif Pha Đứng/Nghiêng + 1 Dấu SPF50+",
+     "layer": 3,
+     "x": 0.052,
+     "y": 0.073,
+     "w": 0.896,
+     "h": 0.252,
+     "px": [
+      56,
+      98,
+      968,
+      340
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "tgs__lettering__title_dark.webp (duy nhất 1 dấu đỏ rượu)"
+    },
+    {
+     "name": "Cụm 3 Cột Giữa: 100% Arc & Dấu 3 Tác Động | Tuýp 35g | Gò Má Bóng",
+     "layer": 2,
+     "x": 0.052,
+     "y": 0.332,
+     "w": 0.896,
+     "h": 0.415,
+     "px": [
+      56,
+      448,
+      968,
+      560
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "100pct_arc + sun_seal · tuýp & kem · vòng chấm má"
+    },
+    {
+     "name": "Thanh 3 Hoạt Chất Vàng (#TranexamicAcid · #Niacinamide · #HybridUV)",
+     "layer": 3,
+     "x": 0.052,
+     "y": 0.867,
+     "w": 0.896,
+     "h": 0.102,
+     "px": [
+      56,
+      1170,
+      968,
+      138
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "Tranexamic Acid 10.000 ppm · Kolmar BNH"
+    }
+   ]
+  },
+  {
+   "id": "tgs_story_9x16",
+   "name": "Bố cục Story 9:16 — Chân Dung Vòng Sáng Gò Má & SUNCARE",
+   "format": "9x16",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "baseline": 8,
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ],
+    "formula": "120 + 6×108 + 5×24 + 192 = 1080 px"
+   },
+   "ref": "templates/story_9x16.webp",
+   "rules": [
+    "Chân dung ánh nắng có vòng sáng gò má + chữ dọc SUNCARE + tiêu đề Serif + thẻ trắng dưới đáy chứa tuýp kem & con dấu 3 tác động.",
+    "Trên hồng nắng #FCE8E9 / trắng dùng chữ nâu ấm #3B2823, nhấn cam san hô #EB6B59 và đỏ rượu #9D3535 (con dấu). Tránh đen tuyền nặng."
+   ],
+   "zones": [
+    {
+     "name": "Ảnh Cận Gò Má Căng Bóng & Chữ Dọc SUNCARE",
+     "layer": 0,
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.552,
+     "px": [
+      0,
+      0,
+      1080,
+      1060
+     ],
+     "grid_cols": "full",
+     "content": "Vòng chấm ánh sáng + mờ xuống #FCE8E9"
+    },
+    {
+     "name": "Tiêu Đề Serif + 1 Con Dấu SPF50+ PA++++",
+     "layer": 3,
+     "x": 0.089,
+     "y": 0.482,
+     "w": 0.822,
+     "h": 0.169,
+     "px": [
+      96,
+      926,
+      888,
+      324
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "tgs__lettering__title_dark.webp"
+    },
+    {
+     "name": "Thẻ Trắng Đáy: Tuýp 35g + 3 Hoạt Chất + Dấu 3 Tác Động",
+     "layer": 2,
+     "x": 0.089,
+     "y": 0.662,
+     "w": 0.822,
+     "h": 0.151,
+     "px": [
+      96,
+      1272,
+      888,
+      290
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "tgs__product__hero + 3action_sun_seal"
+    }
+   ]
+  },
+  {
+   "id": "tgs_ecom_1x1",
+   "name": "Bố cục 1:1 — Bộ Hộp Tuýp Nắng Ấm, Vòng Cung 100% & 3 Hoạt Chất Vàng",
+   "format": "1x1",
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "baseline": 8,
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ],
+    "formula": "48 + 12×60 + 11×24 + 48 = 1080 px"
+   },
+   "ref": "templates/card_1x1.webp",
+   "rules": [
+    "Mẫu vuông 1:1 chuyên biệt của riêng dòng LIPHIP Natural Tone Up Glow Sunscreen — trưng bày sản phẩm sạch kết hợp infographic & mã màu đặc trưng.",
+    "Bám lưới 12 cột 8 px (biên 48 px), sẵn sàng xuất ảnh sàn TMĐT, Carousel Instagram hoặc Catalog sản phẩm."
+   ],
+   "zones": [
+    {
+     "name": "Tiêu Đề Serif Ánh Nắng & Dấu SPF50+",
+     "layer": 3,
+     "x": 0.044,
+     "y": 0.033,
+     "w": 0.911,
+     "h": 0.315,
+     "px": [
+      48,
+      36,
+      984,
+      340
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "tgs__lettering__title_dark.webp"
+    },
+    {
+     "name": "Ảnh Hộp & Tuýp Nắng Ấm × Vòng Cung 100% & Dấu 3 Tác Động",
+     "layer": 2,
+     "x": 0.044,
+     "y": 0.369,
+     "w": 0.911,
+     "h": 0.38,
+     "px": [
+      48,
+      398,
+      984,
+      410
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "clean_box_tube + 100pct_arc + 3action_sun_seal"
+    },
+    {
+     "name": "Thanh 3 Hoạt Chất Vàng Đáy",
+     "layer": 3,
+     "x": 0.044,
+     "y": 0.774,
+     "w": 0.911,
+     "h": 0.191,
+     "px": [
+      48,
+      836,
+      984,
+      206
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "tgs__element__active_ingredients.webp"
+    }
+   ]
+  }
+ ],
+ "graphic_system": {
+  "dna": "Sun-Kissed Apricot-Coral Editorial: ngập tràn ánh nắng hồng đào (#FCE8E9) × cam mơ–san hô (#F8A66D→#EB6B59), nhận diện ngay qua chữ Serif đứng/nghiêng chuyển sắc, bệ cung bán nguyệt hồng, vòng chấm bi sáng gò má và bộ đôi con dấu tròn (Mặt trời 3 tác động & SPF50+ đỏ rượu).",
+  "density": {
+   "9x16": "Chân dung ánh nắng có vòng sáng gò má + chữ dọc SUNCARE + tiêu đề Serif + thẻ trắng dưới đáy chứa tuýp kem & con dấu 3 tác động.",
+   "4x5": "Tiêu đề Serif đứng/nghiêng đỉnh + bệ cung bán nguyệt hồng + tuýp 35g giữa + vòng cung 100% / con dấu trái-phải + dải 3 hoạt chất đáy.",
+   "1x1": "Nền hồng nắng nhạt + tuýp kem 35g kèm vệt kem hồng đào + con dấu SPF50+ góc trên.",
+   "16x9": "Bìa ngang ánh nắng: mẫu da căng bóng trái + tuýp kem & tiêu đề Serif phải."
+  },
+  "layer_rules": [
+   "L0/L1: Nền hồng nắng #FCE8E9, bệ cung bán nguyệt #FBC9C9 và chữ dọc mờ 'SUNCARE'.",
+   "L2: Tuýp kem trắng chuyển sắc cam đào ở chân (35g) + vệt kem đào mềm + chân dung ánh nắng gò má sáng.",
+   "L3/L4: Tiêu đề Serif đứng/nghiêng chuyển sắc, con dấu mặt trời, con dấu SPF50+ nghiêng -12° và thẻ 3 hoạt chất (#TranexamicAcid #Niacinamide #Glutathione)."
+  ],
+  "surface_pairing": "Trên hồng nắng #FCE8E9 / trắng dùng chữ nâu ấm #3B2823, nhấn cam san hô #EB6B59 và đỏ rượu #9D3535 (con dấu). Tránh đen tuyền nặng.",
+  "recommended_combos": [
+   "Feed 4:5 Sun-Kissed: Tiêu đề Serif đứng/nghiêng + cung bán nguyệt hồng + 2 con dấu tròn + dải 3 hoạt chất.",
+   "Story 9:16 Glow: Chân dung vòng sáng gò má + chữ dọc SUNCARE + con dấu SPF50+."
+  ],
+  "forbidden": [
+   "KHÔNG dùng nền tối/xanh lạnh làm mất cảm giác ấm áp nâng tông hồng hào của kem chống nắng.",
+   "KHÔNG giữ chữ 'lip tint' lạc từ bản Showcard cũ của HQ.",
+   "KHÔNG viết sai dung tích 50ml — chuẩn trên tuýp & bảng thông số là 35g / 1.23 oz."
+  ]
+ },
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "tgs__product__hero.webp"
+   ],
+   "note": "Mẫu Feed 4:5 bám lưới 12 cột 8 px, sẵn sàng thay ảnh & mã màu"
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "tgs__product__hero.webp"
+   ],
+   "note": "Mẫu Story / Reels 9:16 bám hộp an toàn x 120–888, y 288–1248"
+  },
+  {
+   "id": "card_1x1",
+   "format": "1x1",
+   "html": "templates/card_1x1.html",
+   "uses": [
+    "tgs__product__hero.webp"
+   ],
+   "note": "Bố cục 1:1 — Bộ Hộp Tuýp Nắng Ấm, Vòng Cung 100% & 3 Hoạt Chất Vàng"
+  }
+ ],
+ "refs": [
+  {
+   "file": "refs/tgs__ref__clean_podium_tube.webp",
+   "shows": "HQ Concept Studio sạch (không chữ): Tuýp kem chống nắng ombre cam đào đứng trên bục nắng"
+  },
+  {
+   "file": "refs/tgs__ref__clean_box_tube.webp",
+   "shows": "HQ Concept Studio sạch: Bộ hộp giấy + tuýp Natural Tone Up Glow Sunscreen 35g"
+  },
+  {
+   "file": "refs/tgs__ref__clean_sunshadow_duo.webp",
+   "shows": "HQ Concept Studio sạch: Ánh nắng bình minh đổ bóng chéo lên bộ đôi tuýp 35g"
+  },
+  {
+   "file": "refs/tgs__ref__hq_hero_glow_ring.webp",
+   "shows": "HQ Detail VI PSB Hero: Chân dung ánh nắng gò má tỏa vòng chấm bi sáng 4 tác động"
+  },
+  {
+   "file": "refs/tgs__ref__hq_serif_title_3seal.webp",
+   "shows": "HQ Detail VI PSB: Tiêu đề Serif đứng/nghiêng + tuýp 35g + con dấu mặt trời 3 tác động"
+  },
+  {
+   "file": "refs/tgs__ref__hq_100pct_arc.webp",
+   "shows": "HQ Detail VI PSB: Vòng cung mũi tên cam-đỏ 100% + ảnh Before/After nâng tông"
+  },
+  {
+   "file": "refs/tgs__ref__hq_spf50_stamp.webp",
+   "shows": "HQ Detail VI PSB: Con dấu nghiêng TEST COMPLETED SPF 50+ PA++++ trên tuýp kem"
+  },
+  {
+   "file": "refs/tgs__ref__deck_points.webp",
+   "shows": "EN Brand Intro p30 — Chân dung ánh sáng glowy trên gò má"
+  },
+  {
+   "file": "refs/tgs__ref__showcard.webp",
+   "shows": "Showcard chính thức #D5776B"
+  },
+  {
+   "file": "refs/tgs__ref__concept_swatch.webp",
+   "shows": "Concept shot tuýp mở nắp cùng 2 vệt kem đào mịn"
+  },
+  {
+   "file": "refs/tgs__ref__sku_box.webp",
+   "shows": "Ảnh SKU chuẩn tuýp + hộp + vệt kem"
+  },
+  {
+   "file": "refs/tgs__ref__detail_vi_hero.webp",
+   "shows": "Hero detail page bản Việt hóa chuẩn"
+  }
+ ],
+ "do": [
+  "Dùng đúng kiểu chữ Serif pha đứng & nghiêng ('Natural Tone Up Glow Sunscreen') tô gradient ánh nắng cam mơ → đỏ san hô.",
+  "Đặt tuýp kem 35g trên bệ vòm bán nguyệt hồng đào #FBC9C9 kèm vệt kem hồng đào phía sau và chữ dọc mờ SUNCARE.",
+  "Chỉ đặt DUY NHẤT 1 con dấu nghiêng -12° đỏ rượu TEST COMPLETED SPF50+ PA++++ trong mỗi khung ảnh (tránh lặp 2 dấu).",
+  "Khi cắt ảnh mẫu gò má căng bóng vòng chấm trắng, crop sạch phần gò má không để lọt chữ Việt/Hàn từ trang chi tiết.",
+  "Nêu rõ 3 hoạt chất vàng (#TranexamicAcid 10.000 ppm, #Niacinamide, #Glutathione) và nhà sản xuất Kolmar BNH."
+ ],
+ "dont": [
+  "KHÔNG đặt 2 con dấu TEST COMPLETED SPF50+ trùng lặp trên cùng 1 bố cục.",
+  "KHÔNG dùng sai slide Brand Intro p29 (ảnh Concealer) vào tài liệu tham khảo của Sunscreen.",
+  "KHÔNG dùng nền xanh lạnh hay đen tối làm mất tinh thần bình minh ấm áp Sun-Kissed."
+ ],
+ "imagery": {
+  "lighting": "Ánh sáng bình minh ấm rực rỡ (golden morning glow) với vệt bóng nắng chéo mềm tạo cảm giác bảo vệ UV tự nhiên.",
+  "model": "Gò má căng bóng hồng hào trong trẻo như da mộc có vòng chấm trắng sáng bao quanh điểm bắt sáng.",
+  "props": "Bệ đá trắng ánh nắng, vệt kem đào mịn, ánh phản quang thủy tinh trong.",
+  "composition": "Tiêu đề Serif nắng ấm + 1 dấu SPF50+ đỉnh → Bệ bán nguyệt giữa (100% Arc + Dấu 3 tác động | Tuýp 35g | Gò má bóng) → Thanh 3 hoạt chất đáy.",
+  "color_grading": "Ấm sáng hồng đào tự nhiên, giữ vùng sáng gò má trong suốt không cháy sáng."
+ },
+ "copy_voice": "Tươi sáng, khoa học dễ hiểu, nhấn mạnh hiệu ứng da mộc căng bóng. Hook chuẩn: 'Kem chống nắng 3 tác động nâng tông hồng tự nhiên như da mộc — 100% hài lòng' · 'Tranexamic Acid 10.000 ppm + SPF50+ PA++++ chuẩn Kolmar BNH'.",
+ "resolved_decisions": [
+  {
+   "topic": "Xác thực font gốc từ HQ PSB 661 MB & dọn sạch ảnh tham khảo nhầm trang",
+   "decision": "Xác nhận font gốc `ACaslonPro` (Bold/BoldItalic) + `BeVietnamPro` + `Montserrat-Bold` từ `detail-vi_01.psb`; loại bỏ ref nhầm trang EN Brand Intro p29 (Concealer) khỏi TGS.",
+   "source": "liphip-natural-tone-up-glow-sunscreen_detail-vi_01.psb audit"
+  }
+ ],
+ "open": [],
+ "shades_note": "1 sắc hồng đào nâng tông tự nhiên (01 Natural Tone · 35g) sản xuất bởi Kolmar BNH Hàn Quốc — công thức lai vật lý & hóa học SPF50+ PA++++ chứa Tranexamic Acid 1% (10.000 ppm), Niacinamide & Glutathione dùng đẹp cho cả nữ và nam.",
+ "hex_priority_rule": "Thứ tự màu TGS: (1) Nền Hồng Đào Bình Minh #FCE8E9 → #FFF5F3 kết hợp Bệ Bán Nguyệt Hồng Đào #FBC9C9 → (2) Chữ Serif chuyển sắc Ánh Nắng Cam Mơ #F8A66D → Đỏ San Hô #EB6B59 → (3) Đỏ Rượu #9D3535 riêng cho con dấu nghiêng -12° TEST COMPLETED SPF50+.",
+ "campaign_lettering_rule": "Dùng tiêu đề chữ Serif pha trộn Đứng + Nghiêng độc nhất ('Natural' đứng · 'Tone' nghiêng · 'Up' đứng / 'Glow' đứng · 'Sunscreen' nghiêng — trích từ ACaslonPro Bold/BoldItalic trong PSB HQ → VN Kit: SFU Baskerville Book Medium + Medium Italic) tô gradient cam mơ → đỏ san hô, đi cùng tối đa 1 con dấu nghiêng TEST COMPLETED SPF50+ PA++++."
+}

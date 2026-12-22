@@ -1,0 +1,991 @@
+{
+ "schema": "kv-v2",
+ "brand": "LIPHIP",
+ "kind": "line",
+ "id": "llmt",
+ "name": "LIPHIP Longlasting Lip Matte Tint",
+ "product_type": "son kem lì lâu trôi (matte lip tint, 4.5g)",
+ "catalog": "LIPHIP/llmt",
+ "use_when": "Thiết kế ảnh/video cho LIPHIP Longlasting Lip Matte Tint (11 màu #L00–#L10, Coupang Matte Lip #1); khi làm chiến dịch bộ 3/4 màu Nudy đọc thêm c_nudy_best, khi phối cùng Plumper đọc thêm c_glossy_converter.",
+ "aliases": [
+  "Longlasting Lip Matte Tint",
+  "Long Lasting Lip Matte",
+  "Lip Matte Tint",
+  "Matte Tint",
+  "son kem lì LIPHIP",
+  "롱래스팅 립 매트",
+  "롱래스팅 틴트",
+  "립매트",
+  "매트립",
+  "LLMT",
+  "L00 Origin Nudy",
+  "L01 Nudy Kiss",
+  "L02 First Kiss",
+  "L03 Bird Kiss",
+  "L04 French Kiss",
+  "L05 Deep Kiss",
+  "L06 Sweet Hug",
+  "L07 Soft Hug",
+  "L08 Warm Hug",
+  "L09 Back Hug",
+  "L10 Cashmere Nudy",
+  "오리진누디",
+  "누디키스",
+  "퍼스트키스",
+  "버드키스",
+  "프렌치키스",
+  "딥키스",
+  "스위트허그",
+  "소프트허그",
+  "웜허그",
+  "백허그",
+  "캐시미어누디",
+  "Kiss series",
+  "Hug series",
+  "Coupang No.1"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "00",
+   "name": "Origin Nudy",
+   "hex": "#CB7A71",
+   "tone": "Neutral",
+   "finish": "Slim-Fit Matte",
+   "vn_chart": "Be nude nguyên bản trung tính — màu base nền MLBB cực tôn mọi tông da.",
+   "hex_from": "LLMT Detail KO #00 Origin Nudy"
+  },
+  {
+   "code": "01",
+   "name": "(Pink) Nudy Kiss",
+   "hex": "#D98487",
+   "tone": "Cool",
+   "finish": "Slim-Fit Matte",
+   "vn_chart": "Hồng nude dịu nhẹ BEST SELLER — làm nền đánh ombre siêu tự nhiên.",
+   "hex_from": "LLMT Detail KO #01 Nudy Kiss"
+  },
+  {
+   "code": "02",
+   "name": "First Kiss",
+   "hex": "#DF7265",
+   "tone": "Warm",
+   "finish": "Slim-Fit Matte",
+   "vn_chart": "San hô đào tươi sáng, trẻ trung rạng rỡ ngay cả khi để mặt mộc.",
+   "hex_from": "LLMT Detail KO #02 First Kiss"
+  },
+  {
+   "code": "03",
+   "name": "Bird Kiss",
+   "hex": "#CC5C5E",
+   "tone": "Neutral",
+   "finish": "Slim-Fit Matte",
+   "vn_chart": "Hồng đất cánh hồng khô thanh lịch, dễ phối mọi phong cách công sở.",
+   "hex_from": "LLMT Detail KO #03 Bird Kiss"
+  },
+  {
+   "code": "04",
+   "name": "French Kiss",
+   "hex": "#DF2E2E",
+   "tone": "Warm",
+   "finish": "Slim-Fit Matte",
+   "vn_chart": "Đỏ thuần cổ điển rực rỡ chuẩn phong cách Pháp, bật tông da tức thì.",
+   "hex_from": "LLMT Detail KO #04 French Kiss"
+  },
+  {
+   "code": "05",
+   "name": "Deep Kiss",
+   "hex": "#B8201C",
+   "tone": "Cool",
+   "finish": "Slim-Fit Matte",
+   "vn_chart": "Đỏ cherry sâu sắc sảo, tôn trắng răng và cực kỳ sang trọng.",
+   "hex_from": "LLMT Detail KO #05 Deep Kiss"
+  },
+  {
+   "code": "06",
+   "name": "Sweet Hug",
+   "hex": "#D5736E",
+   "tone": "Warm",
+   "finish": "Slim-Fit Matte",
+   "vn_chart": "Hồng đào ấm ngọt ngào pha chút nâu đất mềm mại.",
+   "hex_from": "LLMT Detail KO #06 Sweet Hug"
+  },
+  {
+   "code": "07",
+   "name": "Soft Hug",
+   "hex": "#D45759",
+   "tone": "Cool",
+   "finish": "Slim-Fit Matte",
+   "vn_chart": "Hồng dâu trầm tinh tế, tươi sáng nhưng không chói gắt.",
+   "hex_from": "LLMT Detail KO #07 Soft Hug"
+  },
+  {
+   "code": "08",
+   "name": "Warm Hug",
+   "hex": "#B53C38",
+   "tone": "Warm",
+   "finish": "Slim-Fit Matte",
+   "vn_chart": "Đỏ gạch cháy thời thượng, chiều sâu ấm áp cho mùa thu đông.",
+   "hex_from": "LLMT Detail KO #08 Warm Hug"
+  },
+  {
+   "code": "09",
+   "name": "Back Hug",
+   "hex": "#A13638",
+   "tone": "Cool",
+   "finish": "Slim-Fit Matte",
+   "vn_chart": "Đỏ mận rượu vang quyến rũ, tạo khí chất nổi bật ban đêm.",
+   "hex_from": "LLMT Detail KO #09 Back Hug"
+  },
+  {
+   "code": "10",
+   "name": "Cashmere Nudy",
+   "hex": "#CE6F72",
+   "tone": "Neutral",
+   "finish": "Slim-Fit Matte",
+   "vn_chart": "Hồng đất cashmere trầm ấm sang mịn — mảnh ghép mới của bộ BEST Nudy.",
+   "hex_from": "LLMT Detail KO #10 Cashmere Nudy"
+  }
+ ],
+ "story": "Dòng son kem lì biểu tượng làm nên tên tuổi LIPHIP — đạt vị trí #1 hạng mục Matte Lip trên Coupang Hàn Quốc với hơn 7.072 đánh giá. Thân son vuông trong mờ cao thanh lịch khoe rõ sắc son bên trong, nắp trong suốt tinh tế. Bảng 11 màu gồm 3 thế giới: Kiss (L01–L05), Hug (L06–L09) và bộ Nudy hiện đại (L00, L10), nổi bật với công thức mỏng nhẹ, không khô lộ vân môi và bền màu suốt ngày dài.",
+ "mood_keywords": [
+  "Editorial Chic nền trắng",
+  "Chữ rỗng-đặc xếp tầng",
+  "Dải băng swatch xiên chéo",
+  "Son kem lì Coupang #1",
+  "Thẻ #RealReviews 5 sao",
+  "Thỏi vuông trong mờ"
+ ],
+ "signature": [
+  "Tiêu đề Editorial Bold Sans IN HOA đen tuyền canh trái 3 dòng 'MATTE UP & YOUR HIP UP LIPTINT' sắc nét trên nền trắng tinh khiết (KHÔNG dùng chữ 3D bóng hay sticker dễ thương)",
+  "Chữ xếp tầng 2 lớp 'NUDY KISS' / 'BIRD KISS': tầng trên viền rỗng (outline stroke #B89A9D) · tầng dưới đặc đậm (#231F20) đặt cạnh chân dung mẫu editorial",
+  "Nhãn tên màu kiểu dải băng xiên chéo ~-18° (FIRST KISS, BIRD KISS, FRENCH KISS, DEEP KISS, SWEET HUG) tô đúng HEX từng shade gắn cạnh thỏi son mờ đặt nghiêng",
+  "Bảng 11 màu chia thẻ 2 nửa: trái ảnh môi lì sắc nét · phải mảng khối màu đặc đúng HEX shade chứa mã #00–#10 chữ trắng",
+  "Thẻ đánh giá thực tế '#RealReviews' nền xám nhạt #F4F4F4 có 5 sao hồng ★★★★★ và avatar tròn ảnh môi (7.072+ đánh giá Coupang #1)",
+  "Hệ mã chuẩn Detail Page mới nhất: #00 Origin Nudy, #01 (Pink) Nudy Kiss, #02–#05 Kiss, #06–#09 Hug, #10 Cashmere Nudy (trọng lượng 4.5g trên bản Renewal KO)"
+ ],
+ "sources": [
+  {
+   "file": "LIPHIP_BRAND_KIT/LIPHIP Longlasting Lip Matte Tint/",
+   "what": "Kho asset HQ chính thức (Concept Shot, Description, Nukki, SKU, Swatch)"
+  },
+  {
+   "file": "LIPHIP_BRAND_KIT/02_Brand_Introduction_&_Guideline/liphip_brand-intro-global-ko-261218-v8_01.pdf",
+   "what": "Thông số SKU, mã JAN, doanh số & vị thế phân phối toàn cầu"
+  },
+  {
+   "file": "LIPHIP_BRAND_KIT/05_Print_Collateral/liphip_print-showcard-260929_01.pdf",
+   "what": "Mã màu định danh dòng & 3 điểm nhấn Showcard chính thức"
+  },
+  {
+   "file": "OFFICIAL_WEB/liphip.co.kr · liphip.jp · liphip.vn",
+   "what": "Đối chiếu bảng màu & tên gọi chính thức đa quốc gia"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "LLMT Detail KO Clean Editorial Canvas",
+   "use": "Nền trắng tinh khiết tạo tương phản tạp chí cao cấp cho sắc son lì"
+  },
+  {
+   "role": "bề mặt",
+   "hex": "#FAF7F7",
+   "from": "LLMT Shade Card Background",
+   "use": "Nền trắng ấm cực nhẹ cho thẻ từng thỏi son lì & ruy-băng nghiêng"
+  },
+  {
+   "role": "bề mặt",
+   "hex": "#F4F4F4",
+   "from": "LLMT #RealReviews Card Surface",
+   "use": "Xám nhạt sạch cho thẻ đánh giá thật Coupang #1"
+  },
+  {
+   "role": "chữ",
+   "hex": "#231F20",
+   "from": "MATTE UP Headline & Solid Shadow Type",
+   "use": "Đen mực sắc nét cho tiêu đề lớn, đường kẻ mảnh 2px và chữ đặc"
+  },
+  {
+   "role": "chữ",
+   "hex": "#6E5C5E",
+   "from": "LLMT Secondary Metadata & Spec",
+   "use": "Xám nâu khói cho phụ đề 4.5g & mô tả sắc độ"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#C8434E",
+   "from": "LLMT LIPTINT Accent & Review Border",
+   "use": "Đỏ hồng berry editorial nhấn từ khóa LIPTINT và viền thẻ review"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D87272",
+   "from": "LLMT TINT LINE-UP / COLOR GUIDE Bar",
+   "use": "Hồng gạch ấm cho thanh tiêu đề mục TINT LINE-UP"
+  },
+  {
+   "role": "viền",
+   "hex": "#B89A9D",
+   "from": "LLMT Hollow Outline Display Stroke",
+   "use": "Hồng xám khói cho nét viền chữ rỗng NUDY KISS 2.5px"
+  },
+  {
+   "role": "viền",
+   "hex": "#EAE2E3",
+   "from": "LLMT Editorial Grid Hairlines",
+   "use": "Đường viền mảnh phân ô lưới catalog 3 cột"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#CB7A71",
+   "from": "#00 Origin Nudy Slanted Ribbon",
+   "use": "Be nude nguyên bản cho ruy-băng nghiêng -18°"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#D98487",
+   "from": "#01 (Pink) Nudy Kiss Slanted Ribbon",
+   "use": "Hồng nude base MLBB cho ruy-băng nghiêng -18°"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#B8201C",
+   "from": "#05 Deep Kiss Slanted Ribbon",
+   "use": "Đỏ cherry đậm cho ruy-băng nghiêng -18°"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Editorial Chic Paper",
+   "angle": 180,
+   "stops": [
+    [
+     "#FFFFFF",
+     0
+    ],
+    [
+     "#FAF7F7",
+     100
+    ]
+   ],
+   "from": "LLMT Clean Card Backdrop"
+  },
+  {
+   "name": "Nudy Rose Ribbon",
+   "angle": 135,
+   "stops": [
+    [
+     "#CB7A71",
+     0
+    ],
+    [
+     "#D98487",
+     55
+    ],
+    [
+     "#CE6F72",
+     100
+    ]
+   ],
+   "from": "LLMT BEST Nudy Spectrum"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Headline Tạp Chí 3 Tầng (MATTE UP & YOUR HIP UP)",
+   "font_original": "GmarketSansBold / Paperlogy-7Bold CAPS",
+   "font_kit": "SVN-Gilroy Bold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 68,
+   "tracking": -25,
+   "leading": 0.96,
+   "case": "upper",
+   "color": "#231F20",
+   "effects": "canh trái gãy góc mạnh, dòng cuối 'LIPTINT' tô đỏ #C8434E",
+   "sample": "MATTE UP & YOUR HIP UP LIPTINT",
+   "from": "LLMT Detail KO Top Editorial Hero"
+  },
+  {
+   "role": "Chữ Xếp Tầng Rỗng + Đặc (NUDY KISS)",
+   "font_original": "Bold Condensed/Geometric Display",
+   "font_kit": "SVN-Gilroy Bold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 72,
+   "tracking": -18,
+   "leading": 0.88,
+   "case": "upper",
+   "color": "#231F20",
+   "effects": "2 tầng trên chỉ viền stroke 2px rỗng, 2 tầng dưới tô đặc đen",
+   "sample": "NUDY KISS / ORIGIN NUDY",
+   "from": "LLMT Detail KO Model Overlay"
+  },
+  {
+   "role": "Ruy-băng Nghiêng Tên Màu (-18°)",
+   "font_original": "Montserrat Bold / SVN-Gilroy Bold CAPS",
+   "font_kit": "SVN-Gilroy Bold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 20,
+   "tracking": 80,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "chữ trắng xoay -18° trên dải băng đúng HEX sắc son",
+   "sample": "ORIGIN NUDY · NUDY KISS · DEEP KISS",
+   "from": "LLMT Detail KO Shade Ribbons"
+  },
+  {
+   "role": "Thanh Điều Hướng (TINT LINE-UP / COLOR GUIDE)",
+   "font_original": "Pretendard Bold CAPS",
+   "font_kit": "Be Vietnam Pro ExtraBold",
+   "font_kit_file": "fonts/BeVietnamPro-ExtraBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": 100,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "chữ trắng trong thanh hồng gạch #D87272",
+   "sample": "TINT LINE-UP · COLOR GUIDE · 11 SHADES",
+   "from": "LLMT Detail KO Section Bar"
+  },
+  {
+   "role": "Nội dung #RealReviews & Mô tả Shade",
+   "font_original": "Pretendard Regular / SemiBold",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf; fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": -10,
+   "leading": 1.45,
+   "case": "sentence",
+   "color": "#231F20",
+   "effects": "thẻ nền #F4F4F4 viền trái 5px #C8434E kèm 5 sao hồng",
+   "sample": "Bám lì mịn nhẹ suốt ngày không lem khẩu trang · 7.072+ đánh giá ★★★★★",
+   "from": "LLMT Detail KO Real Reviews"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "llmt_editorial_stacked",
+   "text": "MATTE UP & YOUR HIP UP LIPTINT",
+   "desc": "Cụm headline xếp tầng nén chặt (-0.04em) phong cách lookbook Seoul: 'MATTE UP & / YOUR HIP UP' đen tuyền kết hợp 'LIPTINT' đỏ đất, tách bạch hoàn toàn với bản chữ rỗng 'NUDY KISS'.",
+   "asset": "assets/llmt__lettering__title_dark.webp",
+   "svg": "assets/llmt__lettering__title_dark.svg",
+   "svg_source": "bcpp_spec_vector",
+   "svg_note": "SVG Editorial Bold + Hollow/Solid Shadow Type trích từ Detail KO/EN HQ",
+   "variants": [
+    "assets/llmt__lettering__title_white.webp"
+   ],
+   "svg_variants": [
+    "assets/llmt__lettering__title_white.svg"
+   ],
+   "font_original": "Bold Geometric Sans + 2px Outline Stroke (Matte Detail HQ)",
+   "recipe": "Dùng SVN-Gilroy Bold -30 tracking canh trái cho khối 3 dòng; chữ lặp NUDY KISS / BIRD KISS đặt tầng trên stroke 2px rỗng, tầng dưới tô đen đặc.",
+   "ai_prompt": "Chic K-beauty editorial typography on crisp white background: bold left-aligned uppercase black headline 'MATTE UP & YOUR HIP UP' paired with stacked hollow-outline and solid black display type 'NUDY KISS', clean magazine grid.",
+   "when": "Feed 4:5 editorial, Lookbook Nudy/Kiss, Cover 9:16 và Banner mở bán Matte Tint",
+   "dont": [
+    "KHÔNG thêm hiệu ứng 3D bóng phồng hay trái tim kiểu Glossy Lip Tint",
+    "KHÔNG bẻ cong chữ mất nét hình học sắc sảo"
+   ],
+   "ink_tone": "dark",
+   "light_stage_asset": "assets/llmt__lettering__title_dark.webp",
+   "dark_stage_asset": "assets/llmt__lettering__title_white.webp",
+   "source_font": "Tight Stacked Seoul Editorial Sans (LLMT Detail HQ)"
+  },
+  {
+   "id": "llmt_hollow_stack",
+   "text": "ORIGIN NUDY / NUDY KISS (Hollow + Solid Stack)",
+   "desc": "Khóa chữ xếp tầng đặc trưng trên ảnh mẫu Matte Tint: các dòng trên rỗng viền 2.5px, dòng dưới cùng tô đen đặc tạo chiều sâu tạp chí.",
+   "asset": "assets/llmt__lettering__hollow_stack.webp",
+   "svg": "assets/llmt__lettering__hollow_stack.svg",
+   "svg_source": "bcpp_spec_vector",
+   "svg_note": "SVG Stacked Hollow Outline + Solid Editorial Type",
+   "variants": [],
+   "svg_variants": [],
+   "font_original": "Editorial Geometric Display",
+   "recipe": "Đặt ở góc dưới phải ảnh chân dung mẫu hoặc cột phải lưới Story chia đôi.",
+   "ai_prompt": "High-fashion K-beauty editorial stacked typography reading 'NUDY KISS': top layers hollow thin outline in dusty rose, bottom layer solid matte charcoal black, crisp modern minimalism, transparent background.",
+   "when": "Ảnh mẫu Lookbook, Story 9:16, bìa giới thiệu từng sắc son lì",
+   "dont": [
+    "KHÔNG thêm bóng đổ mềm hay ánh nhũ làm mất độ sắc biên tập"
+   ],
+   "ink_tone": "dark",
+   "light_stage_asset": "assets/llmt__lettering__hollow_stack.webp",
+   "dark_stage_asset": "assets/llmt__lettering__hollow_stack_white.webp"
+  }
+ ],
+ "elements": [
+  {
+   "id": "llmt_nude_spectrum",
+   "name": "Thước Quang Phổ 11 Sắc Son Lì (#00–#10)",
+   "type": "chart",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/llmt__element__nude_spectrum.webp",
+   "desc": "Dải so sánh trực quan trọn bộ 11 sắc Longlasting Lip Matte Tint từ #00 Origin Nudy tới #10 Cashmere Nudy theo đúng mã HEX thực tế.",
+   "spec": "Đặt ngang 100% ở chân trang ảnh chọn màu hoặc slide 1:1.",
+   "when": "Bảng chọn màu 11 sắc, ảnh TMĐT 1:1",
+   "placement": "Chân trang hoặc giữa thẻ 1:1",
+   "svg": "assets/llmt__element__nude_spectrum.svg"
+  },
+  {
+   "id": "llmt_slanted_ribbon",
+   "name": "Dải băng tên shade xiên chéo (-18°)",
+   "type": "pill",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/llmt__element__slanted_ribbon.webp",
+   "svg": "assets/llmt__element__slanted_ribbon.svg",
+   "desc": "Băng màu chữ nhật xoay nghiêng -18° tô đúng HEX từng shade (Origin Nudy, First Kiss, Bird Kiss, Deep Kiss…) đặt cạnh thỏi son mờ.",
+   "spec": "Nền đúng HEX shade, chữ trắng SVN-Gilroy Bold CAPS +80 tracking.",
+   "when": "Thẻ giới thiệu màu lẻ, bảng Color Guide & Feed 3 màu",
+   "placement": "Cạnh trên-phải mỗi ô swatch hoặc thỏi son"
+  },
+  {
+   "id": "llmt_color_guide_bar",
+   "name": "Khối tiêu đề 'TINT LINE-UP / COLOR GUIDE'",
+   "type": "badge",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/llmt__element__color_guide_bar.webp",
+   "svg": "assets/llmt__element__color_guide_bar.svg",
+   "desc": "Tiêu đề 2 dòng đặc trưng của Matte Detail: dòng trên chữ hồng gạch #D87272, dòng dưới khối đặc #D87272 chữ trắng.",
+   "spec": "Đặt canh giữa mở đầu mục bảng màu 11 sắc.",
+   "when": "Mở đầu bảng swatch 11 màu hoặc carousel so sánh màu",
+   "placement": "Canh giữa đầu section Color Guide"
+  },
+  {
+   "id": "llmt_review_card",
+   "name": "Thẻ #RealReviews 5 Sao (Coupang #1)",
+   "type": "card",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/llmt__element__review_card.webp",
+   "svg": "assets/llmt__element__review_card.svg",
+   "desc": "Thẻ trích dẫn đánh giá thật trên nền xám nhạt #F4F4F4 với 5 sao hồng ★★★★★ tôn độ uy tín 7.072+ review.",
+   "spec": "Nền #F4F4F4 bo góc 16px, sao #E56878, đặt ở chân Story hoặc slide Social Proof.",
+   "when": "Bài bán hàng, social proof Coupang #1, Story chuyển đổi",
+   "placement": "Chân Story 9:16 hoặc slide 3 của Carousel"
+  },
+  {
+   "id": "llmt_product_hero",
+   "name": "Nukki sản phẩm chính — Longlasting Lip Matte Tint",
+   "type": "product",
+   "origin": "hq_psd",
+   "asset": "assets/llmt__product__hero.webp",
+   "desc": "Ảnh tách nền trong suốt (Nukki RGBA) của LIPHIP Longlasting Lip Matte Tint.",
+   "spec": "Nền trong suốt hoàn toàn, canh trục thẳng, sẵn sàng đặt lên lớp L2.",
+   "when": "Ảnh chính sàn TMĐT, Feed 4:5, Story 9:16 và bảng so sánh dòng",
+   "placement": "Trung tâm hoặc lệch trục 1/3 ở lớp L2"
+  },
+  {
+   "id": "llmt__product__l00",
+   "name": "Nukki #L00 Origin Nudy",
+   "type": "product",
+   "origin": "hq_psd",
+   "asset": "assets/llmt__product__l00.webp",
+   "desc": "Tài nguyên HQ gốc của dòng LIPHIP Longlasting Lip Matte Tint.",
+   "spec": "Nền trong suốt chuẩn alpha WebP.",
+   "when": "Dùng kèm sản phẩm chính trên Feed, Story hoặc Detail Page",
+   "placement": "Lớp L1 (vệt texture) hoặc L2 (sản phẩm) hoặc L4 (badge)"
+  },
+  {
+   "id": "llmt__texture__l00",
+   "name": "Vệt son lì #L00 Origin Nudy",
+   "type": "texture",
+   "origin": "hq_psd",
+   "asset": "assets/llmt__texture__l00.webp",
+   "desc": "Tài nguyên HQ gốc của dòng LIPHIP Longlasting Lip Matte Tint.",
+   "spec": "Nền trong suốt chuẩn alpha WebP.",
+   "when": "Dùng kèm sản phẩm chính trên Feed, Story hoặc Detail Page",
+   "placement": "Lớp L1 (vệt texture) hoặc L2 (sản phẩm) hoặc L4 (badge)"
+  },
+  {
+   "id": "llmt__product__l01",
+   "name": "Nukki #L01 Nudy Kiss",
+   "type": "product",
+   "origin": "hq_psd",
+   "asset": "assets/llmt__product__l01.webp",
+   "desc": "Tài nguyên HQ gốc của dòng LIPHIP Longlasting Lip Matte Tint.",
+   "spec": "Nền trong suốt chuẩn alpha WebP.",
+   "when": "Dùng kèm sản phẩm chính trên Feed, Story hoặc Detail Page",
+   "placement": "Lớp L1 (vệt texture) hoặc L2 (sản phẩm) hoặc L4 (badge)"
+  },
+  {
+   "id": "llmt__texture__l01",
+   "name": "Vệt son lì #L01 Nudy Kiss",
+   "type": "texture",
+   "origin": "hq_psd",
+   "asset": "assets/llmt__texture__l01.webp",
+   "desc": "Tài nguyên HQ gốc của dòng LIPHIP Longlasting Lip Matte Tint.",
+   "spec": "Nền trong suốt chuẩn alpha WebP.",
+   "when": "Dùng kèm sản phẩm chính trên Feed, Story hoặc Detail Page",
+   "placement": "Lớp L1 (vệt texture) hoặc L2 (sản phẩm) hoặc L4 (badge)"
+  },
+  {
+   "id": "llmt__product__l05",
+   "name": "Nukki #L05 Deep Kiss (Hero)",
+   "type": "product",
+   "origin": "hq_psd",
+   "asset": "assets/llmt__product__l05.webp",
+   "desc": "Tài nguyên HQ gốc của dòng LIPHIP Longlasting Lip Matte Tint.",
+   "spec": "Nền trong suốt chuẩn alpha WebP.",
+   "when": "Dùng kèm sản phẩm chính trên Feed, Story hoặc Detail Page",
+   "placement": "Lớp L1 (vệt texture) hoặc L2 (sản phẩm) hoặc L4 (badge)"
+  },
+  {
+   "id": "llmt__texture__l05",
+   "name": "Vệt son lì #L05 Deep Kiss",
+   "type": "texture",
+   "origin": "hq_psd",
+   "asset": "assets/llmt__texture__l05.webp",
+   "desc": "Tài nguyên HQ gốc của dòng LIPHIP Longlasting Lip Matte Tint.",
+   "spec": "Nền trong suốt chuẩn alpha WebP.",
+   "when": "Dùng kèm sản phẩm chính trên Feed, Story hoặc Detail Page",
+   "placement": "Lớp L1 (vệt texture) hoặc L2 (sản phẩm) hoặc L4 (badge)"
+  },
+  {
+   "id": "llmt__product__l08",
+   "name": "Nukki #L08 Warm Hug",
+   "type": "product",
+   "origin": "hq_psd",
+   "asset": "assets/llmt__product__l08.webp",
+   "desc": "Tài nguyên HQ gốc của dòng LIPHIP Longlasting Lip Matte Tint.",
+   "spec": "Nền trong suốt chuẩn alpha WebP.",
+   "when": "Dùng kèm sản phẩm chính trên Feed, Story hoặc Detail Page",
+   "placement": "Lớp L1 (vệt texture) hoặc L2 (sản phẩm) hoặc L4 (badge)"
+  },
+  {
+   "id": "llmt__product__l10",
+   "name": "Nukki #L10 Cashmere Nudy",
+   "type": "product",
+   "origin": "hq_psd",
+   "asset": "assets/llmt__product__l10.webp",
+   "desc": "Tài nguyên HQ gốc của dòng LIPHIP Longlasting Lip Matte Tint.",
+   "spec": "Nền trong suốt chuẩn alpha WebP.",
+   "when": "Dùng kèm sản phẩm chính trên Feed, Story hoặc Detail Page",
+   "placement": "Lớp L1 (vệt texture) hoặc L2 (sản phẩm) hoặc L4 (badge)"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "llmt_feed_4x5",
+   "name": "Bố cục Feed 4:5 — Editorial Split & Dải Băng Xiên -18°",
+   "format": "4x5",
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "baseline": 8,
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ],
+    "formula": "48 + 12×60 + 11×24 + 48 = 1080 px"
+   },
+   "ref": "templates/feed_4x5.webp",
+   "rules": [
+    "L0/L1: Nền trắng #FFFFFF hoặc xám nhẹ #F4F4F4, dùng đường kẻ đen mảnh phân khu rõ ràng như tạp chí thời trang.",
+    "L2: Thỏi son vuông mờ + vệt son lì chải phẳng (không làm bóng ướt như Glossy).",
+    "L3/L4: Chữ IN HOA đen sắc nét, chữ 2 tầng rỗng/đặc, và băng màu xiên chéo -18° đúng HEX từng shade."
+   ],
+   "zones": [
+    {
+     "name": "Khối Trái: Headline Đen/Đỏ + Vệt Son + Nukki",
+     "layer": 2,
+     "x": 0.0,
+     "y": 0.0,
+     "w": 0.487,
+     "h": 0.548,
+     "px": [
+      0,
+      0,
+      526,
+      740
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "MATTE UP & YOUR HIP UP LIPTINT + llmt__product__l01"
+    },
+    {
+     "name": "Khối Phải: Chân Dung Mẫu + Chữ Xếp Tầng Rỗng/Đặc",
+     "layer": 2,
+     "x": 0.487,
+     "y": 0.0,
+     "w": 0.513,
+     "h": 0.548,
+     "px": [
+      526,
+      0,
+      554,
+      740
+     ],
+     "grid_cols": "cột 7–12",
+     "content": "Ảnh mẫu editorial + NUDY KISS hollow/solid"
+    },
+    {
+     "name": "Thanh Kẻ Đen & Nhãn TINT LINE-UP",
+     "layer": 3,
+     "x": 0.052,
+     "y": 0.569,
+     "w": 0.896,
+     "h": 0.046,
+     "px": [
+      56,
+      768,
+      968,
+      62
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "COUPANG #1 MATTE LIP · 11 SHADES"
+    },
+    {
+     "name": "Lưới 3 Thẻ Màu Kèm Ruy-băng Nghiêng -18°",
+     "layer": 2,
+     "x": 0.052,
+     "y": 0.628,
+     "w": 0.896,
+     "h": 0.329,
+     "px": [
+      56,
+      848,
+      968,
+      444
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "#00 Origin Nudy · #01 Nudy Kiss · #05 Deep Kiss"
+    }
+   ]
+  },
+  {
+   "id": "llmt_story_9x16",
+   "name": "Bố cục Story 9:16 — Chữ Rỗng/Đặc NUDY KISS & #RealReviews",
+   "format": "9x16",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "baseline": 8,
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ],
+    "formula": "120 + 6×108 + 5×24 + 192 = 1080 px"
+   },
+   "ref": "templates/story_9x16.webp",
+   "rules": [
+    "Tối đa 2 điểm nhấn (khối chữ rỗng/đặc NUDY KISS + 3 thẻ màu chân trang + thanh #RealReviews ★★★★★).",
+    "Nền trắng #FFFFFF + chữ đen #231F20 + điểm nhấn đỏ gạch #C8434E/#D87272. Không dùng nền hồng kẹo ngọt quá mức của Glossy."
+   ],
+   "zones": [
+    {
+     "name": "Headline Tạp Chí & Logo Đen",
+     "layer": 3,
+     "x": 0.089,
+     "y": 0.149,
+     "w": 0.822,
+     "h": 0.068,
+     "px": [
+      96,
+      286,
+      888,
+      130
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "MATTE UP & YOUR HIP UP + Logo đen"
+    },
+    {
+     "name": "Khung Chia Đôi Mẫu × Chữ Xếp Tầng + 3 Thỏi",
+     "layer": 2,
+     "x": 0.089,
+     "y": 0.227,
+     "w": 0.822,
+     "h": 0.323,
+     "px": [
+      96,
+      436,
+      888,
+      620
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "Mẫu trái · NUDY KISS + 3 thỏi Nudy phải"
+    },
+    {
+     "name": "3 Ô Màu Nudy & Thẻ #RealReviews ★★★★★",
+     "layer": 3,
+     "x": 0.089,
+     "y": 0.562,
+     "w": 0.822,
+     "h": 0.258,
+     "px": [
+      96,
+      1080,
+      888,
+      496
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "#00 · #01 · #10 + Coupang #1 7.072+ đánh giá"
+    }
+   ]
+  },
+  {
+   "id": "llmt_ecom_1x1",
+   "name": "Bố cục 1:1 — Thước Quang Phổ 11 Sắc Son Lì & Trio BEST Nudy",
+   "format": "1x1",
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "baseline": 8,
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ],
+    "formula": "48 + 12×60 + 11×24 + 48 = 1080 px"
+   },
+   "ref": "templates/card_1x1.webp",
+   "rules": [
+    "Mẫu vuông 1:1 chuyên biệt của riêng dòng LIPHIP Longlasting Lip Matte Tint — trưng bày sản phẩm sạch kết hợp infographic & mã màu đặc trưng.",
+    "Bám lưới 12 cột 8 px (biên 48 px), sẵn sàng xuất ảnh sàn TMĐT, Carousel Instagram hoặc Catalog sản phẩm."
+   ],
+   "zones": [
+    {
+     "name": "Thanh Header Kẻ Đen & Nhãn Coupang #1",
+     "layer": 4,
+     "x": 0.048,
+     "y": 0.039,
+     "w": 0.904,
+     "h": 0.052,
+     "px": [
+      52,
+      42,
+      976,
+      56
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "Logo đen trái · badge đỏ 4.5G phải"
+    },
+    {
+     "name": "Headline 11 SHADES & Review ★★★★★",
+     "layer": 3,
+     "x": 0.048,
+     "y": 0.119,
+     "w": 0.481,
+     "h": 0.574,
+     "px": [
+      52,
+      128,
+      520,
+      620
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "MATTE UP & 11 SHADES + 7.072+ Reviews"
+    },
+    {
+     "name": "Trio 3 Thỏi Matte (#00 · #01 · #05)",
+     "layer": 2,
+     "x": 0.552,
+     "y": 0.119,
+     "w": 0.4,
+     "h": 0.574,
+     "px": [
+      596,
+      128,
+      432,
+      620
+     ],
+     "grid_cols": "cột 7–12",
+     "content": "3 thỏi đứng trên nền #FAF7F7"
+    },
+    {
+     "name": "Thước Quang Phổ 11 Sắc Son (#00–#10)",
+     "layer": 3,
+     "x": 0.048,
+     "y": 0.722,
+     "w": 0.904,
+     "h": 0.231,
+     "px": [
+      52,
+      780,
+      976,
+      250
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "llmt__element__nude_spectrum.webp"
+    }
+   ]
+  }
+ ],
+ "graphic_system": {
+  "dna": "Modern Editorial Chic Matte: tối giản sắc nét trên nền trắng tinh khiết, tương phản đen #231F20 × đỏ gạch #C8434E/#D87272, tạo cá tính bằng chữ 2 tầng rỗng/đặc (Hollow + Solid Type), dải băng shade xiên chéo -18° và thẻ khối màu swatch 2 cột.",
+  "density": {
+   "9x16": "Tối đa 2 điểm nhấn (khối chữ rỗng/đặc NUDY KISS + 3 thẻ màu chân trang + thanh #RealReviews ★★★★★).",
+   "4x5": "Chia nửa trên editorial (Headline trái × Model phải) + đường kẻ đen 2px + 3 thẻ thỏi son có băng xiên chéo ở nửa dưới.",
+   "1x1": "Nền trắng tinh + thỏi vuông mờ kèm vệt kem lì + 1 dải băng xiên tên màu.",
+   "16x9": "Bìa ngang tạp chí: chữ MATTE UP & YOUR HIP UP trái + dàn 11 màu hoặc chân dung mẫu phải."
+  },
+  "layer_rules": [
+   "L0/L1: Nền trắng #FFFFFF hoặc xám nhẹ #F4F4F4, dùng đường kẻ đen mảnh phân khu rõ ràng như tạp chí thời trang.",
+   "L2: Thỏi son vuông mờ + vệt son lì chải phẳng (không làm bóng ướt như Glossy).",
+   "L3/L4: Chữ IN HOA đen sắc nét, chữ 2 tầng rỗng/đặc, và băng màu xiên chéo -18° đúng HEX từng shade."
+  ],
+  "surface_pairing": "Nền trắng #FFFFFF + chữ đen #231F20 + điểm nhấn đỏ gạch #C8434E/#D87272. Không dùng nền hồng kẹo ngọt quá mức của Glossy.",
+  "recommended_combos": [
+   "Feed 4:5 Editorial: MATTE UP headline trái + mẫu kèm chữ rỗng/đặc NUDY KISS phải + 3 thẻ dải băng xiên chéo dưới.",
+   "Social Proof Carousel: CHECK 01–05 (chống lem khẩu trang) + thẻ #RealReviews ★★★★★."
+  ],
+  "forbidden": [
+   "KHÔNG dùng chữ 3D phồng bóng hay trái tim airbrush hồng của dòng Glossy Lip Tint.",
+   "KHÔNG đặt sai tên shade cũ (#00 phải là Origin Nudy, #01 là (Pink) Nudy Kiss, #10 là Cashmere Nudy)."
+  ]
+ },
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "llmt__product__hero.webp"
+   ],
+   "note": "Mẫu Feed 4:5 bám lưới 12 cột 8 px, sẵn sàng thay ảnh & mã màu"
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "llmt__product__hero.webp"
+   ],
+   "note": "Mẫu Story / Reels 9:16 bám hộp an toàn x 120–888, y 288–1248"
+  },
+  {
+   "id": "card_1x1",
+   "format": "1x1",
+   "html": "templates/card_1x1.html",
+   "uses": [
+    "llmt__product__hero.webp"
+   ],
+   "note": "Bố cục 1:1 — Thước Quang Phổ 11 Sắc Son Lì & Trio BEST Nudy"
+  }
+ ],
+ "refs": [
+  {
+   "file": "refs/llmt__ref__clean_model_birdkiss.webp",
+   "shows": "HQ Brand Model sạch (không chữ): Mẫu thoa #03 Bird Kiss ánh sáng tạp chí"
+  },
+  {
+   "file": "refs/llmt__ref__clean_group_lineup.webp",
+   "shows": "HQ Concept Studio sạch: Dàn thỏi son lì vỏ nhám mờ xếp đội hình"
+  },
+  {
+   "file": "refs/llmt__ref__hq_hero_editorial.webp",
+   "shows": "HQ Detail EN Hero: bố cục MATTE UP & YOUR HIP UP + BEST Nudy Trio"
+  },
+  {
+   "file": "refs/llmt__ref__hq_slanted_ribbons.webp",
+   "shows": "HQ Detail EN: Dải băng xiên chéo cạnh chai son mờ (First Kiss, Bird Kiss, French Kiss)"
+  },
+  {
+   "file": "refs/llmt__ref__hq_stacked_outline_type.webp",
+   "shows": "HQ Detail EN: Chữ lặp 2 tầng rỗng/đặc NUDY KISS & BIRD KISS cạnh ảnh mẫu"
+  },
+  {
+   "file": "refs/llmt__ref__hq_lip_heart_matrix.webp",
+   "shows": "HQ Detail KO: Bảng so sánh 3 dòng son LIPHIP bằng hàng trái tim ♥"
+  },
+  {
+   "file": "refs/llmt__ref__deck_hero.webp",
+   "shows": "Hero spread EN Brand Intro p07 — bục trắng + 11 swatch tròn trên nền hồng pastel"
+  },
+  {
+   "file": "refs/llmt__ref__deck_points.webp",
+   "shows": "EN Brand Intro p08 — 6 key points & bảng 11 môi"
+  },
+  {
+   "file": "refs/llmt__ref__concept_group.webp",
+   "shows": "Concept shot nhóm thỏi son xếp hàng trên nền hồng đào"
+  },
+  {
+   "file": "refs/llmt__ref__swatch_chart_11.webp",
+   "shows": "Bảng 11 màu swatch môi chuẩn catalog (#00–#10)"
+  },
+  {
+   "file": "refs/llmt__ref__sku_l05.webp",
+   "shows": "Ảnh SKU chuẩn thỏi + cọ + vệt chất son #L05 Deep Kiss"
+  },
+  {
+   "file": "refs/llmt__ref__detail_hero.webp",
+   "shows": "Đầu trang detail page chuẩn HQ \"MATTE UP & YOUR HIP UP\""
+  }
+ ],
+ "do": [
+  "Duy trì bố cục tạp chí sắc nét: nền trắng tinh #FFFFFF + đường kẻ ngang đen 2px + chữ đen/đỏ tương phản cao.",
+  "Đặt ruy-băng nghiêng -18° đúng mã HEX sắc son bên phải thân thỏi son để toàn bộ tên màu đọc rõ 100% không bị nắp trong che.",
+  "Kết hợp vệt chất son lì mịn thật phía sau thỏi son thân nhám (frosted matte tube) để nhấn cảm giác Slim-Fit không khô môi.",
+  "Dẫn chứng bằng thẻ #RealReviews ★★★★★ (Coupang #1 · 7.072+ đánh giá) làm điểm neo tin cậy.",
+  "Dùng đúng tên màu HQ chuẩn: #00 Origin Nudy, #01 (Pink) Nudy Kiss, #05 Deep Kiss, #10 Cashmere Nudy (dung tích 4.5g)."
+ ],
+ "dont": [
+  "KHÔNG dùng tên màu cũ sai lệch ('Peach Kiss', 'Lovely Kiss', 'Cream Nude') hay ghi sai dung tích 3.5g.",
+  "KHÔNG dùng hiệu ứng chữ 3D phồng hay trái tim Y2K của dòng Glossy lên dòng Matte editorial.",
+  "KHÔNG để ruy-băng nghiêng bị thân thỏi son che mất chữ cái đầu tên màu.",
+  "KHÔNG phủ nền quá nhiều màu pastel sến làm mất khí chất 'Chic Matte' đen-trắng-đỏ."
+ ],
+ "imagery": {
+  "lighting": "Ánh sáng studio sạch, hơi tương phản editorial làm nổi bề mặt lì mịn mượt (velvet-matte) không bết rãnh môi.",
+  "model": "Chân dung cận mặt sắc sảo, thần thái tự tin 'My Looks, My Rules' trên nền trắng/be nhạt.",
+  "props": "Vệt son lì quẹt chéo tạo texture mịn như nhung, thỏi son trụ vuông nhám mờ lộ sắc son thật.",
+  "composition": "Chia cột bất đối xứng 48/52 (Typography + Nukki trái × Chân dung chữ xếp tầng phải), lưới 3 cột sắc son gọn gàng.",
+  "color_grading": "Trung tính sạch, giữ chính xác độ trầm ấm của nhóm Nudy (#00/#01/#10) và độ sâu của nhóm Kiss (#04/#05)."
+ },
+ "copy_voice": "Tự tin, sắc sảo, hiện đại chuẩn #1 Coupang Matte Lip. Hook chuẩn: 'Lì mịn không lem khẩu trang — #1 Coupang với 7.072+ đánh giá ★★★★★' · 'MATTE UP & YOUR HIP UP · 11 sắc lì từ Nudy MLBB đến Deep Cherry'.",
+ "resolved_decisions": [
+  {
+   "topic": "Chốt tên 11 sắc son & dung tích 4.5g chuẩn HQ",
+   "decision": "Sửa toàn bộ tên shade theo Detail Page KO chính thức: #00 Origin Nudy, #01 (Pink) Nudy Kiss, #02 First Kiss, #03 Bird Kiss, #04 French Kiss, #05 Deep Kiss, #06–#09 Hug, #10 Cashmere Nudy (4.5g).",
+   "source": "liphip-longlasting-lip-matte-tint_detail-ko_01.jpg + L00/L10 Detail KO"
+  }
+ ],
+ "open": [],
+ "shades_note": "11 sắc son lì mịn nhẹ bán chạy #1 Coupang Matte Lip (7.072+ đánh giá, 4.5g): gồm nhóm BEST Nudy (#00 Origin Nudy, #01 (Pink) Nudy Kiss, #10 Cashmere Nudy), nhóm Kiss rực rỡ (#02–#05) và nhóm Hug trầm ấm (#06–#09).",
+ "hex_priority_rule": "Thứ tự màu LLMT: (1) Tương phản biên tập kinh điển: Trắng tinh khiết #FFFFFF × Đen mực #231F20 × Đỏ nhấn #C8434E → (2) Dải ruy-băng nghiêng -18° dùng ĐÚNG mã HEX của từng sắc son (#00–#10) → (3) Nền xám thẻ review #F4F4F4.",
+ "campaign_lettering_rule": "Dòng Matte Tint mang ngôn ngữ tạp chí Modern Editorial Chic: headline đen gãy góc 3 tầng 'MATTE UP & YOUR HIP UP / LIPTINT' phối chữ xếp tầng rỗng viền + đặc 'NUDY KISS' và ruy-băng nghiêng -18° đúng màu từng shade. Tuyệt đối không dùng hiệu ứng 3D bóng bẩy của dòng Glossy."
+}

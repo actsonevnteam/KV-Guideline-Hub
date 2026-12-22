@@ -1,0 +1,305 @@
+{
+  "brand": "LIPHIP",
+  "slug": "liphip",
+  "version": "v4",
+  "release_tag": "v4-20261202",
+  "total_files": 29,
+  "total_raw_bytes": 5439328,
+  "zip_name": "LIPHIP-Fonts-v4.zip",
+  "zip_bytes": 2486252,
+  "zip_sha256": "4795b358e9438892d4995e1d3497f4b2ed688705e449a9bcdf10313ca6a8b26b",
+  "zip_url": "https://github.com/actsonevnteam/KV-Guideline-Hub/releases/download/v4-20261202/LIPHIP-Fonts-v4.zip",
+  "drive_backup_url": "https://drive.google.com/drive/folders/1s6lPPoZ-pt8htwmmoHaI5YdDxVJKUeix",
+  "fonts": [
+    {
+      "file": "SFUBaskervilleBookRegular.TTF",
+      "path": "fonts/SFUBaskervilleBookRegular.TTF",
+      "family": "SFU Baskerville Book",
+      "bytes": 113700,
+      "missing_vn": 0,
+      "roles": "brand: editorial display serif (My Looks, My Rules / Point 01); lpg, bpp, tgs: editorial section titles",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "SFUBaskervilleBookItalic.TTF",
+      "path": "fonts/SFUBaskervilleBookItalic.TTF",
+      "family": "SFU Baskerville Book",
+      "bytes": 114476,
+      "missing_vn": 0,
+      "roles": "brand: italic editorial kicker (Hey! We are LIPHIP); llmt, glt: mood italic accents",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "SFUBaskervilleBookMedium.TTF",
+      "path": "fonts/SFUBaskervilleBookMedium.TTF",
+      "family": "SFU Baskerville Book",
+      "bytes": 115636,
+      "missing_vn": 0,
+      "roles": "brand: serif display headline; mcc, bpp: editorial subhead",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "SFUBaskervilleBookMediumItalic.TTF",
+      "path": "fonts/SFUBaskervilleBookMediumItalic.TTF",
+      "family": "SFU Baskerville Book",
+      "bytes": 114596,
+      "missing_vn": 0,
+      "roles": "brand: serif quote / campaign highlight",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "BeVietnamPro-Thin.ttf",
+      "path": "fonts/BeVietnamPro-Thin.ttf",
+      "family": "Be Vietnam Pro",
+      "bytes": 125692,
+      "missing_vn": 0,
+      "roles": "subtle spec labels & captions",
+      "external_url": "https://fonts.google.com/specimen/Be+Vietnam+Pro",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "BeVietnamPro-ExtraLight.ttf",
+      "path": "fonts/BeVietnamPro-ExtraLight.ttf",
+      "family": "Be Vietnam Pro",
+      "bytes": 133132,
+      "missing_vn": 0,
+      "roles": "airy editorial subtitles & watermarks",
+      "external_url": "https://fonts.google.com/specimen/Be+Vietnam+Pro",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "BeVietnamPro-Light.ttf",
+      "path": "fonts/BeVietnamPro-Light.ttf",
+      "family": "Be Vietnam Pro",
+      "bytes": 135444,
+      "missing_vn": 0,
+      "roles": "brand, bpp, tgs: light body & footnotes",
+      "external_url": "https://fonts.google.com/specimen/Be+Vietnam+Pro",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "BeVietnamPro-Regular.ttf",
+      "path": "fonts/BeVietnamPro-Regular.ttf",
+      "family": "Be Vietnam Pro",
+      "bytes": 131660,
+      "missing_vn": 0,
+      "roles": "brand & all lines: primary body copy (replaces Pretendard-Regular / SDGothicNeo-Rg)",
+      "external_url": "https://fonts.google.com/specimen/Be+Vietnam+Pro",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "BeVietnamPro-Medium.ttf",
+      "path": "fonts/BeVietnamPro-Medium.ttf",
+      "family": "Be Vietnam Pro",
+      "bytes": 134668,
+      "missing_vn": 0,
+      "roles": "brand & all lines: shade descriptions & UI pills",
+      "external_url": "https://fonts.google.com/specimen/Be+Vietnam+Pro",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "BeVietnamPro-SemiBold.ttf",
+      "path": "fonts/BeVietnamPro-SemiBold.ttf",
+      "family": "Be Vietnam Pro",
+      "bytes": 135420,
+      "missing_vn": 0,
+      "roles": "brand & all lines: subheadlines & shade names",
+      "external_url": "https://fonts.google.com/specimen/Be+Vietnam+Pro",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "BeVietnamPro-Bold.ttf",
+      "path": "fonts/BeVietnamPro-Bold.ttf",
+      "family": "Be Vietnam Pro",
+      "bytes": 139012,
+      "missing_vn": 0,
+      "roles": "brand & all lines: Vietnamese headlines & hashtags (replaces Pretendard-Bold / GmarketSansBold)",
+      "external_url": "https://fonts.google.com/specimen/Be+Vietnam+Pro",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "BeVietnamPro-BoldItalic.ttf",
+      "path": "fonts/BeVietnamPro-BoldItalic.ttf",
+      "family": "Be Vietnam Pro",
+      "bytes": 136544,
+      "missing_vn": 0,
+      "roles": "emphasized callouts & campaign highlights",
+      "external_url": "https://fonts.google.com/specimen/Be+Vietnam+Pro",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "BeVietnamPro-ExtraBold.ttf",
+      "path": "fonts/BeVietnamPro-ExtraBold.ttf",
+      "family": "Be Vietnam Pro",
+      "bytes": 138372,
+      "missing_vn": 0,
+      "roles": "hero impact statements & KPI numbers",
+      "external_url": "https://fonts.google.com/specimen/Be+Vietnam+Pro",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "BeVietnamPro-Black.ttf",
+      "path": "fonts/BeVietnamPro-Black.ttf",
+      "family": "Be Vietnam Pro",
+      "bytes": 141312,
+      "missing_vn": 0,
+      "roles": "display badges (NEW / BEST / HOT / CHECK 01)",
+      "external_url": "https://fonts.google.com/specimen/Be+Vietnam+Pro",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "DFVN SVN-Gilroy Light.otf",
+      "path": "fonts/DFVN SVN-Gilroy Light.otf",
+      "family": "SVN-Gilroy",
+      "bytes": 97304,
+      "missing_vn": 0,
+      "roles": "clean geometric spec lines",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "DFVN SVN-Gilroy Medium.otf",
+      "path": "fonts/DFVN SVN-Gilroy Medium.otf",
+      "family": "SVN-Gilroy",
+      "bytes": 100732,
+      "missing_vn": 0,
+      "roles": "brand & showcard: bilingual subtitles & key-point pills",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "DFVN SVN-Gilroy SemiBold.otf",
+      "path": "fonts/DFVN SVN-Gilroy SemiBold.otf",
+      "family": "SVN-Gilroy",
+      "bytes": 101664,
+      "missing_vn": 0,
+      "roles": "brand & all lines: product titles & EN line-up headings",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "DFVN SVN-Gilroy SemiBold Italic.otf",
+      "path": "fonts/DFVN SVN-Gilroy SemiBold Italic.otf",
+      "family": "SVN-Gilroy",
+      "bytes": 102660,
+      "missing_vn": 0,
+      "roles": "dynamic slanted callouts & swatches",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "DFVN SVN-Gilroy Bold.otf",
+      "path": "fonts/DFVN SVN-Gilroy Bold.otf",
+      "family": "SVN-Gilroy",
+      "bytes": 102104,
+      "missing_vn": 0,
+      "roles": "brand & showcard: bold display titles (replaces Paperlogy-7Bold / GmarketSansBold)",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "DFVN SVN-Gilroy Bold Italic.otf",
+      "path": "fonts/DFVN SVN-Gilroy Bold Italic.otf",
+      "family": "SVN-Gilroy",
+      "bytes": 104924,
+      "missing_vn": 0,
+      "roles": "energetic campaign hooks & badges",
+      "external_url": null,
+      "external_label": null
+    },
+    {
+      "file": "Montserrat-Regular.ttf",
+      "path": "fonts/Montserrat-Regular.ttf",
+      "family": "Montserrat",
+      "bytes": 197976,
+      "missing_vn": 0,
+      "roles": "EN specs, barcode/volume labels & numeric callouts",
+      "external_url": "https://fonts.google.com/specimen/Montserrat",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "Montserrat-Medium.ttf",
+      "path": "fonts/Montserrat-Medium.ttf",
+      "family": "Montserrat",
+      "bytes": 198104,
+      "missing_vn": 0,
+      "roles": "EN eyebrows, KPIs & campaign dates",
+      "external_url": "https://fonts.google.com/specimen/Montserrat",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "NotoSans-Regular.ttf",
+      "path": "fonts/NotoSans-Regular.ttf",
+      "family": "Noto Sans",
+      "bytes": 556216,
+      "missing_vn": 0,
+      "roles": "multi-script UI & JP/EN bilingual captions",
+      "external_url": "https://fonts.google.com/specimen/Noto+Sans",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "NotoSans-Medium.ttf",
+      "path": "fonts/NotoSans-Medium.ttf",
+      "family": "Noto Sans",
+      "bytes": 555264,
+      "missing_vn": 0,
+      "roles": "multi-script labels",
+      "external_url": "https://fonts.google.com/specimen/Noto+Sans",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "NotoSans-SemiBold.ttf",
+      "path": "fonts/NotoSans-SemiBold.ttf",
+      "family": "Noto Sans",
+      "bytes": 556932,
+      "missing_vn": 0,
+      "roles": "multi-script headings",
+      "external_url": "https://fonts.google.com/specimen/Noto+Sans",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "NotoSans-Bold.ttf",
+      "path": "fonts/NotoSans-Bold.ttf",
+      "family": "Noto Sans",
+      "bytes": 557380,
+      "missing_vn": 0,
+      "roles": "multi-script emphasis",
+      "external_url": "https://fonts.google.com/specimen/Noto+Sans",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "Roboto-Condensed.ttf",
+      "path": "fonts/Roboto-Condensed.ttf",
+      "family": "Roboto Condensed",
+      "bytes": 158284,
+      "missing_vn": 0,
+      "roles": "e-commerce OFFICIAL STORE lockup subline",
+      "external_url": "https://fonts.google.com/specimen/Roboto+Condensed",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "Roboto-BoldCondensed.ttf",
+      "path": "fonts/Roboto-BoldCondensed.ttf",
+      "family": "Roboto Condensed",
+      "bytes": 161308,
+      "missing_vn": 0,
+      "roles": "e-commerce OFFICIAL STORE lockup headline",
+      "external_url": "https://fonts.google.com/specimen/Roboto+Condensed",
+      "external_label": "Google Fonts"
+    },
+    {
+      "file": "NotoSansCJKkr-Regular.latin-vi.otf",
+      "path": "fonts/NotoSansCJKkr-Regular.latin-vi.otf",
+      "family": "Noto Sans CJK KR",
+      "bytes": 78812,
+      "missing_vn": 0,
+      "roles": "Korean product name & HQ source reference (KR)",
+      "external_url": "https://fonts.google.com/specimen/Noto+Sans+KR",
+      "external_label": "Google Fonts · Noto Sans KR"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 280" width="800" height="280">
+  <rect x="8" y="8" width="784" height="264" rx="20" fill="#EAF5FA" stroke="#C5E4F2" stroke-width="2"/>
+  <g transform="translate(72,44)">
+    <rect x="18" y="0" width="54" height="32" rx="4" fill="#FFFFFF" stroke="#152E54" stroke-width="3"/>
+    <rect x="6" y="34" width="78" height="156" rx="10" fill="#FFFFFF" stroke="#152E54" stroke-width="3"/>
+    <rect x="11" y="46" width="68" height="139" rx="6" fill="#1D94C8" opacity="0.88"/>
+    <text x="45" y="124" text-anchor="middle" font-family="'SVN-Gilroy',sans-serif" font-weight="800" font-size="24" fill="#FFFFFF">95%</text>
+  </g>
+  <g transform="translate(206,72)" font-family="'Be Vietnam Pro',sans-serif">
+    <rect width="230" height="34" rx="17" fill="#152E54"/>
+    <text x="115" y="23" text-anchor="middle" font-weight="700" font-size="15" fill="#FFFFFF">HIGH CONCENTRATION</text>
+    <text y="76" font-family="'SVN-Gilroy',sans-serif" font-weight="800" font-size="33" fill="#152E54">Chiết Xuất Men Bia 95%</text>
+    <text y="114" font-size="16" fill="#37567A">Phức hợp 49 thành phần lành tính chuẩn EVE VEGAN Pháp</text>
+    <text y="144" font-weight="700" font-size="15.5" fill="#1D94C8">#Peptide 3 loại · #Biotin · #Đậu đen · #Rau má · #pH nước mắt</text>
+  </g>
+</svg>

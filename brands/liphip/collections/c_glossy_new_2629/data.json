@@ -1,0 +1,539 @@
+{
+ "schema": "kv-v2",
+ "brand": "LIPHIP",
+ "kind": "collection",
+ "id": "c_glossy_new_2629",
+ "name": "Glossy Melting Extension (L26–L29)",
+ "product_type": "đợt màu mở rộng Glossy Lip Tint 4 sắc độ mới (L26–L29)",
+ "use_when": "Thiết kế chiến dịch ra mắt và giới thiệu 4 màu mở rộng mới của Glossy Lip Tint (#L26 Nude Peach, #L27 Fig Compote, #L28 Jujube Melting, #L29 Nude Mauve); tuân theo hệ chai viên nang & font của line glt.",
+ "aliases": [
+  "Glossy Melting",
+  "Glossy New Colors",
+  "L26-L29",
+  "9 Colors Glossy",
+  "L26 Nude Peach",
+  "L27 Fig Compote",
+  "L28 Jujube Melting",
+  "L29 Nude Mauve",
+  "누드피치",
+  "픽콤포트",
+  "주주베멜팅",
+  "누드모브",
+  "신규 4색"
+ ],
+ "applies_to_lines": [
+  "glt"
+ ],
+ "shades": [
+  {
+   "code": "L26",
+   "name": "Nude Peach",
+   "hex": "#C9533D",
+   "hex_from": "LIPHIP HQ (c_glossy_new_2629)"
+  },
+  {
+   "code": "L27",
+   "name": "Fig Compote",
+   "hex": "#CC6269",
+   "hex_from": "LIPHIP HQ (c_glossy_new_2629)"
+  },
+  {
+   "code": "L28",
+   "name": "Jujube Melting",
+   "hex": "#D45A5C",
+   "hex_from": "LIPHIP HQ (c_glossy_new_2629)"
+  },
+  {
+   "code": "L29",
+   "name": "Nude Mauve",
+   "hex": "#C75F6C",
+   "hex_from": "LIPHIP HQ (c_glossy_new_2629)"
+  }
+ ],
+ "story": "Đợt màu mở rộng nâng tổng bảng màu Glossy Lip Tint từ 5 sắc độ rực rỡ lên 9 sắc độ toàn diện, bổ sung gam trái cây chín mọng & nude trầm thời thượng (#L26 Nude Peach, #L27 Fig Compote, #L28 Jujube Melting, #L29 Nude Mauve). Tinh thần ấm áp, sâu lắng và trưởng thành hơn so với nhóm màu pop L21–L25.",
+ "mood_keywords": [
+  "Trái cây chín mọng",
+  "Sung & táo tàu tan chảy",
+  "Mauve trầm quyến rũ",
+  "Ánh bóng sâu lắng"
+ ],
+ "signature": [
+  "Kế thừa trọn vẹn thế giới Y2K Dreamy Balloon Jelly của Glossy Lip Tint: chữ 3D phồng bóng 'MELTING L26 — L29' có vòng quỹ đạo trắng, nút 3D 'NEW 4 COLORS' và 2 trái tim airbrush hồng blur mềm",
+  "Tập trung 4 thẻ swatch cận môi bóng bo góc lớn viền hồng #FFB5C8 cho 4 sắc tan chảy mở rộng (#L26 Nude Peach · #L27 Fig Compote · #L28 Jujube Melting · #L29 Nude Mauve)",
+  "Dải băng đỏ ticker tape 'NEW MELTING GLOSSY ✦ #L26–#L29' chạy ngang mép đáy kết nối đồng bộ với dòng cốt lõi glt"
+ ],
+ "sources": [
+  {
+   "file": "LIPHIP_BRAND_KIT/02_Brand_Introduction_&_Guideline/liphip_brand-intro-global-ko-261218-v8_01.pdf",
+   "what": "Chiến dịch & dữ liệu bán hàng chính thức từ HQ LIPHIP"
+  },
+  {
+   "file": "LIPHIP_BRAND_KIT/Product Descriptions & Displays",
+   "what": "Banner chiến dịch, phối lớp và quy chuẩn quầy kệ"
+  }
+ ],
+ "palette": [
+  {
+   "role": "màu nhấn",
+   "hex": "#FA5879",
+   "from": "3D Bubble MELTING L26–L29 Body",
+   "use": "Hồng dâu 3D bóng bay kế thừa trọn DNA của dòng Glossy Lip Tint"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#D7233B",
+   "from": "Red Ticker Strip & NEW 4 COLORS Pill",
+   "use": "Đỏ mọng cho băng chạy đáy trang và nút 3D NEW 4 COLORS"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFE2EC",
+   "from": "Y2K Candy Blush Top Stage",
+   "use": "Hồng kẹo Y2K mờ mềm làm nổi trái tim 3D airbrush"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFF5F8",
+   "from": "Melting Mid-Stage Blush Milk",
+   "use": "Hồng sữa nhẹ giúp 4 thẻ cận môi bóng sắc nét tuyệt đối"
+  },
+  {
+   "role": "viền",
+   "hex": "#FFB5C8",
+   "from": "4 Swatch Cards Rounded Border",
+   "use": "Viền hồng phấn 2px bo góc 26px cho lưới 2×2 swatch mới"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#C9533D",
+   "from": "#L26 Nude Peach",
+   "use": "Đào trầm ấm tan chảy"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#CC6269",
+   "from": "#L27 Fig Compote",
+   "use": "Hồng sung chín dịu ngọt"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#D45A5C",
+   "from": "#L28 Jujube Melting",
+   "use": "Đỏ táo tàu tan chảy"
+  },
+  {
+   "role": "tông màu (shade)",
+   "hex": "#C75F6C",
+   "from": "#L29 Nude Mauve",
+   "use": "Hồng tím mauve thời thượng"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Melting 3D Bubble Pink",
+   "angle": 180,
+   "stops": [
+    [
+     "#FFA5BC",
+     0
+    ],
+    [
+     "#F9577C",
+     45
+    ],
+    [
+     "#D42652",
+     100
+    ]
+   ],
+   "from": "c_glossy_new_2629 3D Lettering"
+  },
+  {
+   "name": "Y2K Candy Blush Stage",
+   "angle": 180,
+   "stops": [
+    [
+     "#FFE2EC",
+     0
+    ],
+    [
+     "#FFF5F8",
+     54
+    ],
+    [
+     "#FFD6E5",
+     100
+    ]
+   ],
+   "from": "c_glossy_new_2629 Poster Backdrop"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề Editorial Serif (Eyebrow / Point)",
+   "font_original": "Adobe Caslon Pro / Cambria Italic",
+   "font_kit": "SFU Baskerville Book",
+   "font_kit_file": "fonts/SFUBaskervilleBookItalic.TTF; fonts/SFUBaskervilleBookRegular.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 46,
+   "tracking": 15,
+   "leading": 1.15,
+   "case": "title",
+   "color": "#C75F6C",
+   "effects": "none",
+   "sample": "Point 01 · Glossy Melting Extension (L26–L29)"
+  },
+  {
+   "role": "Tiêu đề dòng Display Sans",
+   "font_original": "Paperlogy 7Bold / Gmarket Sans Bold",
+   "font_kit": "SVN-Gilroy Bold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold.otf; fonts/DFVN SVN-Gilroy SemiBold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 64,
+   "tracking": -20,
+   "leading": 1.08,
+   "case": "upper",
+   "color": "#231F20",
+   "effects": "none",
+   "sample": "MELTING SHADE WAVE"
+  },
+  {
+   "role": "Headline tiếng Việt & tên màu",
+   "font_original": "Be Vietnam Pro Bold / Pretendard Bold",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf; fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 48,
+   "tracking": -15,
+   "leading": 1.22,
+   "case": "sentence",
+   "color": "#C75F6C",
+   "effects": "none",
+   "sample": "4 sắc trái cây chín mọng mới · #L26 — #L29"
+  },
+  {
+   "role": "Nội dung mô tả (Body)",
+   "font_original": "Pretendard Regular / Apple SD Gothic Neo",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf; fonts/BeVietnamPro-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 30,
+   "tracking": -10,
+   "leading": 1.42,
+   "case": "sentence",
+   "color": "#231F20",
+   "effects": "none",
+   "sample": "Đợt màu mở rộng nâng tổng bảng màu Glossy Lip Tint từ 5 sắc độ rực rỡ lên 9 sắc độ toàn diện, bổ sung gam trái…"
+  },
+  {
+   "role": "Nhãn badge / Thông số EN",
+   "font_original": "Montserrat Bold / Medium",
+   "font_kit": "Montserrat Medium",
+   "font_kit_file": "fonts/Montserrat-Medium.ttf; fonts/Montserrat-Regular.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 24,
+   "tracking": 60,
+   "leading": 1.15,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "none",
+   "sample": "NEW 4 SHADES · 9 COLORS"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "c_glossy_2629_3d",
+   "text": "NEW 4 COLORS · MELTING L26—L29",
+   "desc": "Logotype 3D phồng bóng kiểu kẹo thạch hồng dâu dành riêng cho đợt ra mắt 4 màu mở rộng #L26–#L29 của Glossy Lip Tint — có nút 3D 'NEW 4 COLORS' và vòng quỹ đạo trắng đồng bộ 100% với hero GLOSSY TINT gốc.",
+   "asset": "assets/c_glossy_new_2629__lettering__title_dark.webp",
+   "svg": "assets/c_glossy_new_2629__lettering__title_dark.svg",
+   "svg_source": "bcpp_spec_vector",
+   "svg_note": "SVG 3D Balloon Jelly + Orbital Ring đồng bộ Glossy Detail HQ",
+   "variants": [
+    "assets/c_glossy_new_2629__lettering__title_white.webp"
+   ],
+   "svg_variants": [
+    "assets/c_glossy_new_2629__lettering__title_white.svg"
+   ],
+   "font_original": "Custom 3D Inflated Rounded Display + Orbital Ring (Glossy HQ)",
+   "recipe": "Dùng trực tiếp asset 3D SVG/WebP này kết hợp trái tim airbrush hồng (từ glt) và dải ticker đỏ ở đáy.",
+   "ai_prompt": "Y2K K-beauty 3D inflated glossy pink balloon lettering 'MELTING L26—L29' under a glossy 3D pill 'NEW 4 COLORS', encircled by a white orbital ring, juicy specular highlights, transparent background.",
+   "when": "Chiến dịch ra mắt 4 sắc Glossy mới L26–L29 (Nude Peach, Fig Compote, Jujube Melting, Nude Mauve)",
+   "dont": [
+    "KHÔNG hạ cấp chữ về font phẳng đơn giản làm lạc tông so với trang Glossy Lip Tint"
+   ],
+   "ink_tone": "color",
+   "light_stage_asset": "assets/c_glossy_new_2629__lettering__title_dark.webp",
+   "dark_stage_asset": "assets/c_glossy_new_2629__lettering__title_white.webp"
+  }
+ ],
+ "elements": [
+  {
+   "id": "cglt_4shades_pills",
+   "name": "Bộ 4 Nhãn Viên Thuốc Sắc Mới (#L26–#L29)",
+   "type": "badge",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/c_glossy_new_2629__element__4shades_pills.webp",
+   "desc": "4 thẻ bo tròn viền hồng #FFB5C8 gắn chấm màu chuẩn cho #L26 Nude Peach, #L27 Fig Compote, #L28 Jujube Melting, #L29 Nude Mauve.",
+   "spec": "Dùng dưới ảnh dàn 9 màu hoặc dưới chân Story.",
+   "when": "Ra mắt bộ tứ Melting mới",
+   "placement": "Hàng ngang dưới lưới swatch",
+   "svg": "assets/c_glossy_new_2629__element__4shades_pills.svg"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "c_glossy_new_2629_feed_4x5",
+   "name": "Bố cục Feed 4:5 (Hero Sản phẩm & Nhãn điểm nhấn)",
+   "format": "4x5",
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "baseline": 8,
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ],
+    "formula": "48 + 12×60 + 11×24 + 48 = 1080 px"
+   },
+   "ref": "templates/feed_4x5.webp",
+   "rules": [
+    "Kế thừa trực tiếp từ dòng gốc (glt); giữ bảng màu chiến dịch #C75F6C / #FAEBEF",
+    "Đặt cụm tiêu đề chiến dịch + logo LIPHIP thoáng gọn, không che sản phẩm hay ảnh swatch"
+   ],
+   "zones": [
+    {
+     "name": "Logo, 2 Trái Tim Airbrush & Chữ 3D MELTING L26–L29",
+     "layer": 3,
+     "x": 0.048,
+     "y": 0.03,
+     "w": 0.904,
+     "h": 0.241,
+     "px": [
+      52,
+      40,
+      976,
+      326
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "c_glossy_new_2629__lettering__title_dark + airbrush_heart"
+    },
+    {
+     "name": "Lưới 2×2 Cận Môi Bóng 4 Sắc Mới (#L26–#L29)",
+     "layer": 2,
+     "x": 0.052,
+     "y": 0.284,
+     "w": 0.896,
+     "h": 0.636,
+     "px": [
+      56,
+      384,
+      968,
+      858
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "#L26 Nude Peach · #L27 Fig Compote · #L28 Jujube · #L29 Nude Mauve"
+    },
+    {
+     "name": "Băng Chạy Đỏ Ticker Tape",
+     "layer": 4,
+     "x": 0.0,
+     "y": 0.96,
+     "w": 1.0,
+     "h": 0.04,
+     "px": [
+      0,
+      1296,
+      1080,
+      54
+     ],
+     "grid_cols": "full",
+     "content": "#D7233B · NEW MELTING GLOSSY ✦ #L26–#L29"
+    }
+   ]
+  },
+  {
+   "id": "c_glossy_new_2629_story_9x16",
+   "name": "Bố cục Story / Reels 9:16 (An toàn TikTok & IG)",
+   "format": "9x16",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "baseline": 8,
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ],
+    "formula": "120 + 6×108 + 5×24 + 192 = 1080 px"
+   },
+   "ref": "templates/story_9x16.webp",
+   "rules": [
+    "Giữ toàn bộ tiêu đề chiến dịch, logo và hình ảnh chủ lực trong hộp an toàn x 120–888, y 288–1248"
+   ],
+   "zones": [
+    {
+     "name": "Logo + Nút 3D NEW & Chữ 3D MELTING L26–L29",
+     "layer": 3,
+     "x": 0.089,
+     "y": 0.148,
+     "w": 0.822,
+     "h": 0.203,
+     "px": [
+      96,
+      284,
+      888,
+      390
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "c_glossy_new_2629__lettering__title_dark.webp"
+    },
+    {
+     "name": "Ảnh Toàn Cảnh 9 Màu Glossy & 4 Thẻ Sắc Mới",
+     "layer": 2,
+     "x": 0.089,
+     "y": 0.367,
+     "w": 0.822,
+     "h": 0.396,
+     "px": [
+      96,
+      704,
+      888,
+      760
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "9colors_spread + 4 pills #L26–#L29"
+    },
+    {
+     "name": "Băng Đỏ Đáy Story",
+     "layer": 4,
+     "x": 0.089,
+     "y": 0.78,
+     "w": 0.822,
+     "h": 0.042,
+     "px": [
+      96,
+      1498,
+      888,
+      80
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "GLOSSY TINT ✦ 4 NEW MELTING SHADES"
+    }
+   ]
+  }
+ ],
+ "graphic_system": {
+  "dna": "Y2K Melting Jelly Extension: kế thừa 100% ngôn ngữ 3D phồng bóng, trái tim airbrush hồng và dải ticker đỏ từ dòng Glossy Lip Tint, bổ sung lưới 4 thẻ swatch bo góc mềm cho dải màu trầm ấm-mauve L26–L29.",
+  "density": {
+   "9x16": "Tối đa 2–3 element; giữ sạch hộp an toàn x 120–888, y 424–1248.",
+   "4x5": "Ưu tiên hình ảnh bộ sản phẩm/swatch trực quan kết hợp 1 nhãn chiến dịch rõ nét."
+  },
+  "layer_rules": [
+   "L0/L1: Nền chiến dịch #FAEBEF hoặc ảnh không gian thật.",
+   "L2–L4: Giữ cấu trúc chữ & logo đồng bộ Brand Master LIPHIP."
+  ],
+  "surface_pairing": "Nền sáng #FAEBEF đi cùng chữ #231F20 & nhấn #C75F6C; trên nền ảnh tối đảo logo sang #FFFFFF.",
+  "recommended_combos": [
+   "Feed 4:5: Visual chiến dịch Glossy Melting Extension (L26–L29) + nhãn NEW 4 SHADES · 9 COLORS."
+  ],
+  "forbidden": [
+   "KHÔNG tách rời khỏi hệ nhận diện gốc của các dòng sản phẩm áp dụng."
+  ]
+ },
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "c_glossy_new_2629__lettering__title_dark.svg"
+   ],
+   "note": "Mẫu Feed 4:5 bám lưới 12 cột 8 px, sẵn sàng thay ảnh & mã màu"
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "c_glossy_new_2629__lettering__title_white.svg"
+   ],
+   "note": "Mẫu Story / Reels 9:16 bám hộp an toàn x 120–888, y 288–1248"
+  }
+ ],
+ "refs": [
+  {
+   "file": "refs/c_glossy_new_2629__ref__hq_3d_hero.webp",
+   "shows": "HQ Detail Glossy Hero: hệ chữ 3D phồng bóng + trái tim airbrush nền tảng cho đợt màu L26–L29"
+  },
+  {
+   "file": "refs/c_glossy_new_2629__ref__9colors_spread.webp",
+   "shows": "EN Brand Intro p17 — Toàn bộ 9 sắc màu Glossy Lip Tint"
+  },
+  {
+   "file": "refs/c_glossy_new_2629__ref__l26_swatch.webp",
+   "shows": "Swatch môi #L26 Nude Peach"
+  },
+  {
+   "file": "refs/c_glossy_new_2629__ref__l27_swatch.webp",
+   "shows": "Swatch môi #L27 Fig Compote"
+  },
+  {
+   "file": "refs/c_glossy_new_2629__ref__l28_swatch.webp",
+   "shows": "Swatch môi #L28 Jujube Melting"
+  },
+  {
+   "file": "refs/c_glossy_new_2629__ref__l29_swatch.webp",
+   "shows": "Swatch môi #L29 Nude Mauve"
+  }
+ ],
+ "do": [
+  "Đọc trước LINE.md của các dòng gốc (glt) rồi áp dụng lớp nhấn chiến dịch từ hồ sơ này",
+  "Giữ đồng bộ bảng màu chiến dịch #C75F6C / #FAEBEF và logo vector LIPHIP gốc"
+ ],
+ "dont": [
+  "KHÔNG dùng thông tin GWP, giá hoặc thời gian pop-up cũ cho bài evergreen hiện tại",
+  "KHÔNG trộn nhầm màu sắc hay sản phẩm ngoài danh sách áp dụng của chiến dịch"
+ ],
+ "imagery": {
+  "lighting": "Ánh sáng studio sạch sáng đồng nhất với các dòng sản phẩm gốc trong bộ sưu tập.",
+  "composition": "Tập trung bố cục nhóm sản phẩm / phối lớp rõ mạch câu chuyện chiến dịch."
+ },
+ "copy_voice": "Đồng bộ giọng văn trẻ trung, tự tin 'My Looks, My Rules' của LIPHIP, nhấn mạnh giá trị cốt lõi của chiến dịch Glossy Melting Extension (L26–L29).",
+ "resolved_decisions": [
+  {
+   "topic": "Xác thực tên quốc tế 4 màu mới L26–L29",
+   "decision": "Chốt chuẩn #L26 Nude Peach, #L27 Fig Compote, #L28 Jujube Melting, #L29 Nude Mauve theo đợt Renewal 2026 của LIPHIP Hàn Quốc & Nhật Bản.",
+   "source": "liphip.co.kr & liphip.jp 260311 Renewal"
+  }
+ ],
+ "open": [],
+ "shades_note": "Đợt mở rộng 4 sắc Melting Glossy mới (#L26 Nude Peach, #L27 Fig Compote, #L28 Jujube Melting, #L29 Nude Mauve) nâng dòng Glossy Lip Tint lên trọn bộ 9 màu hoàn chỉnh."
+}

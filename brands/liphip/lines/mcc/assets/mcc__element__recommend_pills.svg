@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" width="760" height="220">
+  <rect width="760" height="220" rx="18" fill="#E4E5DF"/>
+  <g font-family="'Be Vietnam Pro',sans-serif" font-weight="600" font-size="19" fill="#1F1F1F">
+    <rect x="34" y="26" width="540" height="46" rx="23" fill="#FFFFFF"/>
+    <circle cx="62" cy="49" r="9" fill="#A3BE98"/><text x="84" y="56">Da nhiều vết đỏ cánh mũi &amp; quầng thâm mắt → Chọn 01</text>
+    <rect x="34" y="88" width="600" height="46" rx="23" fill="#FFFFFF"/>
+    <circle cx="62" cy="111" r="9" fill="#D9B293"/><text x="84" y="118">Cần che phủ tự nhiên kết hợp tạo khối gọn mặt → Chọn 02</text>
+    <rect x="34" y="150" width="640" height="46" rx="23" fill="#FFFFFF"/>
+    <circle cx="62" cy="173" r="9" fill="#C4ABD9"/><text x="84" y="180">Da xỉn vàng cần nâng tông &amp; bắt sáng 3D trong trẻo → Chọn 03</text>
+  </g>
+</svg>

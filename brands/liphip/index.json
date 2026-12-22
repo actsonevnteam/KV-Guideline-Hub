@@ -1,0 +1,1261 @@
+{
+ "brand": "LIPHIP",
+ "version": "v4",
+ "how_to": "Tra cứu qua agents.json (shade_lookup / alias_lookup) hoặc /liphip/?q=<yêu cầu> → đọc đúng chuỗi brand/BRAND.md -> lines/<id>/LINE.md -> collections/<id>/COLLECTION.md",
+ "units": [
+  {
+   "kind": "line",
+   "id": "llmt",
+   "name": "LIPHIP Longlasting Lip Matte Tint",
+   "product_type": "son kem lì lâu trôi (matte lip tint, 4.5g)",
+   "use_when": "Thiết kế ảnh/video cho LIPHIP Longlasting Lip Matte Tint (11 màu #L00–#L10, Coupang Matte Lip #1); khi làm chiến dịch bộ 3/4 màu Nudy đọc thêm c_nudy_best, khi phối cùng Plumper đọc thêm c_glossy_converter.",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "c_nudy_best",
+    "c_glossy_converter",
+    "c_global_popup"
+   ],
+   "shades": [
+    [
+     "00",
+     "Origin Nudy",
+     "#CB7A71"
+    ],
+    [
+     "01",
+     "(Pink) Nudy Kiss",
+     "#D98487"
+    ],
+    [
+     "02",
+     "First Kiss",
+     "#DF7265"
+    ],
+    [
+     "03",
+     "Bird Kiss",
+     "#CC5C5E"
+    ],
+    [
+     "04",
+     "French Kiss",
+     "#DF2E2E"
+    ],
+    [
+     "05",
+     "Deep Kiss",
+     "#B8201C"
+    ],
+    [
+     "06",
+     "Sweet Hug",
+     "#D5736E"
+    ],
+    [
+     "07",
+     "Soft Hug",
+     "#D45759"
+    ],
+    [
+     "08",
+     "Warm Hug",
+     "#B53C38"
+    ],
+    [
+     "09",
+     "Back Hug",
+     "#A13638"
+    ],
+    [
+     "10",
+     "Cashmere Nudy",
+     "#CE6F72"
+    ]
+   ],
+   "keys": [
+    "LIPHIP Longlasting Lip Matte Tint",
+    "llmt",
+    "립힙 롱래스팅 립 매트 틴트",
+    "Longlasting Lip Matte Tint",
+    "Long Lasting Lip Matte",
+    "Lip Matte Tint",
+    "Matte Tint",
+    "son kem lì LIPHIP",
+    "롱래스팅 립 매트",
+    "롱래스팅 틴트",
+    "립매트",
+    "매트립",
+    "LLMT",
+    "L00 Origin Nudy",
+    "L01 Nudy Kiss",
+    "L02 First Kiss",
+    "L03 Bird Kiss",
+    "L04 French Kiss",
+    "L05 Deep Kiss",
+    "L06 Sweet Hug",
+    "L07 Soft Hug",
+    "L08 Warm Hug",
+    "L09 Back Hug",
+    "L10 Cashmere Nudy",
+    "오리진누디",
+    "누디키스",
+    "퍼스트키스",
+    "버드키스",
+    "프렌치키스",
+    "딥키스",
+    "스위트허그",
+    "소프트허그",
+    "웜허그",
+    "백허그",
+    "캐시미어누디",
+    "Kiss series",
+    "Hug series",
+    "Coupang No.1",
+    "L00",
+    "L01",
+    "L02",
+    "L03",
+    "L04",
+    "L05",
+    "L06",
+    "L07",
+    "L08",
+    "L09",
+    "L10",
+    "Origin Nudy",
+    "Nudy Kiss",
+    "First Kiss",
+    "Bird Kiss",
+    "French Kiss",
+    "Deep Kiss",
+    "Sweet Hug",
+    "Soft Hug",
+    "Warm Hug",
+    "Back Hug",
+    "Cashmere Nudy"
+   ],
+   "md": "lines/llmt/LINE.md",
+   "data": "lines/llmt/data.json",
+   "board": "lines/llmt/BOARD.webp",
+   "preview": "lines/llmt/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FFFFFF",
+    "#FAF7F7",
+    "#F4F4F4",
+    "#231F20",
+    "#6E5C5E",
+    "#C8434E"
+   ],
+   "counts": {
+    "shades": 11,
+    "layouts": 3,
+    "elements": 13,
+    "svg": 4,
+    "templates": 3
+   },
+   "templates": [
+    "lines/llmt/templates/feed_4x5.html",
+    "lines/llmt/templates/story_9x16.html",
+    "lines/llmt/templates/card_1x1.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "glt",
+   "name": "LIPHIP Glossy Lip Tint",
+   "product_type": "son tint bóng căng mọng (glossy lip tint, 5g / 3g)",
+   "use_when": "Thiết kế ảnh/video cho LIPHIP Glossy Lip Tint (9 màu #L21–#L29, chai viên nang bóng biểu tượng); khi thiết kế riêng đợt màu mới L26–L29 đọc thêm c_glossy_new_2629.",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "c_glossy_new_2629",
+    "c_nudy_best",
+    "c_global_popup"
+   ],
+   "shades": [
+    [
+     "L21",
+     "Pink Jisu",
+     "#FA8969"
+    ],
+    [
+     "L22",
+     "Remarried Empress",
+     "#CD0014"
+    ],
+    [
+     "L23",
+     "Women's Era",
+     "#BE0023"
+    ],
+    [
+     "L24",
+     "Instagram Goddess",
+     "#E43F4C"
+    ],
+    [
+     "L25",
+     "You Look Lovely",
+     "#DA413A"
+    ],
+    [
+     "L26",
+     "Nude Peach",
+     "#C9533D"
+    ],
+    [
+     "L27",
+     "Fig Compote",
+     "#CC6269"
+    ],
+    [
+     "L28",
+     "Jujube Melting",
+     "#D45A5C"
+    ],
+    [
+     "L29",
+     "Nude Mauve",
+     "#C75F6C"
+    ]
+   ],
+   "keys": [
+    "LIPHIP Glossy Lip Tint",
+    "glt",
+    "립힙 글로시 립 틴트",
+    "Glossy Lip Tint",
+    "Glossy Tint",
+    "Bling-UP Glossy",
+    "son bóng LIPHIP",
+    "son tint bóng LIPHIP",
+    "글로시 립 틴트",
+    "글로시 틴트",
+    "물막 틴트",
+    "GLT",
+    "L21 Pink Jisu",
+    "L22 Remarried Empress",
+    "L23 Womens Era",
+    "L23 Women's Era",
+    "L24 Instagram Goddess",
+    "L25 You Look Lovely",
+    "L26 Nude Peach",
+    "L27 Fig Compote",
+    "L28 Jujube Melting",
+    "L29 Nude Mauve",
+    "핑크지수",
+    "재혼황후",
+    "여성시대",
+    "인스타여신",
+    "예쁨있지",
+    "누드피치",
+    "픽콤포트",
+    "주주베멜팅",
+    "누드모브",
+    "L21",
+    "L22",
+    "L23",
+    "L24",
+    "L25",
+    "L26",
+    "L27",
+    "L28",
+    "L29",
+    "Pink Jisu",
+    "Remarried Empress",
+    "Women's Era",
+    "Instagram Goddess",
+    "You Look Lovely",
+    "Nude Peach",
+    "Fig Compote",
+    "Jujube Melting",
+    "Nude Mauve"
+   ],
+   "md": "lines/glt/LINE.md",
+   "data": "lines/glt/data.json",
+   "board": "lines/glt/BOARD.webp",
+   "preview": "lines/glt/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FA5879",
+    "#D92954",
+    "#FF9FB8",
+    "#D7233B",
+    "#FFE2EC",
+    "#FFF5F8"
+   ],
+   "counts": {
+    "shades": 9,
+    "layouts": 3,
+    "elements": 14,
+    "svg": 6,
+    "templates": 3
+   },
+   "templates": [
+    "lines/glt/templates/feed_4x5.html",
+    "lines/glt/templates/story_9x16.html",
+    "lines/glt/templates/card_1x1.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "lpg",
+   "name": "LIPHIP Lip Plumping Gloss",
+   "product_type": "son bóng làm đầy môi (lip plumping gloss, 3.5g)",
+   "use_when": "Thiết kế ảnh/video cho LIPHIP Lip Plumping Gloss (2 bản Transparent & Pink — làm đầy môi dịu mát, phủ bóng mọi thỏi son); khi làm bài phối combo với Matte Tint đọc thêm c_glossy_converter.",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "c_glossy_converter",
+    "c_global_popup"
+   ],
+   "shades": [
+    [
+     "01",
+     "Crystal Clear",
+     "#DCE6FA"
+    ],
+    [
+     "02",
+     "Clear Pink",
+     "#F8CBC6"
+    ]
+   ],
+   "keys": [
+    "LIPHIP Lip Plumping Gloss",
+    "lpg",
+    "립힙 립 플럼핑 글로스",
+    "Lip Plumping Gloss",
+    "Lip Plumper",
+    "Gloss Plumper",
+    "Glossy Converter",
+    "son bóng plumping LIPHIP",
+    "립 플럼핑 글로스",
+    "립 플럼퍼",
+    "글로시 컨버터",
+    "물광 플럼퍼",
+    "LPG",
+    "Transparent",
+    "Clear Glitter",
+    "Pink Plumper",
+    "Don Quijote sold out",
+    "01",
+    "02",
+    "Pink"
+   ],
+   "md": "lines/lpg/LINE.md",
+   "data": "lines/lpg/data.json",
+   "board": "lines/lpg/BOARD.webp",
+   "preview": "lines/lpg/templates/feed_4x5.webp",
+   "palette_top": [
+    "#7B95DC",
+    "#A48CE0",
+    "#8FAEE0",
+    "#9EB5EC",
+    "#DCE6FA",
+    "#EEF3FD"
+   ],
+   "counts": {
+    "shades": 2,
+    "layouts": 3,
+    "elements": 8,
+    "svg": 4,
+    "templates": 3
+   },
+   "templates": [
+    "lines/lpg/templates/feed_4x5.html",
+    "lines/lpg/templates/story_9x16.html",
+    "lines/lpg/templates/card_1x1.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "gep",
+   "name": "LIPHIP Gel Eyeliner Pencil",
+   "product_type": "chì kẻ mắt dạng gel đa năng (gel eyeliner pencil)",
+   "use_when": "Thiết kế ảnh/video cho LIPHIP Gel Eyeliner Pencil (5 màu 01 Real Black – 05 Pink Beige, kẻ mở rộng 3 góc mắt + kiêm phấn mắt nhũ).",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "c_global_popup"
+   ],
+   "shades": [
+    [
+     "01",
+     "Real Black",
+     "#1C1918"
+    ],
+    [
+     "02",
+     "Mocha Brown",
+     "#654136"
+    ],
+    [
+     "03",
+     "Pearl Brown",
+     "#7E5647"
+    ],
+    [
+     "04",
+     "Bronze Gold",
+     "#C7926A"
+    ],
+    [
+     "05",
+     "Pink Beige",
+     "#E0A592"
+    ]
+   ],
+   "keys": [
+    "LIPHIP Gel Eyeliner Pencil",
+    "gep",
+    "립힙 젤 아이라이너 펜슬",
+    "Gel Eyeliner Pencil",
+    "Gel Eyeliner",
+    "Gel Liner",
+    "chì kẻ mắt gel LIPHIP",
+    "kẻ mắt gel LIPHIP",
+    "젤 아이라이너 펜슬",
+    "젤 아이라이너",
+    "트임라이너",
+    "GEP",
+    "01 Real Black",
+    "02 Mocha Brown",
+    "03 Pearl Brown",
+    "04 Bronze Gold",
+    "05 Pink Beige",
+    "G01",
+    "G02",
+    "G03",
+    "G04",
+    "G05",
+    "리얼블랙",
+    "모카브라운",
+    "펄브라운",
+    "브론즈골드",
+    "핑크베이지",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "Real Black",
+    "Mocha Brown",
+    "Pearl Brown",
+    "Bronze Gold",
+    "Pink Beige"
+   ],
+   "md": "lines/gep/LINE.md",
+   "data": "lines/gep/data.json",
+   "board": "lines/gep/BOARD.webp",
+   "preview": "lines/gep/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FFFFFF",
+    "#FAF6F3",
+    "#F3E5DC",
+    "#654136",
+    "#B87E6B",
+    "#E0A592"
+   ],
+   "counts": {
+    "shades": 5,
+    "layouts": 3,
+    "elements": 5,
+    "svg": 4,
+    "templates": 3
+   },
+   "templates": [
+    "lines/gep/templates/feed_4x5.html",
+    "lines/gep/templates/story_9x16.html",
+    "lines/gep/templates/card_1x1.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "lel",
+   "name": "LIPHIP Liquid Eyeliner",
+   "product_type": "bút kẻ mắt nước đầu cọ mảnh (liquid eyeliner)",
+   "use_when": "Thiết kế ảnh/video cho LIPHIP Liquid Eyeliner (2 màu Black & Brown, đầu cọ đàn hồi siêu mảnh, multi-proof chống nước/mồ hôi/dầu).",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "c_global_popup"
+   ],
+   "shades": [
+    [
+     "01",
+     "Sexy Black",
+     "#111111"
+    ],
+    [
+     "02",
+     "Daily Brown",
+     "#53372D"
+    ]
+   ],
+   "keys": [
+    "LIPHIP Liquid Eyeliner",
+    "lel",
+    "립힙 리퀴드 아이라이너",
+    "Liquid Eyeliner",
+    "Liquid Eye Liner",
+    "kẻ mắt nước LIPHIP",
+    "bút kẻ mắt nước",
+    "리퀴드 아이라이너",
+    "붓펜 아이라이너",
+    "LEL",
+    "Liquid Black",
+    "Liquid Brown",
+    "블랙 아이라이너",
+    "브라운 아이라이너",
+    "01",
+    "02",
+    "Black",
+    "Brown"
+   ],
+   "md": "lines/lel/LINE.md",
+   "data": "lines/lel/data.json",
+   "board": "lines/lel/BOARD.webp",
+   "preview": "lines/lel/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FFFFFF",
+    "#FAFAFA",
+    "#111111",
+    "#E15A4B",
+    "#53372D",
+    "#E3ECEB"
+   ],
+   "counts": {
+    "shades": 2,
+    "layouts": 3,
+    "elements": 5,
+    "svg": 4,
+    "templates": 3
+   },
+   "templates": [
+    "lines/lel/templates/feed_4x5.html",
+    "lines/lel/templates/story_9x16.html",
+    "lines/lel/templates/card_1x1.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "ebt",
+   "name": "LIPHIP 4 Point Pure Eyebrow Tattoo Pen",
+   "product_type": "bút kẻ mày phẩy sợi 4 đầu xăm tạm (4-point eyebrow tattoo pen)",
+   "use_when": "Thiết kế ảnh/video cho LIPHIP 4 Point Pure Eyebrow Tattoo Pen (2 màu 01 Dark Brown & 02 Light Brown, đầu cọ 4 chấu phẩy sợi tự nhiên bền màu tới 10 ngày).",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "c_global_popup"
+   ],
+   "shades": [
+    [
+     "01",
+     "Dark Brown",
+     "#4E372D"
+    ],
+    [
+     "02",
+     "Light Brown",
+     "#9A684C"
+    ]
+   ],
+   "keys": [
+    "LIPHIP 4 Point Pure Eyebrow Tattoo Pen",
+    "ebt",
+    "립힙 4포인트 청순 아이브로우 타투펜",
+    "4 Point Pure Eyebrow Tattoo Pen",
+    "4Point Eyebrow Tattoo",
+    "Eyebrow Tattoo Pen",
+    "kẻ mày 4 đầu LIPHIP",
+    "bút phẩy sợi chân mày",
+    "4포인트 청순 아이브로우 타투펜",
+    "아이브로우 타투펜",
+    "눈썹타투펜",
+    "EBT",
+    "01 Dark Brown",
+    "02 Light Brown",
+    "T01",
+    "T02",
+    "다크브라운",
+    "라이트브라운",
+    "01",
+    "02",
+    "Dark Brown",
+    "Light Brown"
+   ],
+   "md": "lines/ebt/LINE.md",
+   "data": "lines/ebt/data.json",
+   "board": "lines/ebt/BOARD.webp",
+   "preview": "lines/ebt/templates/feed_4x5.webp",
+   "palette_top": [
+    "#F6E5DA",
+    "#DCE5E4",
+    "#FAF3EE",
+    "#FFFFFF",
+    "#5B4035",
+    "#6E5042"
+   ],
+   "counts": {
+    "shades": 2,
+    "layouts": 3,
+    "elements": 4,
+    "svg": 3,
+    "templates": 3
+   },
+   "templates": [
+    "lines/ebt/templates/feed_4x5.html",
+    "lines/ebt/templates/story_9x16.html",
+    "lines/ebt/templates/card_1x1.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "els",
+   "name": "LIPHIP Derma Long Active Eyelash Serum",
+   "product_type": "tinh chất dưỡng mi thuần chay (vegan eyelash serum, 10g)",
+   "use_when": "Thiết kế ảnh/video cho LIPHIP Derma Long Active Eyelash Serum (chứng nhận EVE VEGAN chính thức, đầu cọ kép 2 trong 1, dưỡng mi–mày–chân tóc dịu nhẹ không cay mắt).",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "c_global_popup"
+   ],
+   "shades": [
+    [
+     "01",
+     "Clear Derma Serum",
+     "#D6EEF8"
+    ]
+   ],
+   "keys": [
+    "LIPHIP Derma Long Active Eyelash Serum",
+    "els",
+    "립힙 더마 롱액티브 아이래쉬 세럼",
+    "Derma Long Active Eyelash Serum",
+    "Eyelash Serum",
+    "Lash Serum",
+    "Vegan Eyelash Serum",
+    "dưỡng mi LIPHIP",
+    "serum dưỡng mi",
+    "더마 롱액티브 아이래쉬 세럼",
+    "속눈썹 영양제",
+    "아이래쉬 세럼",
+    "비건 속눈썹 세럼",
+    "ELS",
+    "01",
+    "Clear Derma Serum"
+   ],
+   "md": "lines/els/LINE.md",
+   "data": "lines/els/data.json",
+   "board": "lines/els/BOARD.webp",
+   "preview": "lines/els/templates/feed_4x5.webp",
+   "palette_top": [
+    "#1D94C8",
+    "#152E54",
+    "#3A6F4D",
+    "#70A1BB",
+    "#EAF5FA",
+    "#D6EEF8"
+   ],
+   "counts": {
+    "shades": 1,
+    "layouts": 3,
+    "elements": 5,
+    "svg": 4,
+    "templates": 3
+   },
+   "templates": [
+    "lines/els/templates/feed_4x5.html",
+    "lines/els/templates/story_9x16.html",
+    "lines/els/templates/card_1x1.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "mcc",
+   "name": "LIPHIP Magic Cover Concealer",
+   "product_type": "bảng che khuyết điểm 3 màu (3-color concealer palette)",
+   "use_when": "Thiết kế ảnh/video cho LIPHIP Magic Cover Concealer (3 bảng 3 ô màu hình tròn: 01 Basic Corrector, 02 Beige Contour, 03 Multi Effect — triệt sắc đỏ/thâm, che phủ mụn & tạo khối 3in1).",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "c_global_popup"
+   ],
+   "shades": [
+    [
+     "01",
+     "Basic Corrector",
+     "#E6C5AE"
+    ],
+    [
+     "02",
+     "Beige Contour",
+     "#D9B293"
+    ],
+    [
+     "03",
+     "Multi Effect",
+     "#C4ABD9"
+    ]
+   ],
+   "keys": [
+    "LIPHIP Magic Cover Concealer",
+    "mcc",
+    "립힙 매직 커버 컨실러",
+    "Magic Cover Concealer",
+    "Concealer Palette",
+    "3-Color Concealer",
+    "che khuyết điểm 3 ô LIPHIP",
+    "bảng triệt sắc LIPHIP",
+    "매직 커버 컨실러",
+    "3색 컨실러",
+    "컨실러 팔레트",
+    "MCC",
+    "01 Basic Collector",
+    "02 Beige Contour",
+    "03 Multi Effect",
+    "베이직 컬렉터",
+    "베이지 컨투어",
+    "멀티 이펙트",
+    "01",
+    "02",
+    "03",
+    "Basic Collector",
+    "Beige Contour",
+    "Multi Effect"
+   ],
+   "md": "lines/mcc/LINE.md",
+   "data": "lines/mcc/data.json",
+   "board": "lines/mcc/BOARD.webp",
+   "preview": "lines/mcc/templates/feed_4x5.webp",
+   "palette_top": [
+    "#E6D3C7",
+    "#F3E6DD",
+    "#E4E5DF",
+    "#FAF6F3",
+    "#DFAA8B",
+    "#AD7C6B"
+   ],
+   "counts": {
+    "shades": 3,
+    "layouts": 3,
+    "elements": 9,
+    "svg": 5,
+    "templates": 3
+   },
+   "templates": [
+    "lines/mcc/templates/feed_4x5.html",
+    "lines/mcc/templates/story_9x16.html",
+    "lines/mcc/templates/card_1x1.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "bpp",
+   "name": "LIPHIP Blur Powder Pact",
+   "product_type": "phấn phủ nén kiềm dầu mịn mờ (blur powder pact, 10g)",
+   "use_when": "Thiết kế ảnh/video cho LIPHIP Blur Powder Pact (2 tông 02 Light & 03 Natural, hộp tròn tím lavender pastel 10g kiềm dầu làm mờ lỗ chân lông); khi làm nội dung bông phấn nhung đi kèm đọc thêm c_blur_puff.",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "c_blur_puff",
+    "c_global_popup"
+   ],
+   "shades": [
+    [
+     "02",
+     "Light",
+     "#F3E1CE"
+    ],
+    [
+     "03",
+     "Natural",
+     "#E3C5A8"
+    ]
+   ],
+   "keys": [
+    "LIPHIP Blur Powder Pact",
+    "bpp",
+    "립힙 블러 파우더 팩트",
+    "Blur Powder Pact",
+    "Powder Pact",
+    "Blur Pact",
+    "phấn phủ nén LIPHIP",
+    "phấn phủ tím LIPHIP",
+    "phấn kiềm dầu LIPHIP",
+    "블러 파우더 팩트",
+    "블러 팩트",
+    "오일 컨트롤 파우더",
+    "BPP",
+    "02 Light",
+    "03 Natural",
+    "라이트",
+    "내추럴",
+    "02",
+    "03",
+    "Light",
+    "Natural"
+   ],
+   "md": "lines/bpp/LINE.md",
+   "data": "lines/bpp/data.json",
+   "board": "lines/bpp/BOARD.webp",
+   "preview": "lines/bpp/templates/feed_4x5.webp",
+   "palette_top": [
+    "#A67AC0",
+    "#D4B4E6",
+    "#F5ECF8",
+    "#FBEBD9",
+    "#6B368E",
+    "#A170B0"
+   ],
+   "counts": {
+    "shades": 2,
+    "layouts": 3,
+    "elements": 5,
+    "svg": 3,
+    "templates": 3
+   },
+   "templates": [
+    "lines/bpp/templates/feed_4x5.html",
+    "lines/bpp/templates/story_9x16.html",
+    "lines/bpp/templates/card_1x1.html"
+   ]
+  },
+  {
+   "kind": "line",
+   "id": "tgs",
+   "name": "LIPHIP Natural Tone Up Glow Sunscreen",
+   "product_type": "kem chống nắng nâng tông căng bóng (tone-up glow sunscreen SPF50+ PA++++, 35g)",
+   "use_when": "Thiết kế ảnh/video cho LIPHIP Natural Tone Up Glow Sunscreen (SPF50+ PA++++, Tranexamic Acid 1% / 10,000 ppm, sản xuất tại Kolmar BNH Hàn Quốc, nâng tông tự nhiên cho cả nam & nữ).",
+   "extends": null,
+   "lines": [],
+   "collections": [
+    "c_global_popup"
+   ],
+   "shades": [
+    [
+     "01",
+     "Natural Tone",
+     "#F8C8B4"
+    ]
+   ],
+   "keys": [
+    "LIPHIP Natural Tone Up Glow Sunscreen",
+    "tgs",
+    "립힙 내츄럴 톤업 글로우 선크림",
+    "Natural Tone Up Glow Sunscreen",
+    "Tone Up Glow Suncream",
+    "Glow Sunscreen",
+    "kem chống nắng LIPHIP",
+    "kem chống nắng nâng tông LIPHIP",
+    "내츄럴 톤업 글로우 선크림",
+    "내추럴 톤업 글로우 선스크린",
+    "톤업 선크림",
+    "트라넥삼산 선크림",
+    "TGS",
+    "SPF50+ PA++++",
+    "Tranexamic Acid",
+    "Kolmar BNH",
+    "01",
+    "Natural Tone"
+   ],
+   "md": "lines/tgs/LINE.md",
+   "data": "lines/tgs/data.json",
+   "board": "lines/tgs/BOARD.webp",
+   "preview": "lines/tgs/templates/feed_4x5.webp",
+   "palette_top": [
+    "#F8A66D",
+    "#EB6B59",
+    "#9D3535",
+    "#D5776B",
+    "#FCE8E9",
+    "#FFF5F3"
+   ],
+   "counts": {
+    "shades": 1,
+    "layouts": 3,
+    "elements": 6,
+    "svg": 4,
+    "templates": 3
+   },
+   "templates": [
+    "lines/tgs/templates/feed_4x5.html",
+    "lines/tgs/templates/story_9x16.html",
+    "lines/tgs/templates/card_1x1.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "c_nudy_best",
+   "name": "BEST Nudy Series",
+   "product_type": "bộ sưu tập sắc son Nudy bán chạy (L00 · L01 · L10 · L26)",
+   "use_when": "Thiết kế ảnh/video cho chiến dịch BEST Nudy 3/4 màu bán chạy nhất của LIPHIP (#L00 Origin Nudy, #L01 Nudy Kiss, #L10 Cashmere Nudy và bản bóng #L26 Nude Peach); đọc thêm llmt và glt.",
+   "extends": null,
+   "lines": [
+    "llmt",
+    "glt"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "L00",
+     "Origin Nudy",
+     "llmt"
+    ],
+    [
+     "L01",
+     "Nudy Kiss",
+     "llmt"
+    ],
+    [
+     "L10",
+     "Cashmere Nudy",
+     "llmt"
+    ],
+    [
+     "L26",
+     "Nude Peach",
+     "glt"
+    ]
+   ],
+   "keys": [
+    "BEST Nudy Series",
+    "c_nudy_best",
+    "립힙 BEST 누디 시리즈",
+    "BEST Nudy",
+    "Nudy Series",
+    "Nudy 3",
+    "Nudy 4",
+    "bộ 3 màu Nudy",
+    "son nude LIPHIP",
+    "베스트 누디",
+    "누디 3종",
+    "누디 4종",
+    "오리진누디",
+    "캐시미어누디",
+    "L00 Origin Nudy",
+    "L01 Nudy Kiss",
+    "L10 Cashmere Nudy",
+    "L26 Nude Peach",
+    "L00",
+    "L01",
+    "L10",
+    "L26",
+    "Origin Nudy",
+    "Nudy Kiss",
+    "Cashmere Nudy",
+    "Nude Peach"
+   ],
+   "md": "collections/c_nudy_best/COLLECTION.md",
+   "data": "collections/c_nudy_best/data.json",
+   "board": "collections/c_nudy_best/BOARD.webp",
+   "preview": "collections/c_nudy_best/templates/feed_4x5.webp",
+   "palette_top": [
+    "#CB7A71",
+    "#D57E84",
+    "#FFFFFF",
+    "#FAF4F3",
+    "#231F20",
+    "#D98487"
+   ],
+   "counts": {
+    "shades": 4,
+    "layouts": 2,
+    "elements": 2,
+    "svg": 2,
+    "templates": 2
+   },
+   "templates": [
+    "collections/c_nudy_best/templates/feed_4x5.html",
+    "collections/c_nudy_best/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "c_glossy_new_2629",
+   "name": "Glossy Melting Extension (L26–L29)",
+   "product_type": "đợt màu mở rộng Glossy Lip Tint 4 sắc độ mới (L26–L29)",
+   "use_when": "Thiết kế chiến dịch ra mắt và giới thiệu 4 màu mở rộng mới của Glossy Lip Tint (#L26 Nude Peach, #L27 Fig Compote, #L28 Jujube Melting, #L29 Nude Mauve); tuân theo hệ chai viên nang & font của line glt.",
+   "extends": null,
+   "lines": [
+    "glt"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "L26",
+     "Nude Peach",
+     "glt"
+    ],
+    [
+     "L27",
+     "Fig Compote",
+     "glt"
+    ],
+    [
+     "L28",
+     "Jujube Melting",
+     "glt"
+    ],
+    [
+     "L29",
+     "Nude Mauve",
+     "glt"
+    ]
+   ],
+   "keys": [
+    "Glossy Melting Extension (L26–L29)",
+    "c_glossy_new_2629",
+    "글로시 멜팅 신규 컬러 (L26–L29)",
+    "Glossy Melting",
+    "Glossy New Colors",
+    "L26-L29",
+    "9 Colors Glossy",
+    "L26 Nude Peach",
+    "L27 Fig Compote",
+    "L28 Jujube Melting",
+    "L29 Nude Mauve",
+    "누드피치",
+    "픽콤포트",
+    "주주베멜팅",
+    "누드모브",
+    "신규 4색",
+    "L26",
+    "L27",
+    "L28",
+    "L29",
+    "Nude Peach",
+    "Fig Compote",
+    "Jujube Melting",
+    "Nude Mauve"
+   ],
+   "md": "collections/c_glossy_new_2629/COLLECTION.md",
+   "data": "collections/c_glossy_new_2629/data.json",
+   "board": "collections/c_glossy_new_2629/BOARD.webp",
+   "preview": "collections/c_glossy_new_2629/templates/feed_4x5.webp",
+   "palette_top": [
+    "#FA5879",
+    "#D7233B",
+    "#FFE2EC",
+    "#FFF5F8",
+    "#FFB5C8",
+    "#C9533D"
+   ],
+   "counts": {
+    "shades": 4,
+    "layouts": 2,
+    "elements": 1,
+    "svg": 1,
+    "templates": 2
+   },
+   "templates": [
+    "collections/c_glossy_new_2629/templates/feed_4x5.html",
+    "collections/c_glossy_new_2629/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "c_glossy_converter",
+   "name": "Glossy Converter Layering Duo",
+   "product_type": "chiến dịch phối lớp Matte Tint + Lip Plumping Gloss",
+   "use_when": "Thiết kế nội dung hướng dẫn phối lớp hoặc combo 2+1 giữa Longlasting Lip Matte Tint (#L01–#L09) và Lip Plumping Gloss (hiệu ứng Glossy Converter biến son lì thành môi thạch căng bóng).",
+   "extends": null,
+   "lines": [
+    "llmt",
+    "lpg"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "L01+P",
+     "Nudy Kiss + Plumping Gloss",
+     "llmt"
+    ],
+    [
+     "L05+P",
+     "Deep Kiss + Plumping Gloss",
+     "llmt"
+    ],
+    [
+     "L08+P",
+     "Warm Hug + Plumping Gloss",
+     "llmt"
+    ],
+    [
+     "CLR",
+     "Transparent Plumper",
+     "lpg"
+    ]
+   ],
+   "keys": [
+    "Glossy Converter Layering Duo",
+    "c_glossy_converter",
+    "매트 × 플럼퍼 글로시 컨버터 듀오",
+    "Glossy Converter",
+    "Layering Duo",
+    "Matte + Plumper",
+    "Honey Combo",
+    "phối son LIPHIP",
+    "combo son lì và bóng",
+    "글로시 컨버터",
+    "꿀조합 레이어링",
+    "매트 + 플럼퍼",
+    "2+1 세트",
+    "L01+P",
+    "L05+P",
+    "L08+P",
+    "CLR",
+    "Nudy Kiss + Plumping Gloss",
+    "Deep Kiss + Plumping Gloss",
+    "Warm Hug + Plumping Gloss",
+    "Transparent Plumper"
+   ],
+   "md": "collections/c_glossy_converter/COLLECTION.md",
+   "data": "collections/c_glossy_converter/data.json",
+   "board": "collections/c_glossy_converter/BOARD.webp",
+   "preview": "collections/c_glossy_converter/templates/feed_4x5.webp",
+   "palette_top": [
+    "#B83B63",
+    "#7B95DC",
+    "#8FAEE0",
+    "#FCE8ED",
+    "#DCE7FB",
+    "#FFFFFF"
+   ],
+   "counts": {
+    "shades": 4,
+    "layouts": 2,
+    "elements": 1,
+    "svg": 1,
+    "templates": 2
+   },
+   "templates": [
+    "collections/c_glossy_converter/templates/feed_4x5.html",
+    "collections/c_glossy_converter/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "c_blur_puff",
+   "name": "Blur Powder Pact × Flocking Puff",
+   "product_type": "bộ phấn phủ nén & bông phấn nhung chuyên dụng",
+   "use_when": "Thiết kế ảnh/video cho bông phấn nhung chuyên dụng LIPHIP Blur Powder Puff hoặc bộ combo Blur Powder Pact + Puff; tuân theo hệ màu tím lavender & font của line bpp.",
+   "extends": null,
+   "lines": [
+    "bpp"
+   ],
+   "collections": [],
+   "shades": [
+    [
+     "PUFF",
+     "Mini Flocking Puff",
+     "bpp"
+    ]
+   ],
+   "keys": [
+    "Blur Powder Pact × Flocking Puff",
+    "c_blur_puff",
+    "블러 파우더 팩트 × 후로킹 퍼프",
+    "Blur Powder Puff",
+    "Flocking Puff",
+    "bông phấn nhung LIPHIP",
+    "bông phấn mini tím",
+    "블러 파우더 퍼프",
+    "후로킹 퍼프",
+    "미니 퍼프",
+    "PUFF",
+    "Mini Flocking Puff"
+   ],
+   "md": "collections/c_blur_puff/COLLECTION.md",
+   "data": "collections/c_blur_puff/data.json",
+   "board": "collections/c_blur_puff/BOARD.webp",
+   "preview": "collections/c_blur_puff/templates/feed_4x5.webp",
+   "palette_top": [
+    "#A67AC0",
+    "#E8D4EE",
+    "#F4E9F8",
+    "#6B368E",
+    "#D5BCE4",
+    "#4E256D"
+   ],
+   "counts": {
+    "shades": 1,
+    "layouts": 2,
+    "elements": 1,
+    "svg": 1,
+    "templates": 2
+   },
+   "templates": [
+    "collections/c_blur_puff/templates/feed_4x5.html",
+    "collections/c_blur_puff/templates/story_9x16.html"
+   ]
+  },
+  {
+   "kind": "collection",
+   "id": "c_global_popup",
+   "name": "Global Pop-Up & Retail VMD",
+   "product_type": "hệ thống trưng bày quầy kệ, showcard, X-banner & sự kiện toàn cầu",
+   "use_when": "Thiết kế ấn phẩm offline/event, booth pop-up (MUSINSA, Tokyo, The Hyundai Seoul, SammiShop VN), X-banner, Showcard quầy kệ và tài liệu giới thiệu đối tác B2B.",
+   "extends": null,
+   "lines": [
+    "llmt",
+    "glt",
+    "lpg",
+    "mcc",
+    "bpp",
+    "gep",
+    "lel",
+    "ebt",
+    "els",
+    "tgs"
+   ],
+   "collections": [],
+   "shades": [],
+   "keys": [
+    "Global Pop-Up & Retail VMD",
+    "c_global_popup",
+    "글로벌 팝업 & 리테일 VMD",
+    "Global Pop-Up",
+    "Retail VMD",
+    "Showcard",
+    "X-Banner",
+    "Display Stand",
+    "MUSINSA Beauty",
+    "SammiShop",
+    "Shinsegae Duty Free",
+    "Incheon Duty Free",
+    "Miyashita Park",
+    "Cosmo Beauty",
+    "팝업스토어",
+    "진열대",
+    "쇼카드",
+    "무신사 뷰티",
+    "삼미샵",
+    "면세점"
+   ],
+   "md": "collections/c_global_popup/COLLECTION.md",
+   "data": "collections/c_global_popup/data.json",
+   "board": "collections/c_global_popup/BOARD.webp",
+   "preview": "collections/c_global_popup/templates/feed_4x5.webp",
+   "palette_top": [
+    "#161415",
+    "#0F0E0E",
+    "#221D1F",
+    "#B83B63",
+    "#F16A79",
+    "#FFFFFF"
+   ],
+   "counts": {
+    "shades": 0,
+    "layouts": 2,
+    "elements": 1,
+    "svg": 1,
+    "templates": 2
+   },
+   "templates": [
+    "collections/c_global_popup/templates/feed_4x5.html",
+    "collections/c_global_popup/templates/story_9x16.html"
+   ]
+  }
+ ]
+}

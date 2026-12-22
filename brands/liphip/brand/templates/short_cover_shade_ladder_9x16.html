@@ -1,0 +1,99 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><title>LIPHIP 9:16 Cover — Shade Ladder Swatch</title><style>
+
+@font-face { font-family:'SFU Baskerville'; src:url('../../fonts/SFUBaskervilleBookRegular.TTF') format('truetype'); font-weight:400; font-style:normal; }
+@font-face { font-family:'SFU Baskerville'; src:url('../../fonts/SFUBaskervilleBookItalic.TTF') format('truetype'); font-weight:400; font-style:italic; }
+@font-face { font-family:'SFU Baskerville'; src:url('../../fonts/SFUBaskervilleBookMedium.TTF') format('truetype'); font-weight:600; font-style:normal; }
+@font-face { font-family:'SFU Baskerville'; src:url('../../fonts/SFUBaskervilleBookMediumItalic.TTF') format('truetype'); font-weight:600; font-style:italic; }
+@font-face { font-family:'SVN-Gilroy'; src:url('../../fonts/DFVN SVN-Gilroy Light.otf') format('opentype'); font-weight:300; font-style:normal; }
+@font-face { font-family:'SVN-Gilroy'; src:url('../../fonts/DFVN SVN-Gilroy Medium.otf') format('opentype'); font-weight:500; font-style:normal; }
+@font-face { font-family:'SVN-Gilroy'; src:url('../../fonts/DFVN SVN-Gilroy SemiBold.otf') format('opentype'); font-weight:600; font-style:normal; }
+@font-face { font-family:'SVN-Gilroy'; src:url('../../fonts/DFVN SVN-Gilroy SemiBold Italic.otf') format('opentype'); font-weight:600; font-style:italic; }
+@font-face { font-family:'SVN-Gilroy'; src:url('../../fonts/DFVN SVN-Gilroy Bold.otf') format('opentype'); font-weight:700; font-style:normal; }
+@font-face { font-family:'SVN-Gilroy'; src:url('../../fonts/DFVN SVN-Gilroy Bold Italic.otf') format('opentype'); font-weight:700; font-style:italic; }
+@font-face { font-family:'Be Vietnam Pro'; src:url('../../fonts/BeVietnamPro-Regular.ttf') format('truetype'); font-weight:400; font-style:normal; }
+@font-face { font-family:'Be Vietnam Pro'; src:url('../../fonts/BeVietnamPro-Medium.ttf') format('truetype'); font-weight:500; font-style:normal; }
+@font-face { font-family:'Be Vietnam Pro'; src:url('../../fonts/BeVietnamPro-SemiBold.ttf') format('truetype'); font-weight:600; font-style:normal; }
+@font-face { font-family:'Be Vietnam Pro'; src:url('../../fonts/BeVietnamPro-Bold.ttf') format('truetype'); font-weight:700; font-style:normal; }
+@font-face { font-family:'Be Vietnam Pro'; src:url('../../fonts/BeVietnamPro-ExtraBold.ttf') format('truetype'); font-weight:800; font-style:normal; }
+@font-face { font-family:'Be Vietnam Pro'; src:url('../../fonts/BeVietnamPro-BoldItalic.ttf') format('truetype'); font-weight:700; font-style:italic; }
+@font-face { font-family:'Montserrat'; src:url('../../fonts/Montserrat-Regular.ttf') format('truetype'); font-weight:400; font-style:normal; }
+@font-face { font-family:'Montserrat'; src:url('../../fonts/Montserrat-Medium.ttf') format('truetype'); font-weight:500; font-style:normal; }
+@font-face { font-family:'Roboto Condensed'; src:url('../../fonts/Roboto-Condensed.ttf') format('truetype'); font-weight:400; font-style:normal; }
+@font-face { font-family:'Roboto Condensed'; src:url('../../fonts/Roboto-BoldCondensed.ttf') format('truetype'); font-weight:700; font-style:normal; }
+@font-face { font-family:'Noto Sans KR'; src:url('../../fonts/NotoSansCJKkr-Regular.latin-vi.otf') format('opentype'); font-weight:400; font-style:normal; }
+
+*{box-sizing:border-box;margin:0;padding:0;}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#FAF5F6;font-family:'Be Vietnam Pro',sans-serif;color:#231F20;}
+.stage{position:relative;width:1080px;height:1920px;background:linear-gradient(180deg,#FFFFFF 0%,#FCEEF2 100%);}
+.bar{position:absolute;left:120px;top:292px;width:840px;height:66px;background:#1E1E1E;border-radius:12px;padding:0 28px;display:flex;align-items:center;justify-content:space-between;color:#FFF;}
+.bar img{height:24px;}
+.bar span{font-family:'SVN-Gilroy',sans-serif;font-weight:700;font-size:18px;letter-spacing:.14em;color:#F8A6B8;}
+.head{position:absolute;left:120px;top:384px;width:840px;}
+.h1{font-family:'SVN-Gilroy',sans-serif;font-weight:700;font-size:58px;letter-spacing:-.02em;line-height:1.02;color:#231F20;}
+.h1 em{font-family:'SFU Baskerville',serif;font-style:italic;font-weight:400;color:#B83B63;}
+.sub{font-size:22px;color:#5A4B4E;margin-top:8px;}
+.grid{position:absolute;left:120px;top:528px;width:840px;height:950px;display:grid;grid-template-columns:1.15fr .85fr;gap:22px;}
+.ladder{display:flex;flex-direction:column;gap:16px;}
+.row{flex:1;background:#FFFFFF;border-radius:20px;padding:16px 20px;border:1.5px solid #F0DCE2;box-shadow:0 8px 24px rgba(184,59,99,.07);display:flex;align-items:center;gap:16px;}
+.sw-tex{width:118px;height:118px;object-fit:contain;flex:none;}
+.sw-info{flex:1;}
+.sw-code{display:inline-flex;align-items:center;gap:8px;font-family:'SVN-Gilroy',sans-serif;font-weight:700;font-size:22px;color:#231F20;}
+.dot{width:18px;height:18px;border-radius:50%;display:inline-block;}
+.sw-name{font-size:20px;font-weight:600;color:#4B3E41;margin-top:4px;}
+.sw-note{font-size:16px;color:#836F74;margin-top:4px;}
+.best{display:inline-block;margin-left:8px;background:#B83B63;color:#FFF;font-size:13px;font-weight:700;padding:3px 9px;border-radius:999px;vertical-align:middle;}
+.side{border-radius:24px;overflow:hidden;position:relative;border:2px solid #FFFFFF;box-shadow:0 18px 42px rgba(35,31,32,.14);}
+.side img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;}
+.side-tag{position:absolute;left:16px;right:16px;bottom:16px;background:rgba(30,30,30,.86);color:#FFF;padding:14px 18px;border-radius:14px;font-size:18px;line-height:1.35;}
+.side-tag b{color:#F8A6B8;display:block;font-family:'SVN-Gilroy',sans-serif;letter-spacing:.06em;margin-bottom:2px;}
+html{overflow:hidden;background:#FAF5F6;}
+</style></head><body><div class="stage">
+  <div class="bar">
+    <img src="../assets/liphip__logo__white.svg" alt="LIPHIP" />
+    <span>BEST NUDY SERIES · 11 SHADES</span>
+  </div>
+  <div class="head">
+    <div class="h1">LONGLASTING <em>Lip Matte</em></div>
+    <div class="sub">#1 Coupang Matte Lip · 4 sắc Nudy bán chạy nhất</div>
+  </div>
+  <div class="grid">
+    <div class="ladder">
+      <div class="row">
+        <img class="sw-tex" src="../../lines/llmt/assets/llmt__texture__l00.webp" alt="L00" />
+        <div class="sw-info">
+          <div class="sw-code"><span class="dot" style="background:#D9A795"></span>L00 <span class="best">BEST</span></div>
+          <div class="sw-name">Origin Nudy</div>
+          <div class="sw-note">Be nude nền base MLBB</div>
+        </div>
+      </div>
+      <div class="row">
+        <img class="sw-tex" src="../../lines/llmt/assets/llmt__texture__l01.webp" alt="L01" />
+        <div class="sw-info">
+          <div class="sw-code"><span class="dot" style="background:#DF9C8A"></span>L01 <span class="best">BEST</span></div>
+          <div class="sw-name">(Pink) Nudy Kiss</div>
+          <div class="sw-note">Đào nude ấm trong trẻo</div>
+        </div>
+      </div>
+      <div class="row">
+        <img class="sw-tex" src="../../lines/llmt/assets/llmt__texture__l05.webp" alt="L05" />
+        <div class="sw-info">
+          <div class="sw-code"><span class="dot" style="background:#DF6F7E"></span>L05 <span class="best">HOT</span></div>
+          <div class="sw-name">Deep Kiss</div>
+          <div class="sw-note">Đỏ cherry sắc sảo tôn da</div>
+        </div>
+      </div>
+      <div class="row">
+        <img class="sw-tex" src="../../lines/llmt/assets/llmt__texture__l10.webp" alt="L10" />
+        <div class="sw-info">
+          <div class="sw-code"><span class="dot" style="background:#C29282"></span>L10</div>
+          <div class="sw-name">Cashmere Nudy</div>
+          <div class="sw-note">Hồng đất cashmere dịu mịn</div>
+        </div>
+      </div>
+    </div>
+    <div class="side">
+      <img src="../assets/liphip__sample__model_close.webp" alt="LIPHIP Model" />
+      <div class="side-tag"><b>SLIM-FIT MATTE</b>Bám lì không lem khẩu trang · 4.5g</div>
+    </div>
+  </div>
+</div></body></html>

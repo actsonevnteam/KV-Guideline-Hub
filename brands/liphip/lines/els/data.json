@@ -1,0 +1,765 @@
+{
+ "schema": "kv-v2",
+ "brand": "LIPHIP",
+ "kind": "line",
+ "id": "els",
+ "name": "LIPHIP Derma Long Active Eyelash Serum",
+ "product_type": "tinh chất dưỡng mi thuần chay (vegan eyelash serum, 10g)",
+ "catalog": "LIPHIP/els",
+ "use_when": "Thiết kế ảnh/video cho LIPHIP Derma Long Active Eyelash Serum (chứng nhận EVE VEGAN chính thức, đầu cọ kép 2 trong 1, dưỡng mi–mày–chân tóc dịu nhẹ không cay mắt).",
+ "aliases": [
+  "Derma Long Active Eyelash Serum",
+  "Eyelash Serum",
+  "Lash Serum",
+  "Vegan Eyelash Serum",
+  "dưỡng mi LIPHIP",
+  "serum dưỡng mi",
+  "더마 롱액티브 아이래쉬 세럼",
+  "속눈썹 영양제",
+  "아이래쉬 세럼",
+  "비건 속눈썹 세럼",
+  "ELS"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "01",
+   "name": "Clear Derma Serum",
+   "hex": "#D6EEF8",
+   "tone": "Universal",
+   "finish": "Water-Gel Tear-pH",
+   "vn_chart": "Gel dưỡng trong suốt không dầu, pH tương đương nước mắt không cay — dưỡng mi trên/dưới, chân mày & đường chân tóc M-Zone (10g).",
+   "hex_from": "ELS Detail KO & Clinical Concept Studio"
+  }
+ ],
+ "story": "Tinh chất dưỡng mi chuẩn Derma đạt chứng nhận thuần chay quốc tế EVE VEGAN (Pháp). Kết hợp 3 loại Peptide, Biotin, chiết xuất đậu đen và men bia (49 thành phần lành tính), đầu cọ kép thông minh (chải sợi + đầu bông tròn chấm gốc mi) dịu nhẹ hạn chế cay mắt, chăm dưỡng toàn diện cho mi trên/dưới, chân mày và đường chân tóc vùng chữ M.",
+ "mood_keywords": [
+  "Xanh lam y khoa Derma-Blue",
+  "Xanh Navy tin cậy #152E54",
+  "Chứng nhận EVE VEGAN Pháp",
+  "Con dấu lá y khoa tròn",
+  "pH nước mắt không cay",
+  "Đầu cọ kép Dual Brush"
+ ],
+ "signature": [
+  "Hệ màu y khoa sạch tuyệt đối KHÔNG MỘT CHÚT HỒNG: Xanh lam Derma #1D94C8 + Xanh Navy đậm #152E54 + Xanh băng y tế #EAF5FA + Trắng tinh khiết #FFFFFF",
+  "Huy hiệu chứng nhận chính thức EVE VEGAN (Pháp — dòng DUY NHẤT của LIPHIP sở hữu chứng nhận này) đi đôi với con dấu tròn viền mảnh có chiếc lá 'DERMA LONG ACTIVE · SAFE INGREDIENT'",
+  "Nhãn 'Point 1–4' dạng hộp chữ nhật xanh nhạt #D6EEF8 chứa chữ Editorial Serif nghiêng xanh lam + nhãn vùng dùng hình viên thuốc xanh Navy đậm #152E54 ('Lông mi · Lông mày · Chân tóc M-Zone')",
+  "Sơ đồ tối giản nét mảnh xanh lam mô tả ống serum '95% Chiết xuất men bia' & dải 5 thành phần khoa học (Peptide 3 loại, Biotin, Đậu đen, Nấm linh chi, Rau má) gắn pill #Xanh lam",
+  "Khối chân xanh Navy đậm #152E54 kèm danh sách kiểm tra dấu tích ☑ xanh băng (khuyên dùng cho mi nối, uốn mi, mắt nhạy cảm) + nút bầu dục viền mảnh 'Step 1 / Step 2'"
+ ],
+ "sources": [
+  {
+   "file": "LIPHIP_BRAND_KIT/LIPHIP Derma Long Active Eyelash Serum/",
+   "what": "Kho asset HQ chính thức (Concept Shot, Description, Nukki, SKU, Swatch)"
+  },
+  {
+   "file": "LIPHIP_BRAND_KIT/02_Brand_Introduction_&_Guideline/liphip_brand-intro-global-ko-261218-v8_01.pdf",
+   "what": "Thông số SKU, mã JAN, doanh số & vị thế phân phối toàn cầu"
+  },
+  {
+   "file": "LIPHIP_BRAND_KIT/05_Print_Collateral/liphip_print-showcard-260929_01.pdf",
+   "what": "Mã màu định danh dòng & 3 điểm nhấn Showcard chính thức"
+  },
+  {
+   "file": "OFFICIAL_WEB/liphip.co.kr · liphip.jp · liphip.vn",
+   "what": "Đối chiếu bảng màu & tên gọi chính thức đa quốc gia"
+  }
+ ],
+ "palette": [
+  {
+   "role": "màu nhấn",
+   "hex": "#1D94C8",
+   "from": "ELS Detail KO Derma Aqua Blue",
+   "use": "Xanh lam y khoa chủ đạo cho chữ DERMA LONG ACTIVE, sơ đồ men bia 95% & nhãn hoạt chất"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#152E54",
+   "from": "ELS Detail KO Deep Clinical Navy",
+   "use": "Xanh Navy đậm cho chữ EYELASH SERUM, khối checklist chân trang & viên thuốc vùng dùng"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#3A6F4D",
+   "from": "Official France EVE VEGAN Certification Green",
+   "use": "Xanh lá thuần chay chỉ dùng cho huy hiệu chứng nhận EVE VEGAN chính thức (độc quyền ELS)"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#70A1BB",
+   "from": "Showcard Official Line Color (p07)",
+   "use": "Xanh lam dịu chuẩn Showcard LIPHIP định danh dòng Eyelash Serum"
+  },
+  {
+   "role": "nền",
+   "hex": "#EAF5FA",
+   "from": "ELS Clinical Ice-Blue Top Band & Lab Stage",
+   "use": "Xanh băng y tế mát sạch cho dải đỉnh, khung sản phẩm và nền Story"
+  },
+  {
+   "role": "nền",
+   "hex": "#D6EEF8",
+   "from": "ELS Point 01–04 Highlight Box",
+   "use": "Xanh da trời nhạt cho hộp chữ nhật Serif 'Point 01' & viền thẻ"
+  },
+  {
+   "role": "nền",
+   "hex": "#FFFFFF",
+   "from": "ELS Sterile White Main Canvas",
+   "use": "Trắng y khoa tinh khiết tạo cảm giác an toàn dịu nhẹ không kích ứng"
+  },
+  {
+   "role": "bề mặt",
+   "hex": "#F4FAFD",
+   "from": "ELS Ingredient Spec Card",
+   "use": "Trắng ánh xanh dịu cho thẻ 49 thành phần lành tính"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#7ED2F6",
+   "from": "ELS Dark Navy Stage Sky Accent",
+   "use": "Xanh trời sáng dùng cho tiêu đề và dấu kiểm ☑ trên nền Navy đậm #152E54"
+  },
+  {
+   "role": "viền",
+   "hex": "#C5E4F2",
+   "from": "ELS Lab Card Hairline Border",
+   "use": "Viền xanh băng 1.5px gọn gàng kiểu bao bì dược mỹ phẩm"
+  },
+  {
+   "role": "chữ",
+   "hex": "#37567A",
+   "from": "ELS Clinical Body Slate Blue",
+   "use": "Xám xanh lam đọc rõ ràng cho danh sách thành phần Peptide & Biotin"
+  },
+  {
+   "role": "bề mặt",
+   "hex": "#C5E0DE",
+   "from": "ELS Mint-Ice Paper Box Packaging",
+   "use": "Sắc xanh ngọc nhạt của vỏ hộp giấy chính thức đi kèm ống trắng mờ"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Clinical Derma Ice Studio",
+   "angle": 180,
+   "stops": [
+    [
+     "#EAF5FA",
+     0
+    ],
+    [
+     "#FFFFFF",
+     100
+    ]
+   ],
+   "from": "ELS Product Stage & Detail KO"
+  },
+  {
+   "name": "Deep Navy Lab Footer",
+   "angle": 135,
+   "stops": [
+    [
+     "#152E54",
+     0
+    ],
+    [
+     "#1E3F72",
+     100
+    ]
+   ],
+   "from": "ELS Checklist & Target Area Panel"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Nhãn Point Nghiêng Trong Hộp Xanh Nhạt",
+   "font_original": "Adobe Caslon Pro Italic",
+   "font_kit": "SFU Baskerville Book Italic",
+   "font_kit_file": "fonts/SFUBaskervilleBookItalic.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 28,
+   "tracking": 10,
+   "leading": 1.0,
+   "case": "title",
+   "color": "#1D94C8",
+   "effects": "chữ nghiêng xanh lam đặt trong hộp chữ nhật #D6EEF8",
+   "sample": "Point 01 · Clinical Derma Care",
+   "from": "ELS Detail KO Section Headers"
+  },
+  {
+   "role": "Tiêu đề 2 Tầng Y Khoa (DERMA LONG ACTIVE / EYELASH SERUM)",
+   "font_original": "Paperlogy-7Bold / GmarketSansBold CAPS",
+   "font_kit": "SVN-Gilroy Bold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 54,
+   "tracking": -15,
+   "leading": 1.06,
+   "case": "upper",
+   "color": "#152E54",
+   "effects": "dòng 1 xanh lam #1D94C8, dòng 2 xanh Navy đậm #152E54",
+   "sample": "DERMA LONG ACTIVE EYELASH SERUM",
+   "from": "ELS Detail KO Hero"
+  },
+  {
+   "role": "Thông Số Khoa Học & Nhãn Viên Thuốc Navy",
+   "font_original": "Pretendard Bold CAPS",
+   "font_kit": "Be Vietnam Pro Bold",
+   "font_kit_file": "fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 20,
+   "tracking": 60,
+   "leading": 1.1,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "chữ trắng trong viên thuốc tròn 999px màu #152E54 hoặc #1D94C8",
+   "sample": "EVE VEGAN · DUAL BRUSH · LÔNG MI · CHÂN MÀY · M-ZONE",
+   "from": "ELS Detail KO Target Area Pills"
+  },
+  {
+   "role": "Bảng Kiểm ☑ & Tiêu đề Thành Phần",
+   "font_original": "Pretendard SemiBold",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": -10,
+   "leading": 1.4,
+   "case": "sentence",
+   "color": "#7ED2F6",
+   "effects": "gắn biểu tượng ô kiểm ☑ màu xanh trời trên nền Navy #152E54",
+   "sample": "☑ Chiết xuất men bia 95% · 3 loại Peptide · pH nước mắt không cay",
+   "from": "ELS Detail KO Navy Checklist"
+  },
+  {
+   "role": "Chữ Dấu Tròn Thảo Mộc (DERMA LONG ACTIVE)",
+   "font_original": "Montserrat Medium CAPS",
+   "font_kit": "Montserrat Medium",
+   "font_kit_file": "fonts/Montserrat-Medium.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 14,
+   "tracking": 180,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#152E54",
+   "effects": "chữ mảnh tracking rộng đặt trong con dấu tròn nét đứt xanh lam",
+   "sample": "DERMA LONG ACTIVE · SAFE INGREDIENT",
+   "from": "ELS Detail KO Circular Botanical Stamp"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "els_derma_clinical",
+   "text": "DERMA · Derma Long Active Eyelash Serum",
+   "desc": "Khóa chữ dược mỹ phẩm Hàn Quốc hiện đại: tag viền mảnh '[ DERMA ]' trên chữ serif thanh mảnh 'Derma Long Active' (xanh Navy × nghiêng xanh lam) và phụ đề 'EYELASH SERUM' tracking thoáng.",
+   "asset": "assets/els__lettering__title_dark.webp",
+   "svg": "assets/els__lettering__title_dark.svg",
+   "svg_source": "bcpp_spec_vector",
+   "svg_note": "SVG Clinical Derma-Blue & Navy + Circular Botanical Seal",
+   "variants": [
+    "assets/els__lettering__title_white.webp"
+   ],
+   "svg_variants": [
+    "assets/els__lettering__title_white.svg"
+   ],
+   "font_original": "Clean Clinical Sans + Circular Ingredient Stamp (ELS Detail HQ)",
+   "recipe": "Dùng SVN-Gilroy Bold 2 sắc #1D94C8 & #152E54 trên nền trắng/xanh băng; đặt con dấu lá tròn bên phải và tem vector EVE VEGAN góc trên.",
+   "ai_prompt": "Clean clinical Korean skincare typography for 'DERMA LONG ACTIVE EYELASH SERUM' in aqua derma blue (#1D94C8) and deep navy (#152E54), pale blue 'Point 01' italic serif tag, navy rounded pill 'EVE VEGAN · TEAR-pH CARE', and circular botanical leaf seal on the right, transparent background.",
+   "when": "Toàn bộ ấn phẩm Feed, Story, Detail và Banner cho Eyelash Serum",
+   "dont": [
+    "KHÔNG pha màu hồng/đỏ của các dòng son LIPHIP vào Eyelash Serum",
+    "KHÔNG bỏ quên tem EVE VEGAN chính thức"
+   ],
+   "ink_tone": "dark",
+   "light_stage_asset": "assets/els__lettering__title_dark.webp",
+   "dark_stage_asset": "assets/els__lettering__title_white.webp",
+   "source_font": "Didot Editorial Serif + Hairline Clinical Tag (ELS Detail HQ)"
+  }
+ ],
+ "elements": [
+  {
+   "id": "els_yeast_95_diagram",
+   "name": "Infographic Chiết Xuất Men Bia 95% (Clinical Tube)",
+   "type": "chart",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/els__element__yeast_95_diagram.webp",
+   "desc": "Sơ đồ ống tinh chất tối giản mô phỏng nồng độ 95% chiết xuất men bia kết hợp 49 thành phần lành tính chuẩn EVE VEGAN.",
+   "spec": "Đặt trên nền xanh băng #EAF5FA hoặc trắng y khoa.",
+   "when": "Slide khoa học thành phần, Card 1:1 TMĐT",
+   "placement": "Giữa Card 1:1 hoặc slide 2 Carousel",
+   "svg": "assets/els__element__yeast_95_diagram.svg"
+  },
+  {
+   "id": "els_derma_seal",
+   "name": "Con Dấu Tròn Chiếc Lá 'DERMA LONG ACTIVE'",
+   "type": "badge",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/els__element__derma_leaf_seal.webp",
+   "svg": "assets/els__element__derma_leaf_seal.svg",
+   "desc": "Con dấu y khoa tròn viền đôi nét đứt xanh lam có biểu tượng chiếc lá giữa — dấu ấn công thức 49 thành phần lành tính.",
+   "spec": "Đặt cạnh huy hiệu EVE VEGAN ở góc trên-phải hoặc cạnh ống serum.",
+   "when": "Nhấn mạnh độ an toàn, thuần chay & công thức không cay mắt",
+   "placement": "Góc trên-phải cạnh tem EVE VEGAN"
+  },
+  {
+   "id": "els_navy_pills",
+   "name": "Bộ 3 Pill Xanh Navy Vùng Sử Dụng",
+   "type": "pill",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/els__element__navy_area_pills.webp",
+   "svg": "assets/els__element__navy_area_pills.svg",
+   "desc": "3 nhãn viên thuốc bo tròn xanh Navy #152E54 & #1D94C8 chỉ rõ 3 vùng chăm sóc: Lông mi trên/dưới · Chân mày · Đường chân tóc (M-Zone).",
+   "spec": "Xếp hàng ngang ở chân Feed/Story hoặc trên đầu ảnh cận từng vùng.",
+   "when": "Minh họa công dụng đa năng 3 vùng (mi, mày, tóc mái)",
+   "placement": "Chân khung hoặc trên đầu ảnh vùng ứng dụng"
+  },
+  {
+   "id": "els_product_hero",
+   "name": "Nukki sản phẩm chính — Derma Long Active Eyelash Serum",
+   "type": "product",
+   "origin": "hq_psd",
+   "asset": "assets/els__product__hero.webp",
+   "desc": "Ảnh tách nền trong suốt (Nukki RGBA) của LIPHIP Derma Long Active Eyelash Serum.",
+   "spec": "Nền trong suốt hoàn toàn, canh trục thẳng, sẵn sàng đặt lên lớp L2.",
+   "when": "Ảnh chính sàn TMĐT, Feed 4:5, Story 9:16 và bảng so sánh dòng",
+   "placement": "Trung tâm hoặc lệch trục 1/3 ở lớp L2"
+  },
+  {
+   "id": "els__element__eve_vegan_badge",
+   "name": "Huy hiệu EVE VEGAN chính thức (Vector HQ)",
+   "type": "badge",
+   "origin": "hq_psd",
+   "asset": "assets/els__element__eve_vegan_badge.webp",
+   "desc": "Tài nguyên HQ gốc của dòng LIPHIP Derma Long Active Eyelash Serum.",
+   "spec": "Nền trong suốt chuẩn alpha WebP.",
+   "when": "Dùng kèm sản phẩm chính trên Feed, Story hoặc Detail Page",
+   "placement": "Lớp L1 (vệt texture) hoặc L2 (sản phẩm) hoặc L4 (badge)",
+   "svg": "assets/els__element__eve_vegan_badge.svg"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "els_feed_4x5",
+   "name": "Bố cục Feed 4:5 — Lab Xanh Lam, Tem EVE VEGAN & Khối Navy",
+   "format": "4x5",
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "baseline": 8,
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ],
+    "formula": "48 + 12×60 + 11×24 + 48 = 1080 px"
+   },
+   "ref": "templates/feed_4x5.webp",
+   "rules": [
+    "L0/L1: Trắng #FFFFFF, xanh băng #EAF5FA và khối xanh Navy #152E54 — tuyệt đối giữ bảng màu lạnh y khoa sạch sẽ.",
+    "L2: Ống serum trắng xanh + ảnh cận đầu cọ tròn (Ball Tip) & cọ chải (Screw Brush) trên lông mi thật.",
+    "L3/L4: Tem vector EVE VEGAN, con dấu tròn chiếc lá, pill hoạt chất #1D94C8 và bảng checklist ☑ trên nền Navy."
+   ],
+   "zones": [
+    {
+     "name": "Dải Đỉnh Xanh Băng & Tiêu Đề + 2 Con Dấu EVE VEGAN",
+     "layer": 3,
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.193,
+     "px": [
+      0,
+      0,
+      1080,
+      260
+     ],
+     "grid_cols": "full",
+     "content": "#EAF5FA + DERMA LONG ACTIVE + Leaf Seal + EVE VEGAN"
+    },
+    {
+     "name": "Ô Trái: Ống Serum Trắng + Hộp Xanh Ngọc",
+     "layer": 2,
+     "x": 0.052,
+     "y": 0.212,
+     "w": 0.459,
+     "h": 0.484,
+     "px": [
+      56,
+      286,
+      496,
+      654
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "els__product__hero.webp + badge DUAL BRUSH"
+    },
+    {
+     "name": "Ô Phải: Cận Đầu Cọ Kép & Giọt Gel + 49 Thành Phần",
+     "layer": 2,
+     "x": 0.533,
+     "y": 0.212,
+     "w": 0.415,
+     "h": 0.484,
+     "px": [
+      576,
+      286,
+      448,
+      654
+     ],
+     "grid_cols": "cột 7–12",
+     "content": "clean_macro_gel_brush + thẻ 5 hoạt chất"
+    },
+    {
+     "name": "Chân Trang Xanh Navy Đậm: Bảng Kiểm ☑ & Viên Thuốc Vùng Dùng",
+     "layer": 4,
+     "x": 0.0,
+     "y": 0.733,
+     "w": 1.0,
+     "h": 0.267,
+     "px": [
+      0,
+      990,
+      1080,
+      360
+     ],
+     "grid_cols": "full",
+     "content": "#152E54 · Checklist ☑ + Lông mi / Chân mày / M-Zone"
+    }
+   ]
+  },
+  {
+   "id": "els_story_9x16",
+   "name": "Bố cục Story 9:16 — Dual Brush & Checklist Xanh Navy",
+   "format": "9x16",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "baseline": 8,
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ],
+    "formula": "120 + 6×108 + 5×24 + 192 = 1080 px"
+   },
+   "ref": "templates/story_9x16.webp",
+   "rules": [
+    "Đầu trắng gắn logo + tem EVE VEGAN + ống serum & đầu cọ kép + khối chân xanh Navy kèm checklist ☑ & 3 pill vùng dùng.",
+    "Trên trắng/xanh băng dùng chữ Navy #152E54 & nhấn #1D94C8; trong khối Navy #152E54 dùng chữ trắng #FFFFFF và nhấn xanh sáng #7ED2F6."
+   ],
+   "zones": [
+    {
+     "name": "Logo Đen + Huy Hiệu EVE VEGAN & Lettering",
+     "layer": 3,
+     "x": 0.089,
+     "y": 0.148,
+     "w": 0.822,
+     "h": 0.198,
+     "px": [
+      96,
+      284,
+      888,
+      380
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "els__lettering__title_dark.webp"
+    },
+    {
+     "name": "Khung Đôi Sản Phẩm × Macro Cọ Kép Giọt Gel",
+     "layer": 2,
+     "x": 0.089,
+     "y": 0.356,
+     "w": 0.822,
+     "h": 0.318,
+     "px": [
+      96,
+      684,
+      888,
+      610
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "els__product__hero + clean_macro_gel_brush"
+    },
+    {
+     "name": "Khối Navy Đậm Checklist & 3 Vùng Dùng",
+     "layer": 4,
+     "x": 0.089,
+     "y": 0.688,
+     "w": 0.822,
+     "h": 0.135,
+     "px": [
+      96,
+      1320,
+      888,
+      260
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "Men bia 95% + navy_area_pills"
+    }
+   ]
+  },
+  {
+   "id": "els_ecom_1x1",
+   "name": "Bố cục 1:1 — Infographic Men Bia 95%, Macro Cọ Kép & EVE VEGAN",
+   "format": "1x1",
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "baseline": 8,
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ],
+    "formula": "48 + 12×60 + 11×24 + 48 = 1080 px"
+   },
+   "ref": "templates/card_1x1.webp",
+   "rules": [
+    "Mẫu vuông 1:1 chuyên biệt của riêng dòng LIPHIP Derma Long Active Eyelash Serum — trưng bày sản phẩm sạch kết hợp infographic & mã màu đặc trưng.",
+    "Bám lưới 12 cột 8 px (biên 48 px), sẵn sàng xuất ảnh sàn TMĐT, Carousel Instagram hoặc Catalog sản phẩm."
+   ],
+   "zones": [
+    {
+     "name": "Header Logo & Bộ Đôi Dấu Lá Derma + EVE VEGAN",
+     "layer": 4,
+     "x": 0.044,
+     "y": 0.035,
+     "w": 0.911,
+     "h": 0.089,
+     "px": [
+      48,
+      38,
+      984,
+      96
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "derma_leaf_seal + eve_vegan_badge"
+    },
+    {
+     "name": "2 Ảnh Studio Y Khoa Sạch (Ống Xanh × Macro Cọ)",
+     "layer": 2,
+     "x": 0.044,
+     "y": 0.141,
+     "w": 0.911,
+     "h": 0.417,
+     "px": [
+      48,
+      152,
+      984,
+      450
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "clean_blue_hero + clean_macro_gel_brush"
+    },
+    {
+     "name": "Infographic Chiết Xuất Men Bia 95%",
+     "layer": 3,
+     "x": 0.044,
+     "y": 0.578,
+     "w": 0.911,
+     "h": 0.281,
+     "px": [
+      48,
+      624,
+      984,
+      304
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "els__element__yeast_95_diagram.webp"
+    },
+    {
+     "name": "Thanh Navy 3 Vùng Dùng",
+     "layer": 4,
+     "x": 0.044,
+     "y": 0.878,
+     "w": 0.911,
+     "h": 0.085,
+     "px": [
+      48,
+      948,
+      984,
+      92
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "#152E54 · Lông mi · Chân mày · M-Zone"
+    }
+   ]
+  }
+ ],
+ "graphic_system": {
+  "dna": "Clinical Derma-Blue & Deep Navy Lab: sắc trắng tinh khiết phối xanh lam y tế #1D94C8 và khối xanh Navy đậm #152E54, tách biệt hoàn toàn với 9 dòng makeup còn lại. Neo nhận diện bằng tem EVE VEGAN Pháp, con dấu lá tròn, pill hoạt chất xanh và bảng checklist ☑.",
+  "density": {
+   "9x16": "Đầu trắng gắn logo + tem EVE VEGAN + ống serum & đầu cọ kép + khối chân xanh Navy kèm checklist ☑ & 3 pill vùng dùng.",
+   "4x5": "Dải băng xanh băng đỉnh + tiêu đề xanh/Navy + 2 con dấu (Leaf + EVE VEGAN) + ống serum trái / đầu cọ & hoạt chất phải + khối chân Navy.",
+   "1x1": "Nền trắng + ống serum nghiêng rõ 2 đầu cọ + tem EVE VEGAN góc trên phải.",
+   "16x9": "Bìa ngang phòng lab sáng sạch: ống serum + sơ đồ đầu cọ kép + con dấu EVE VEGAN."
+  },
+  "layer_rules": [
+   "L0/L1: Trắng #FFFFFF, xanh băng #EAF5FA và khối xanh Navy #152E54 — tuyệt đối giữ bảng màu lạnh y khoa sạch sẽ.",
+   "L2: Ống serum trắng xanh + ảnh cận đầu cọ tròn (Ball Tip) & cọ chải (Screw Brush) trên lông mi thật.",
+   "L3/L4: Tem vector EVE VEGAN, con dấu tròn chiếc lá, pill hoạt chất #1D94C8 và bảng checklist ☑ trên nền Navy."
+  ],
+  "surface_pairing": "Trên trắng/xanh băng dùng chữ Navy #152E54 & nhấn #1D94C8; trong khối Navy #152E54 dùng chữ trắng #FFFFFF và nhấn xanh sáng #7ED2F6.",
+  "recommended_combos": [
+   "Feed 4:5 Clinical: 2 con dấu (Leaf + EVE VEGAN) + ống serum & Dual Brush + khối Navy checklist ☑.",
+   "Ingredient Carousel: Sơ đồ 95% men bia + 5 hoạt chất Peptide/Biotin gắn pill #Xanh lam."
+  ],
+  "forbidden": [
+   "KHÔNG dùng bảng màu hồng Berry/Coral của son LIPHIP cho Eyelash Serum.",
+   "KHÔNG giữ dòng chữ 'lip tint' bị in nhầm trong bản Showcard cũ của HQ."
+  ]
+ },
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "els__product__hero.webp"
+   ],
+   "note": "Mẫu Feed 4:5 bám lưới 12 cột 8 px, sẵn sàng thay ảnh & mã màu"
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "els__product__hero.webp"
+   ],
+   "note": "Mẫu Story / Reels 9:16 bám hộp an toàn x 120–888, y 288–1248"
+  },
+  {
+   "id": "card_1x1",
+   "format": "1x1",
+   "html": "templates/card_1x1.html",
+   "uses": [
+    "els__product__hero.webp"
+   ],
+   "note": "Bố cục 1:1 — Infographic Men Bia 95%, Macro Cọ Kép & EVE VEGAN"
+  }
+ ],
+ "refs": [
+  {
+   "file": "refs/els__ref__clean_blue_hero.webp",
+   "shows": "HQ Concept Studio sạch (không chữ): Ống trắng mờ & cọ kép trên nền xanh băng ánh sáng sắc nét"
+  },
+  {
+   "file": "refs/els__ref__clean_macro_gel_brush.webp",
+   "shows": "HQ Concept Macro sạch: Cận cảnh đầu cọ tròn + chổi chải cùng giọt gel trong suốt trên nền trắng"
+  },
+  {
+   "file": "refs/els__ref__clean_blue_podium.webp",
+   "shows": "HQ Concept Studio sạch: Bộ hộp giấy xanh ngọc + ống tinh chất 10g trên bục trắng"
+  },
+  {
+   "file": "refs/els__ref__hq_derma_blue_seal.webp",
+   "shows": "HQ Detail KO: Bảng 49 thành phần lành tính trên nền xanh dương + con dấu tròn chiếc lá"
+  },
+  {
+   "file": "refs/els__ref__hq_yeast_95_diagram.webp",
+   "shows": "HQ Detail KO: Sơ đồ tối giản chiết xuất men bia 95% + hình chai nét mảnh"
+  },
+  {
+   "file": "refs/els__ref__hq_peptide_ingredients.webp",
+   "shows": "HQ Detail KO: Dải 5 hoạt chất (Peptide 3 loại, Biotin, Đậu đen, Linh chi, Rau má) + pill xanh lam"
+  },
+  {
+   "file": "refs/els__ref__hq_dual_brush_navy.webp",
+   "shows": "HQ Detail KO: Sơ đồ đầu cọ kép Ball Tip + Screw Brush & nhãn xanh Navy"
+  },
+  {
+   "file": "refs/els__ref__deck_hero.webp",
+   "shows": "EN Brand Intro p24 — Ống trắng + hộp xanh băng trên nền trời xanh sạch"
+  },
+  {
+   "file": "refs/els__ref__deck_vegan.webp",
+   "shows": "EN Brand Intro p25 — Cận đầu cọ kép Dual-Brush & chứng nhận EVE VEGAN"
+  },
+  {
+   "file": "refs/els__ref__showcard.webp",
+   "shows": "Showcard chính thức #70A1BB"
+  },
+  {
+   "file": "refs/els__ref__concept_sky.webp",
+   "shows": "Concept shot ống serum & hộp trên nền xanh trời"
+  },
+  {
+   "file": "refs/els__ref__sku_vegan.webp",
+   "shows": "Ảnh SKU chuẩn kèm huy hiệu EVE VEGAN góc trên phải"
+  },
+  {
+   "file": "refs/els__ref__detail_hero.webp",
+   "shows": "Hero detail page chăm sóc mi hằng ngày"
+  }
+ ],
+ "do": [
+  "Khóa tuyệt đối bảng màu Y khoa Xanh Lam Derma #1D94C8 × Xanh Navy #152E54 × Trắng #FFFFFF — tuyệt đối không pha hồng.",
+  "Hiển thị huy hiệu chứng nhận chính thức EVE VEGAN (Pháp) đi đôi con dấu lá thảo mộc Derma — điểm khác biệt độc quyền của dòng ELS.",
+  "Khoe rõ cận cảnh đầu cọ kép 2-in-1 (đầu bông tròn chấm gốc mi + đầu chổi xoắn chải tơi) bằng ảnh sạch `clean_macro_gel_brush`.",
+  "Ghi chuẩn dung tích 10g và 3 vùng dùng bằng viên thuốc Navy (Lông mi trên/dưới · Chân mày · Chân tóc M-Zone)."
+ ],
+ "dont": [
+  "KHÔNG dùng huy hiệu EVE VEGAN sang các dòng son/phấn khác chưa có chứng nhận thuần chay riêng này.",
+  "KHÔNG lặp lỗi copy-paste mô tả tiếng Anh dính chữ 'lip tint' trên bản Showcard PDF cũ.",
+  "KHÔNG pha nền hồng, tím hay họa tiết dễ thương Y2K làm giảm độ tin cậy dược mỹ phẩm."
+ ],
+ "imagery": {
+  "lighting": "Ánh sáng y khoa trong suốt, bóng đổ sạch tạo cảm giác vô trùng, tinh khiết và khoa học.",
+  "model": "Cận cảnh hàng mi cong khỏe tự nhiên hoặc chân mày tơi dày không dính bết.",
+  "props": "Giọt gel nước trong suốt không dầu, ống trắng mờ in logo dọc, hộp giấy xanh băng.",
+  "composition": "Dải băng xanh nhạt đỉnh → Tiêu đề 2 tầng + 2 con dấu → 2 ô sản phẩm + macro đầu cọ kép → Chân Navy bảng kiểm ☑.",
+  "color_grading": "Lạnh sạch (crisp clinical cool white-blue), không ám vàng."
+ },
+ "copy_voice": "Khoa học, minh bạch thành phần, dịu nhẹ an tâm chuẩn dược mỹ phẩm thuần chay. Hook chuẩn: 'Dưỡng mi khỏe dày chuẩn thuần chay EVE VEGAN Pháp — pH nước mắt không cay' · '95% Men bia + 3 Peptide · 1 cây dưỡng trọn Mi, Mày & Chân tóc M-Zone'.",
+ "resolved_decisions": [
+  {
+   "topic": "Độc quyền chứng nhận EVE VEGAN & sửa lỗi Showcard",
+   "decision": "Chỉ gắn huy hiệu EVE VEGAN cho ELS (10g); tuyệt đối bỏ đoạn mô tả bị lỗi dính 'lip tint' ở bản Showcard cũ.",
+   "source": "EN Brand Intro p25 & Detail KO 36105px"
+  }
+ ],
+ "open": [],
+ "shades_note": "1 công thức tinh chất gel trong suốt duy nhất (Clear Derma Serum · 10g) đạt chứng nhận thuần chay quốc tế **EVE VEGAN (Pháp)**, pH tương đương nước mắt không gây cay, dùng an toàn cho cả mi nối, uốn mi, chân mày & đường chân tóc chữ M.",
+ "hex_priority_rule": "Thứ tự màu ELS: (1) TUYỆT ĐỐI KHÔNG DÙNG MÀU HỒNG — khóa toàn bộ thế giới Y khoa Xanh Lam Derma #1D94C8 + Xanh Navy Đậm #152E54 + Xanh Băng #EAF5FA → (2) Xanh Lá EVE VEGAN #3A6F4D chỉ dùng cho huy hiệu thuần chay chính thức → (3) Nền trắng y tế #FFFFFF.",
+ "campaign_lettering_rule": "Tiêu đề 2 tầng sạch chuẩn phòng lab: tầng trên xanh lam Derma 'DERMA LONG ACTIVE', tầng dưới xanh Navy đậm 'EYELASH SERUM', đi kèm hộp chữ nhật xanh nhạt #D6EEF8 chứa chữ Serif nghiêng 'Point 01', con dấu lá thảo mộc và huy hiệu EVE VEGAN Pháp."
+}

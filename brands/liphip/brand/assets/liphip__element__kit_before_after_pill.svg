@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 80" fill="none">
+  <rect x="8" y="16" width="190" height="48" rx="24" fill="#F4EEF1" stroke="#B0A0AA" stroke-width="1.5"/>
+  <text x="103" y="47" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-weight="700" font-size="20" letter-spacing="1.4" fill="#5A4A50">BEFORE</text>
+  <circle cx="240" cy="40" r="22" fill="#B83B63"/>
+  <path d="M235,30 L248,40 L235,50 Z" fill="#FFFFFF"/>
+  <rect x="282" y="16" width="190" height="48" rx="24" fill="#231F20"/>
+  <text x="377" y="47" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-weight="700" font-size="20" letter-spacing="1.4" fill="#FFFFFF">AFTER</text>
+</svg>

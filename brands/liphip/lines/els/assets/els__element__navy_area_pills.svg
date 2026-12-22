@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 140" width="760" height="140">
+  <rect x="20" y="38" width="218" height="64" rx="32" fill="#152E54"/>
+  <text x="129" y="78" text-anchor="middle" font-family="'Be Vietnam Pro',sans-serif" font-weight="700" font-size="21" fill="#FFF">Lông mi trên/dưới</text>
+  <rect x="270" y="38" width="186" height="64" rx="32" fill="#1D94C8"/>
+  <text x="363" y="78" text-anchor="middle" font-family="'Be Vietnam Pro',sans-serif" font-weight="700" font-size="21" fill="#FFF">Chân mày</text>
+  <rect x="488" y="38" width="252" height="64" rx="32" fill="#152E54"/>
+  <text x="614" y="78" text-anchor="middle" font-family="'Be Vietnam Pro',sans-serif" font-weight="700" font-size="21" fill="#FFF">Chân tóc (M-Zone)</text>
+</svg>

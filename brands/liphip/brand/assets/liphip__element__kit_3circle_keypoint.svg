@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 220" fill="none">
+  <g transform="translate(20,16)">
+    <circle cx="94" cy="94" r="88" fill="#FFFFFF" stroke="#B83B63" stroke-width="2.5"/>
+    <clipPath id="c1"><circle cx="94" cy="94" r="86.5"/></clipPath>
+    <rect x="0" y="132" width="188" height="58" fill="#B83B63" clip-path="url(#c1)"/>
+    <text x="94" y="84" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-weight="700" font-size="22" fill="#231F20">BỀN MÀU</text>
+    <text x="94" y="110" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-weight="500" font-size="16" fill="#6D6E71">12 GIỜ</text>
+    <text x="94" y="158" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-weight="700" font-size="13.5" fill="#FFFFFF">LONG-LASTING</text>
+  </g>
+  <g transform="translate(236,16)">
+    <circle cx="94" cy="94" r="88" fill="#FFFFFF" stroke="#F16A79" stroke-width="2.5"/>
+    <clipPath id="c2"><circle cx="94" cy="94" r="86.5"/></clipPath>
+    <rect x="0" y="132" width="188" height="58" fill="#F16A79" clip-path="url(#c2)"/>
+    <text x="94" y="84" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-weight="700" font-size="22" fill="#231F20">CĂNG BÓNG</text>
+    <text x="94" y="110" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-weight="500" font-size="16" fill="#6D6E71">MÀNG NƯỚC</text>
+    <text x="94" y="158" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-weight="700" font-size="13.5" fill="#FFFFFF">MELTING GLOW</text>
+  </g>
+  <g transform="translate(452,16)">
+    <circle cx="94" cy="94" r="88" fill="#FFFFFF" stroke="#231F20" stroke-width="2.5"/>
+    <clipPath id="c3"><circle cx="94" cy="94" r="86.5"/></clipPath>
+    <rect x="0" y="132" width="188" height="58" fill="#231F20" clip-path="url(#c3)"/>
+    <text x="94" y="84" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-weight="700" font-size="22" fill="#231F20">CHUẨN SẮC</text>
+    <text x="94" y="110" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-weight="500" font-size="16" fill="#6D6E71">1 LẦN CHẠM</text>
+    <text x="94" y="158" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-weight="700" font-size="13.5" fill="#FFFFFF">HIGH PAYOFF</text>
+  </g>
+</svg>

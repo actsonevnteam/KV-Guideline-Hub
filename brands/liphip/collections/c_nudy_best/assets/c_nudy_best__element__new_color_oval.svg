@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 140" width="420" height="140">
+  <ellipse cx="210" cy="70" rx="186" ry="52" fill="#CB7A71"/>
+  <ellipse cx="210" cy="70" rx="174" ry="43" fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
+  <text x="210" y="82" text-anchor="middle" font-family="'SVN-Gilroy',sans-serif" font-weight="800" font-size="38" fill="#FFFFFF">New Color</text>
+</svg>

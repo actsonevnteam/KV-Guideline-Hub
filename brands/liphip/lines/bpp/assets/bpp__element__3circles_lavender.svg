@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" width="760" height="220">
+  <rect width="760" height="220" rx="18" fill="#D5BCE4"/>
+  <g fill="#EFE2F6" stroke="#7E4AA3" stroke-width="2">
+    <ellipse cx="145" cy="110" rx="108" ry="62"/><ellipse cx="380" cy="110" rx="108" ry="62"/><ellipse cx="615" cy="110" rx="108" ry="62"/>
+  </g>
+  <g font-family="'Be Vietnam Pro',sans-serif" font-weight="700" font-size="20" fill="#5A2B7E" text-anchor="middle">
+    <text x="145" y="106">Hiệu ứng</text><text x="145" y="132">giấy thấm dầu</text>
+    <text x="262" y="118" font-size="26">+</text>
+    <text x="380" y="106">Hiệu ứng</text><text x="380" y="132">làm mờ mịn</text>
+    <text x="498" y="118" font-size="26">+</text>
+    <text x="615" y="106">Hiệu ứng</text><text x="615" y="132">kiềm dầu</text>
+  </g>
+</svg>

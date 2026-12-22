@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 130" width="820" height="130">
+  <rect x="16" y="28" width="224" height="74" rx="37" fill="#B83B63"/>
+  <text x="128" y="72" text-anchor="middle" font-family="'SVN-Gilroy',sans-serif" font-weight="800" font-size="22" fill="#FFFFFF">MATTE TINT</text>
+  <text x="274" y="76" text-anchor="middle" font-family="'SVN-Gilroy',sans-serif" font-weight="800" font-size="34" fill="#231F20">+</text>
+  <rect x="308" y="28" width="224" height="74" rx="37" fill="#7B95DC"/>
+  <text x="420" y="72" text-anchor="middle" font-family="'SVN-Gilroy',sans-serif" font-weight="800" font-size="22" fill="#FFFFFF">PLUMPER</text>
+  <text x="566" y="76" text-anchor="middle" font-family="'SVN-Gilroy',sans-serif" font-weight="800" font-size="34" fill="#231F20">=</text>
+  <rect x="600" y="28" width="204" height="74" rx="37" fill="#EEF3FE" stroke="#7B95DC" stroke-width="2.5"/>
+  <text x="702" y="72" text-anchor="middle" font-family="'SFU Baskerville',serif" font-style="italic" font-size="24" fill="#4E68B2">✦ Glass Lips</text>
+</svg>

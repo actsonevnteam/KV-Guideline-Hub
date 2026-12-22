@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" width="760" height="280">
+  <rect width="760" height="280" rx="20" fill="#E83C4F"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="2.5">
+    <circle cx="195" cy="140" r="102"/><circle cx="380" cy="140" r="102"/><circle cx="565" cy="140" r="102"/>
+  </g>
+  <g font-family="'SVN-Gilroy',sans-serif" font-weight="700" font-size="24" letter-spacing="2" fill="#FFFFFF" text-anchor="middle">
+    <text x="195" y="148">MOISTURE</text>
+    <text x="288" y="148" font-size="28">+</text>
+    <text x="380" y="148">GLOSSY</text>
+    <text x="472" y="148" font-size="28">+</text>
+    <text x="565" y="148">SOFT</text>
+  </g>
+</svg>

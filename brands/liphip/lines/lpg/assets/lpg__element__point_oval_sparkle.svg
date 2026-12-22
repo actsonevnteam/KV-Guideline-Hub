@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" width="420" height="220">
+  <g fill="#8EA8E6">
+    <path d="M210 24 L214 36 L226 40 L214 44 L210 56 L206 44 L194 40 L206 36 Z"/>
+    <path d="M174 34 L176 41 L183 43 L176 45 L174 52 L172 45 L165 43 L172 41 Z" opacity="0.65"/>
+    <path d="M246 34 L248 41 L255 43 L248 45 L246 52 L244 45 L237 43 L244 41 Z" opacity="0.65"/>
+  </g>
+  <ellipse cx="210" cy="128" rx="146" ry="54" transform="rotate(-6 210 128)" fill="#EEF3FD" stroke="#A6BCF0" stroke-width="2"/>
+  <text x="210" y="142" text-anchor="middle" font-family="'SFU Baskerville',serif" font-style="italic" font-size="42" fill="#6F89D4">Point 01</text>
+</svg>

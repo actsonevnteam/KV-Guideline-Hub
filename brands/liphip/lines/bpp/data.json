@@ -1,0 +1,748 @@
+{
+ "schema": "kv-v2",
+ "brand": "LIPHIP",
+ "kind": "line",
+ "id": "bpp",
+ "name": "LIPHIP Blur Powder Pact",
+ "product_type": "phấn phủ nén kiềm dầu mịn mờ (blur powder pact, 10g)",
+ "catalog": "LIPHIP/bpp",
+ "use_when": "Thiết kế ảnh/video cho LIPHIP Blur Powder Pact (2 tông 02 Light & 03 Natural, hộp tròn tím lavender pastel 10g kiềm dầu làm mờ lỗ chân lông); khi làm nội dung bông phấn nhung đi kèm đọc thêm c_blur_puff.",
+ "aliases": [
+  "Blur Powder Pact",
+  "Powder Pact",
+  "Blur Pact",
+  "phấn phủ nén LIPHIP",
+  "phấn phủ tím LIPHIP",
+  "phấn kiềm dầu LIPHIP",
+  "블러 파우더 팩트",
+  "블러 팩트",
+  "오일 컨트롤 파우더",
+  "BPP",
+  "02 Light",
+  "03 Natural",
+  "라이트",
+  "내추럴"
+ ],
+ "applies_to_lines": [],
+ "shades": [
+  {
+   "code": "02",
+   "name": "Light",
+   "hex": "#F3E1CE",
+   "tone": "Cool",
+   "finish": "Micro-Blur Matte",
+   "vn_chart": "Tông ngà tươi sáng (phù hợp nền da #21) giúp nâng sáng nhẹ vùng chữ T không trắng bệch.",
+   "hex_from": "BPP Detail VI PSD & SKU 02 Light"
+  },
+  {
+   "code": "03",
+   "name": "Natural",
+   "hex": "#E3C5A8",
+   "tone": "Warm",
+   "finish": "Micro-Blur Matte",
+   "vn_chart": "Tông be tự nhiên (phù hợp nền da #23) tệp mịn màu da châu Á, kiềm dầu ráo mịn 12H.",
+   "hex_from": "BPP Detail VI PSD & SKU 03 Natural"
+  }
+ ],
+ "story": "Phấn phủ nén hạt siêu mịn 10g với hộp tròn màu tím oải hương pastel (Soft Lavender) kèm bông phấn nhung flocking êm ái. Mang lại hiệu ứng 3 trong 1: giấy thấm dầu tức thì, làm mờ mịn lỗ chân lông (Micro-Blur) và kiểm soát bã nhờn lâu trôi mà không gây khô mốc nền.",
+ "mood_keywords": [
+  "Tím Lavender mơ màng",
+  "Chữ nghiêng Italic Serif tím",
+  "3 vòng tròn liên kết dấu +",
+  "Bậc thang số nghiêng 1/2/3",
+  "Mảng kem đào #FBEBD9",
+  "Phấn nén kiềm dầu ráo mịn"
+ ],
+ "signature": [
+  "Thế giới Tím Oải Hương mờ ảo (Dreamy Lavender #A67AC0 → #D4B4E6 → #F5ECF8) điểm xuyết mảng Kem Đào Ấm #FBEBD9 cho phân đoạn Pore Cover & Oil Control Effect",
+  "Đầu trang phủ tím mờ ảo với nhãn vuông tím đậm 'NEW' + tiêu đề trắng bóng mềm 'Blur Powder Pact' + hộp phấn tròn màu tím mở nắp bay lơ lửng",
+  "Chữ Editorial Italic Serif tím ('Pore Cover & Oil Control Effect', 'Point 01–06') + chữ bóng mờ khổng lồ 'HOW TO' và chữ dọc 'Blur Powder Pact'",
+  "Bậc thang số thứ tự Editorial Italic cỡ lớn '1 / 2 / 3' kèm đường gạch xiên thanh mảnh đặt ziczac (trái → phải → trái) trên nền kem đào #FBEBD9",
+  "Cụm 3 vòng tròn tím liên kết bằng dấu '+' ('Hiệu ứng giấy thấm dầu + Hiệu ứng làm mờ mịn + Hiệu ứng kiềm dầu') + thẻ bong bóng lời thoại tím/trắng xếp so le",
+  "Thanh BEFORE | AFTER màu tím hai sắc (#9C78B3 | #7B4A9E) + 2 sắc phấn kèm hạt phấn tơi (02. Light / 03. Natural) + 3 chiết xuất thiên nhiên tròn (Lá thông · Chanh vàng · Yuzu)"
+ ],
+ "sources": [
+  {
+   "file": "LIPHIP_BRAND_KIT/LIPHIP Blur Powder Pact/",
+   "what": "Kho asset HQ chính thức (Concept Shot, Description, Nukki, SKU, Swatch)"
+  },
+  {
+   "file": "LIPHIP_BRAND_KIT/02_Brand_Introduction_&_Guideline/liphip_brand-intro-global-ko-261218-v8_01.pdf",
+   "what": "Thông số SKU, mã JAN, doanh số & vị thế phân phối toàn cầu"
+  },
+  {
+   "file": "LIPHIP_BRAND_KIT/05_Print_Collateral/liphip_print-showcard-260929_01.pdf",
+   "what": "Mã màu định danh dòng & 3 điểm nhấn Showcard chính thức"
+  },
+  {
+   "file": "OFFICIAL_WEB/liphip.co.kr · liphip.jp · liphip.vn",
+   "what": "Đối chiếu bảng màu & tên gọi chính thức đa quốc gia"
+  }
+ ],
+ "palette": [
+  {
+   "role": "nền",
+   "hex": "#A67AC0",
+   "from": "BPP Detail VI PSD Hero Top Mist",
+   "use": "Tím oải hương chủ đạo ở đỉnh Hero làm nổi bật chữ trắng mềm Blur Powder Pact"
+  },
+  {
+   "role": "nền",
+   "hex": "#D4B4E6",
+   "from": "BPP Detail VI PSD Mid Lavender Haze",
+   "use": "Tím phấn mờ ảo tạo chiều sâu mềm mại sau hộp phấn tròn"
+  },
+  {
+   "role": "nền",
+   "hex": "#F5ECF8",
+   "from": "BPP Detail VI PSD Soft Lilac Tint",
+   "use": "Trắng ánh tím oải hương siêu nhẹ ở đáy vùng Hero"
+  },
+  {
+   "role": "nền",
+   "hex": "#FBEBD9",
+   "from": "BPP Detail VI PSD Peach Cream Staircase BG",
+   "use": "Kem đào ấm đặc trưng cho phân đoạn cầu thang số 1 / 2 / 3 và tông phấn tệp da"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#6B368E",
+   "from": "BPP Deep Violet NEW Square & Staircase Numerals",
+   "use": "Tím nho đậm cho nhãn vuông NEW, số nghiêng 1/2/3 và tên sắc 02/03"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#A170B0",
+   "from": "Showcard Official Line Color (p09)",
+   "use": "Tím hoa tử đinh hương chuẩn Showcard LIPHIP định danh dòng Blur Pact"
+  },
+  {
+   "role": "màu nhấn",
+   "hex": "#9A6BB9",
+   "from": "BPP Staggered Speech Pill Alt",
+   "use": "Tím vừa cho thẻ bong bóng thoại so le chứa chữ trắng"
+  },
+  {
+   "role": "bề mặt",
+   "hex": "#D5BCE4",
+   "from": "BPP 3-Circles Lavender Panel",
+   "use": "Nền tím phấn chứa cụm 3 vòng tròn liên kết dấu '+'"
+  },
+  {
+   "role": "bề mặt",
+   "hex": "#EFE2F6",
+   "from": "BPP Inner Circle Fill",
+   "use": "Tím sữa cực nhẹ bên trong 3 vòng tròn hiệu ứng"
+  },
+  {
+   "role": "thẻ bo tròn (pill)",
+   "hex": "#9C78B3",
+   "from": "BPP BEFORE Purple Bar",
+   "use": "Tím sáng hơn cho vế BEFORE trong thanh so sánh 2 sắc tím"
+  },
+  {
+   "role": "chữ",
+   "hex": "#4E256D",
+   "from": "BPP Deep Plum Primary Ink",
+   "use": "Tím than đậm đảm bảo độ đọc rõ trên nền tím nhạt & kem đào"
+  },
+  {
+   "role": "chữ",
+   "hex": "#231F20",
+   "from": "BPP Staircase Feature Copy Ink",
+   "use": "Đen mềm sắc nét cho các dòng hashtag #Che phủ lỗ chân lông"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Dreamy Lavender Soft-Focus Mist",
+   "angle": 180,
+   "stops": [
+    [
+     "#A67AC0",
+     0
+    ],
+    [
+     "#D4B4E6",
+     48
+    ],
+    [
+     "#F5ECF8",
+     100
+    ]
+   ],
+   "from": "BPP Detail VI PSD Hero Stage"
+  },
+  {
+   "name": "Lavender-to-Peach Editorial Story",
+   "angle": 180,
+   "stops": [
+    [
+     "#A67AC0",
+     0
+    ],
+    [
+     "#E8D4EE",
+     58
+    ],
+    [
+     "#FBEBD9",
+     100
+    ]
+   ],
+   "from": "BPP Story 9:16 Vertical Flow"
+  }
+ ],
+ "typography": [
+  {
+   "role": "Tiêu đề Hero Bóng Mềm (Blur Powder Pact)",
+   "font_original": "Be Vietnam Pro Bold / GmarketSansBold",
+   "font_kit": "SVN-Gilroy Bold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 74,
+   "tracking": -20,
+   "leading": 1.05,
+   "case": "title",
+   "color": "#FFFFFF",
+   "effects": "chữ trắng có bóng tím mềm (0 8px 26px rgba(107,54,142,0.38))",
+   "sample": "Blur Powder Pact",
+   "from": "BPP Detail VI PSD Hero"
+  },
+  {
+   "role": "Chữ Editorial Serif Nghiêng & Cầu Thang Số 1/2/3",
+   "font_original": "ACaslonPro-SemiboldItalic / AGaramondPro",
+   "font_kit": "SFU Baskerville Book Medium Italic",
+   "font_kit_file": "fonts/SFUBaskervilleBookMediumItalic.TTF",
+   "vi_ok": true,
+   "size_px_at_1080": 48,
+   "tracking": 0,
+   "leading": 1.12,
+   "case": "title",
+   "color": "#A67AC0",
+   "effects": "nghiêng thanh mảnh + đường gạch xiên '/' thanh thoát cho 1 / 2 / 3",
+   "sample": "Pore Cover & Oil Control Effect · 1 / 2 / 3",
+   "from": "BPP Detail VI PSD (extracted ACaslonPro)"
+  },
+  {
+   "role": "Nhãn Vuông Tím Đậm (NEW · 10G)",
+   "font_original": "Montserrat Bold / SVN-Gilroy Bold CAPS",
+   "font_kit": "SVN-Gilroy Bold",
+   "font_kit_file": "fonts/DFVN SVN-Gilroy Bold.otf",
+   "vi_ok": true,
+   "size_px_at_1080": 18,
+   "tracking": 140,
+   "leading": 1.0,
+   "case": "upper",
+   "color": "#FFFFFF",
+   "effects": "hộp vuông góc nhẹ 4px màu tím đậm #6B368E",
+   "sample": "NEW · 10G",
+   "from": "BPP Detail VI PSD Top Badge"
+  },
+  {
+   "role": "Thẻ Lời Thoại So Le & 3 Vòng Tròn '+'",
+   "font_original": "Be Vietnam Pro SemiBold / Bold (exact HQ PSD font!)",
+   "font_kit": "Be Vietnam Pro SemiBold",
+   "font_kit_file": "fonts/BeVietnamPro-SemiBold.ttf; fonts/BeVietnamPro-Bold.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 22,
+   "tracking": -10,
+   "leading": 1.32,
+   "case": "sentence",
+   "color": "#5A2B7E",
+   "effects": "đặt trong thẻ bo tròn trắng/tím xen kẽ hoặc 3 vòng tròn liên kết",
+   "sample": "#Kiềm dầu hết bóng nhờn · Hiệu ứng giấy thấm dầu + làm mờ mịn",
+   "from": "BPP Detail VI PSD (native BeVietnamPro)"
+  },
+  {
+   "role": "Mô tả Sắc Phấn & Body Copy",
+   "font_original": "Be Vietnam Pro Regular / Light",
+   "font_kit": "Be Vietnam Pro Regular",
+   "font_kit_file": "fonts/BeVietnamPro-Regular.ttf; fonts/BeVietnamPro-Light.ttf",
+   "vi_ok": true,
+   "size_px_at_1080": 20,
+   "tracking": -5,
+   "leading": 1.44,
+   "case": "sentence",
+   "color": "#66546D",
+   "effects": "none",
+   "sample": "Phấn phủ nén hạt siêu mịn 10g kiềm dầu ráo mịn không mốc nền.",
+   "from": "BPP Detail VI PSD Body"
+  }
+ ],
+ "lettering": [
+  {
+   "id": "bpp_lavender_blur",
+   "text": "Blur Powder Pact",
+   "desc": "Chữ tiêu đề 'Blur Powder Pact' với hiệu ứng mờ tan vào sương tím ở chữ 'Pact' đúng tinh thần hạt phấn mịn lỗ chân lông trên Detail Page HQ, phối phụ đề nghiêng thanh mảnh 'Pore Cover & Oil Control'.",
+   "asset": "assets/bpp__lettering__title_dark.webp",
+   "svg": "assets/bpp__lettering__title_dark.svg",
+   "svg_source": "bcpp_spec_vector",
+   "svg_note": "SVG Lavender Soft-Shadow + Editorial Italic Serif + 3-Linked Circles từ PSD VI HQ",
+   "variants": [
+    "assets/bpp__lettering__title_white.webp"
+   ],
+   "svg_variants": [
+    "assets/bpp__lettering__title_white.svg"
+   ],
+   "font_original": "Be Vietnam Pro Bold + Adobe Caslon Pro Italic (BPP detail-vi PSD)",
+   "recipe": "Đặt nhãn vuông #6B368E 'NEW' đỉnh; chữ chính dùng SVN-Gilroy/Be Vietnam Pro Bold kèm bóng tím mờ; phụ đề dùng SFU Baskerville Book Italic tím.",
+   "ai_prompt": "Dreamy soft-focus K-beauty lavender cosmetics typography: deep violet square 'NEW' badge, bold 'Blur Powder Pact' with soft violet glow shadow, refined italic serif 'Pore Cover & Oil Control Effect' in lilac, and three linked lavender circles below, transparent background.",
+   "when": "Feed 4:5, Story 9:16, Banner mở bán phấn phủ & bộ đôi cùng Flocking Puff",
+   "dont": [
+    "KHÔNG đổi sang nền đen cứng hay màu đỏ/cam gắt làm mất chất phấn phủ sương tím mịn"
+   ],
+   "ink_tone": "color",
+   "light_stage_asset": "assets/bpp__lettering__title_dark.webp",
+   "dark_stage_asset": "assets/bpp__lettering__title_white.webp",
+   "source_font": "Soft-Focus Mist Dissolve Neo-Grotesque + Didot Italic (BPP Detail HQ)"
+  }
+ ],
+ "elements": [
+  {
+   "id": "bpp_before_after_purple",
+   "name": "Thanh So Sánh BEFORE | AFTER Hai Sắc Tím",
+   "type": "divider",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/bpp__element__before_after_purple.webp",
+   "desc": "Thanh chia đôi 2 sắc tím đặc trưng của Detail Page BPP: BEFORE (#9C78B3) | AFTER (#6B368E) nhấn rõ hiệu ứng mờ lỗ chân lông & ráo dầu.",
+   "spec": "Đặt sát ảnh cận da trước/sau khi dặm phấn phủ.",
+   "when": "Ảnh demo kiềm dầu, Card 1:1, Carousel",
+   "placement": "Mép dưới khối ảnh Before/After",
+   "svg": "assets/bpp__element__before_after_purple.svg"
+  },
+  {
+   "id": "bpp_3circles",
+   "name": "3 Vòng Tròn Tím Liên Kết Dấu '+'",
+   "type": "chart",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/bpp__element__3circles_lavender.webp",
+   "svg": "assets/bpp__element__3circles_lavender.svg",
+   "desc": "3 vòng tròn tím sương nối liền bằng dấu '+': Hiệu ứng giấy thấm dầu + Hiệu ứng làm mờ mịn + Hiệu ứng kiềm dầu — đặc trưng trên cả Detail Pact và Detail Puff.",
+   "spec": "Xếp dọc bên trái hộp phấn (Pact) hoặc xếp ngang 3 cột (Puff / Feed).",
+   "when": "Tóm tắt 3 cơ chế kiềm dầu – làm mờ lỗ chân lông",
+   "placement": "Cạnh hộp phấn mở hoặc giữa trang"
+  },
+  {
+   "id": "bpp_staircase",
+   "name": "Bậc Thang Số Nghiêng '1 / 2 / 3' Trên Nền Kem Đào",
+   "type": "card",
+   "origin": "bcpp_spec_vector",
+   "asset": "assets/bpp__element__staircase_123.webp",
+   "svg": "assets/bpp__element__staircase_123.svg",
+   "desc": "Bố cục 3 ưu điểm xếp bậc thang ziczac với số Serif nghiêng lớn + gạch xiên thanh mảnh trên nền kem đào #FBEBD9.",
+   "spec": "Đặt ở nửa dưới Feed 4:5 hoặc slide công dụng chính.",
+   "when": "Trình bày 3 điểm nổi bật của phấn phủ nén hoặc bông phấn nhung",
+   "placement": "Khối chân kem đào #FBEBD9"
+  },
+  {
+   "id": "bpp_product_hero",
+   "name": "Nukki sản phẩm chính — Blur Powder Pact",
+   "type": "product",
+   "origin": "hq_psd",
+   "asset": "assets/bpp__product__hero.webp",
+   "desc": "Ảnh tách nền trong suốt (Nukki RGBA) của LIPHIP Blur Powder Pact.",
+   "spec": "Nền trong suốt hoàn toàn, canh trục thẳng, sẵn sàng đặt lên lớp L2.",
+   "when": "Ảnh chính sàn TMĐT, Feed 4:5, Story 9:16 và bảng so sánh dòng",
+   "placement": "Trung tâm hoặc lệch trục 1/3 ở lớp L2"
+  },
+  {
+   "id": "bpp__product__open",
+   "name": "Nukki hộp mở kèm khay phấn mịn",
+   "type": "product",
+   "origin": "hq_psd",
+   "asset": "assets/bpp__product__open.webp",
+   "desc": "Tài nguyên HQ gốc của dòng LIPHIP Blur Powder Pact.",
+   "spec": "Nền trong suốt chuẩn alpha WebP.",
+   "when": "Dùng kèm sản phẩm chính trên Feed, Story hoặc Detail Page",
+   "placement": "Lớp L1 (vệt texture) hoặc L2 (sản phẩm) hoặc L4 (badge)"
+  }
+ ],
+ "layouts": [
+  {
+   "id": "bpp_feed_4x5",
+   "name": "Bố cục Feed 4:5 — Tím Lavender × Kem Đào & Bậc Thang 1/2/3",
+   "format": "4x5",
+   "grid": {
+    "id": "4x5",
+    "canvas": [
+     1080,
+     1350
+    ],
+    "baseline": 8,
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "safe_zone": [
+     48,
+     48,
+     1032,
+     1302
+    ],
+    "formula": "48 + 12×60 + 11×24 + 48 = 1080 px"
+   },
+   "ref": "templates/feed_4x5.webp",
+   "rules": [
+    "L0/L1: Gradient tím oải hương mờ #A67AC0→#F5ECF8 và mảng kem đào #FBEBD9 (tạo độ ấm da thật khi minh họa kiềm dầu).",
+    "L2: Hộp phấn tím mở/đóng + bông phấn nhung trắng có dải ruy-băng tím + hạt phấn tơi.",
+    "L3/L4: Chữ bóng mềm, Italic Serif tím, 3 vòng tròn dấu '+', bậc thang số 1/2/3 và chữ dọc mờ 'Blur Powder Pact'."
+   ],
+   "zones": [
+    {
+     "name": "Nửa Trên Sương Tím Lavender + Chữ Dọc Mờ",
+     "layer": 0,
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 0.637,
+     "px": [
+      0,
+      0,
+      1080,
+      860
+     ],
+     "grid_cols": "full",
+     "content": "Gradient #A67AC0 → #F5ECF8 + Blur Powder Pact"
+    },
+    {
+     "name": "Hộp Phấn Tròn Mở/Đóng + 2 Thẻ Thoại + 3 Vòng Tròn '+'",
+     "layer": 2,
+     "x": 0.052,
+     "y": 0.199,
+     "w": 0.896,
+     "h": 0.319,
+     "px": [
+      56,
+      268,
+      968,
+      430
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "bpp__product__open + closed + 3circles_lavender"
+    },
+    {
+     "name": "Nửa Dưới Kem Đào: Serif Nghiêng + 02/03 + Cầu Thang 1/2/3",
+     "layer": 3,
+     "x": 0.0,
+     "y": 0.637,
+     "w": 1.0,
+     "h": 0.363,
+     "px": [
+      0,
+      860,
+      1080,
+      490
+     ],
+     "grid_cols": "full",
+     "content": "#FBEBD9 · Pore Cover + staircase_123.webp"
+    }
+   ]
+  },
+  {
+   "id": "bpp_story_9x16",
+   "name": "Bố cục Story 9:16 — 3 Vòng Tròn Tím & 2 Sắc 02/03",
+   "format": "9x16",
+   "grid": {
+    "id": "9x16",
+    "canvas": [
+     1080,
+     1920
+    ],
+    "baseline": 8,
+    "columns": 6,
+    "col_width": 108,
+    "gutter": 24,
+    "margin": {
+     "top": 288,
+     "right": 192,
+     "bottom": 672,
+     "left": 120
+    },
+    "safe_zone": [
+     120,
+     288,
+     888,
+     1248
+    ],
+    "formula": "120 + 6×108 + 5×24 + 192 = 1080 px"
+   },
+   "ref": "templates/story_9x16.webp",
+   "rules": [
+    "Gradient tím lavender → kem đào + tiêu đề trắng bóng mềm + hộp phấn mở & 2 màu 02/03 + 3 vòng tròn liên kết + bậc thang 1/2/3.",
+    "Trên tím đậm #A67AC0 dùng chữ trắng đổ bóng tím mềm; trên tím sương/kem đào dùng chữ tím đậm #6B368E và đen #231F20."
+   ],
+   "zones": [
+    {
+     "name": "Header Trắng + Tiêu Đề Bóng Mềm & Serif Nghiêng",
+     "layer": 3,
+     "x": 0.089,
+     "y": 0.148,
+     "w": 0.822,
+     "h": 0.13,
+     "px": [
+      96,
+      284,
+      888,
+      250
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "NEW · Blur Powder Pact · Pore Cover & Oil Control"
+    },
+    {
+     "name": "Khung Đôi Hộp Mở × Chồng Phấn Phủ Tím Sạch",
+     "layer": 2,
+     "x": 0.089,
+     "y": 0.291,
+     "w": 0.822,
+     "h": 0.219,
+     "px": [
+      96,
+      558,
+      888,
+      420
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "bpp__product__open + clean_stack_puff"
+    },
+    {
+     "name": "3 Vòng Tròn Liên Kết '+' & Cầu Thang Kem Đào 1/2/3",
+     "layer": 3,
+     "x": 0.089,
+     "y": 0.522,
+     "w": 0.822,
+     "h": 0.301,
+     "px": [
+      96,
+      1002,
+      888,
+      578
+     ],
+     "grid_cols": "cột 1–6",
+     "content": "3circles_lavender + staircase_123"
+    }
+   ]
+  },
+  {
+   "id": "bpp_ecom_1x1",
+   "name": "Bố cục 1:1 — Hộp Phấn Tím Oải Hương, 3 Vòng Tròn '+' & BEFORE/AFTER",
+   "format": "1x1",
+   "grid": {
+    "id": "1x1",
+    "canvas": [
+     1080,
+     1080
+    ],
+    "baseline": 8,
+    "columns": 12,
+    "col_width": 60,
+    "gutter": 24,
+    "margin": {
+     "top": 48,
+     "right": 48,
+     "bottom": 48,
+     "left": 48
+    },
+    "safe_zone": [
+     136,
+     48,
+     944,
+     1032
+    ],
+    "formula": "48 + 12×60 + 11×24 + 48 = 1080 px"
+   },
+   "ref": "templates/card_1x1.webp",
+   "rules": [
+    "Mẫu vuông 1:1 chuyên biệt của riêng dòng LIPHIP Blur Powder Pact — trưng bày sản phẩm sạch kết hợp infographic & mã màu đặc trưng.",
+    "Bám lưới 12 cột 8 px (biên 48 px), sẵn sàng xuất ảnh sàn TMĐT, Carousel Instagram hoặc Catalog sản phẩm."
+   ],
+   "zones": [
+    {
+     "name": "Tiêu Đề Blur Powder Pact Trên Sương Tím",
+     "layer": 3,
+     "x": 0.044,
+     "y": 0.035,
+     "w": 0.911,
+     "h": 0.176,
+     "px": [
+      48,
+      38,
+      984,
+      190
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "02 LIGHT · 03 NATURAL · 10G"
+    },
+    {
+     "name": "2 Ảnh Studio Tím Oải Hương Sạch",
+     "layer": 2,
+     "x": 0.044,
+     "y": 0.23,
+     "w": 0.911,
+     "h": 0.361,
+     "px": [
+      48,
+      248,
+      984,
+      390
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "clean_floating_lavender + clean_stack_puff"
+    },
+    {
+     "name": "3 Vòng Tròn '+' & Thanh BEFORE | AFTER Hai Sắc Tím",
+     "layer": 3,
+     "x": 0.044,
+     "y": 0.611,
+     "w": 0.911,
+     "h": 0.354,
+     "px": [
+      48,
+      660,
+      984,
+      382
+     ],
+     "grid_cols": "cột 1–12",
+     "content": "3circles_lavender + before_after_purple"
+    }
+   ]
+  }
+ ],
+ "graphic_system": {
+  "dna": "Dreamy Lavender Soft-Focus Studio: bầu không khí tím oải hương mịn mờ (#A67AC0→#F5ECF8) phối tương phản dịu với mảng kem đào #FBEBD9, sử dụng chữ bóng mờ mềm, Italic Serif, 3 vòng tròn liên kết dấu '+' và bậc thang số nghiêng 1/2/3.",
+  "density": {
+   "9x16": "Gradient tím lavender → kem đào + tiêu đề trắng bóng mềm + hộp phấn mở & 2 màu 02/03 + 3 vòng tròn liên kết + bậc thang 1/2/3.",
+   "4x5": "Nửa trên tím lavender (NEW + Blur Powder Pact + hộp phấn mở + 2 bong bóng hashtag + 3 vòng tròn), nửa dưới kem đào (Italic Serif + 02/03 + bậc thang 1/2/3).",
+   "1x1": "Nền tím phấn nhẹ + hộp phấn mở nghiêng kèm bông phấn nhung ruy-băng tím LIPHIP + hạt phấn tơi.",
+   "16x9": "Bìa ngang tím sương: hộp phấn bay trái + 3 vòng tròn liên kết & tiêu đề phải."
+  },
+  "layer_rules": [
+   "L0/L1: Gradient tím oải hương mờ #A67AC0→#F5ECF8 và mảng kem đào #FBEBD9 (tạo độ ấm da thật khi minh họa kiềm dầu).",
+   "L2: Hộp phấn tím mở/đóng + bông phấn nhung trắng có dải ruy-băng tím + hạt phấn tơi.",
+   "L3/L4: Chữ bóng mềm, Italic Serif tím, 3 vòng tròn dấu '+', bậc thang số 1/2/3 và chữ dọc mờ 'Blur Powder Pact'."
+  ],
+  "surface_pairing": "Trên tím đậm #A67AC0 dùng chữ trắng đổ bóng tím mềm; trên tím sương/kem đào dùng chữ tím đậm #6B368E và đen #231F20.",
+  "recommended_combos": [
+   "Feed 4:5 Soft-Focus: Khối trên Lavender + 3 vòng tròn dấu '+' × Khối dưới Kem đào + bậc thang 1/2/3.",
+   "Before/After Proof: Ảnh da bóng dầu → ráo mịn + thanh tím 2 sắc BEFORE | AFTER."
+  ],
+  "forbidden": [
+   "KHÔNG dùng màu đen nặng hoặc đỏ gắt làm phá vỡ cảm giác mịn mờ (soft blur) của hộp phấn tím.",
+   "KHÔNG tách rời yếu tố hạt phấn siêu mịn và bông phấn Flocking Puff."
+  ]
+ },
+ "templates": [
+  {
+   "id": "feed_4x5",
+   "format": "4x5",
+   "html": "templates/feed_4x5.html",
+   "uses": [
+    "bpp__product__hero.webp"
+   ],
+   "note": "Mẫu Feed 4:5 bám lưới 12 cột 8 px, sẵn sàng thay ảnh & mã màu"
+  },
+  {
+   "id": "story_9x16",
+   "format": "9x16",
+   "html": "templates/story_9x16.html",
+   "uses": [
+    "bpp__product__hero.webp"
+   ],
+   "note": "Mẫu Story / Reels 9:16 bám hộp an toàn x 120–888, y 288–1248"
+  },
+  {
+   "id": "card_1x1",
+   "format": "1x1",
+   "html": "templates/card_1x1.html",
+   "uses": [
+    "bpp__product__hero.webp"
+   ],
+   "note": "Bố cục 1:1 — Hộp Phấn Tím Oải Hương, 3 Vòng Tròn '+' & BEFORE/AFTER"
+  }
+ ],
+ "refs": [
+  {
+   "file": "refs/bpp__ref__clean_floating_lavender.webp",
+   "shows": "HQ Concept Studio sạch (không chữ): Hộp phấn tròn tím oải hương bay nhẹ cùng hộp giấy"
+  },
+  {
+   "file": "refs/bpp__ref__clean_stack_puff.webp",
+   "shows": "HQ Concept Studio sạch: Chồng hộp phấn phủ tím mở nắp kèm bông phấn nhung flocking"
+  },
+  {
+   "file": "refs/bpp__ref__hq_hero_lavender.webp",
+   "shows": "HQ Detail VI PSD Hero: Nền tím Lavender mơ màng + nhãn NEW + hộp phấn tím lơ lửng"
+  },
+  {
+   "file": "refs/bpp__ref__hq_staircase_123.webp",
+   "shows": "HQ Detail VI PSD: Bậc thang số nghiêng 1/2/3 trên nền kem đào #FBEBD9"
+  },
+  {
+   "file": "refs/bpp__ref__hq_3circles_before_after.webp",
+   "shows": "HQ Detail VI PSD: 3 vòng tròn tím liên kết '+' & thanh BEFORE/AFTER tím hai sắc"
+  },
+  {
+   "file": "refs/bpp__ref__hq_shades_02_03.webp",
+   "shows": "HQ Detail VI PSD: 2 sắc phấn 02 Light & 03 Natural cùng hạt phấn tơi mịn"
+  },
+  {
+   "file": "refs/bpp__ref__deck_hero.webp",
+   "shows": "EN Brand Intro p31 — Hộp phấn tím lavender & hộp giấy trên nền mây tím"
+  },
+  {
+   "file": "refs/bpp__ref__deck_points.webp",
+   "shows": "EN Brand Intro p32 — Phấn tán mịn & hiệu ứng Pore Cover"
+  },
+  {
+   "file": "refs/bpp__ref__showcard.webp",
+   "shows": "Showcard chính thức #A170B0"
+  },
+  {
+   "file": "refs/bpp__ref__concept_lavender.webp",
+   "shows": "Concept shot hộp tròn tím pastel trên nền sáng mịn"
+  },
+  {
+   "file": "refs/bpp__ref__sku_02_light.webp",
+   "shows": "Ảnh SKU chuẩn 02 Light kèm hộp giấy"
+  },
+  {
+   "file": "refs/bpp__ref__detail_vi_hero.webp",
+   "shows": "Hero detail page bản Việt hóa chuẩn (Be Vietnam Pro + serif)"
+  }
+ ],
+ "do": [
+  "Phối trọn cặp 2 vùng màu đặc trưng: Sương tím oải hương mờ ảo (#A67AC0→#F5ECF8) kết hợp mảng Kem đào ấm (#FBEBD9) ở phần cầu thang số 1 / 2 / 3.",
+  "Dùng SFU Baskerville Book Italic (khớp chuẩn Adobe Caslon Pro Italic trong file PSD gốc của HQ) cho 'Pore Cover & Oil Control Effect' và bậc thang số nghiêng.",
+  "Luôn giữ nguyên cụm 3 vòng tròn tím nối bằng dấu '+' (Giấy thấm dầu + Làm mờ mịn + Kiềm dầu).",
+  "Khoe rõ nắp tròn tím in logo LIPHIP đen và bông phấn nhung trắng có dải ruy-băng tím."
+ ],
+ "dont": [
+  "KHÔNG lặp lại 3 vòng tròn tím 2 lần trên cùng một khung ảnh Story/Feed.",
+  "KHÔNG để chữ dọc bóng mờ 'Blur Powder Pact' đè vào nội dung thẻ hashtag phía trước.",
+  "KHÔNG dùng màu nền đỏ/đen gắt phá hỏng cảm giác phấn mờ mềm nhẹ (soft-focus blur)."
+ ],
+ "imagery": {
+  "lighting": "Ánh sáng khuếch tán cực mềm (soft-focus lavender diffusion) tạo độ mịn nhung như làn sương.",
+  "model": "Cận da ráo mịn mờ lỗ chân lông, không bóng dầu vùng chữ T.",
+  "props": "Hạt phấn mịn rơi nhẹ, bông phấn nhung trắng dải ruy-băng tím, chồng hộp tròn pastel.",
+  "composition": "Nửa trên Tím oải hương (Hero + hộp mở + thẻ lời thoại + 3 vòng tròn '+') × Nửa dưới Kem đào (Serif nghiêng + 2 sắc 02/03 + cầu thang 1/2/3).",
+  "color_grading": "Tím oải hương pastel trong trẻo kết hợp sắc kem phấn ấm mịn tự nhiên."
+ },
+ "copy_voice": "Mềm mịn, nhẹ tênh, cứu tinh cho da dầu vùng nhiệt đới Việt Nam. Hook chuẩn: 'Hiệu ứng giấy thấm dầu + làm mờ lỗ chân lông chỉ sau 1 lần dặm' · 'Mỏng nhẹ ráo mịn 12H — Không khô căng, không mốc nền'.",
+ "resolved_decisions": [
+  {
+   "topic": "Xác thực bộ font gốc từ HQ Detail PSD 541 MB",
+   "decision": "Trích xuất trực tiếp từ `liphip-blur-powder-pact_detail-vi_01.psd`: HQ dùng `ACaslonPro` (SemiboldItalic/Bold → SFU Baskerville Book) kết hợp `BeVietnamPro` (Light/Regular/Medium/SemiBold/Bold).",
+   "source": "liphip-blur-powder-pact_detail-vi_01.psd binary font audit"
+  }
+ ],
+ "open": [],
+ "shades_note": "2 tông phấn phủ nén hạt siêu mịn 10g trong hộp tròn tím oải hương pastel kèm bông phấn nhung flocking: 02 Light (tông da sáng #21) và 03 Natural (tông tự nhiên #23). Có PSD Việt hóa chính thức từ HQ.",
+ "hex_priority_rule": "Thứ tự màu BPP: (1) Sương Tím Oải Hương #A67AC0 → #D4B4E6 → #F5ECF8 (Hero & lợi ích mờ mịn) × (2) Kem Đào Ấm #FBEBD9 (phân đoạn Cầu thang số nghiêng 1/2/3 & độ tệp da) → (3) Tím Đậm #6B368E cho nhãn NEW & chữ nhấn.",
+ "campaign_lettering_rule": "Chữ trắng mềm đổ bóng tím 'Blur Powder Pact' dưới nhãn vuông tím đậm 'NEW', phối cùng chữ Editorial Italic Serif tím ('Pore Cover & Oil Control Effect', 'Point 01–06', cầu thang số lớn '1 / 2 / 3' — font gốc HQ PSD: Adobe Caslon Pro → VN Kit: SFU Baskerville Book Italic)."
+}

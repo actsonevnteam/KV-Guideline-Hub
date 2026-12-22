@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 296" width="920" height="296">
+  <defs>
+    <filter id="panSh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#4A3A30" flood-opacity="0.12"/></filter>
+  </defs>
+  <rect width="920" height="296" rx="20" fill="#FAF7F4" stroke="#E9E1DA" stroke-width="1.4"/>
+  <!-- 01 Basic Corrector -->
+  <g transform="translate(168,118)">
+    <g filter="url(#panSh)">
+      <circle r="70" fill="#2A2625"/>
+      <circle r="63" fill="#FAF7F4"/>
+      <path d="M0 0 L0 -60 A60 60 0 0 1 52 30 Z" fill="#E6C5AE"/>
+      <path d="M0 0 L52 30 A60 60 0 0 1 -52 30 Z" fill="#E7A384"/>
+      <path d="M0 0 L-52 30 A60 60 0 0 1 0 -60 Z" fill="#A3BE98"/>
+      <g stroke="#FAF7F4" stroke-width="2.6"><line x1="0" y1="0" x2="0" y2="-60"/><line x1="0" y1="0" x2="52" y2="30"/><line x1="0" y1="0" x2="-52" y2="30"/></g>
+    </g>
+    <text y="104" text-anchor="middle" font-family="'Be Vietnam Pro',sans-serif" font-weight="700" font-size="18.5" fill="#1F1B1A">01 Basic Corrector</text>
+    <text y="128" text-anchor="middle" font-family="'Be Vietnam Pro',sans-serif" font-size="13" fill="#6E6058">Light Beige · Light Green · Light Peach</text>
+    <text y="148" text-anchor="middle" font-family="'Montserrat',sans-serif" font-size="11" fill="#9A8A81">#E6C5AE · #A3BE98 · #E7A384</text>
+  </g>
+  <!-- 02 Beige Contour -->
+  <g transform="translate(460,118)">
+    <g filter="url(#panSh)">
+      <circle r="70" fill="#2A2625"/>
+      <circle r="63" fill="#FAF7F4"/>
+      <path d="M0 0 L0 -60 A60 60 0 0 1 52 30 Z" fill="#F0DAC7"/>
+      <path d="M0 0 L52 30 A60 60 0 0 1 -52 30 Z" fill="#9D745A"/>
+      <path d="M0 0 L-52 30 A60 60 0 0 1 0 -60 Z" fill="#D9B293"/>
+      <g stroke="#FAF7F4" stroke-width="2.6"><line x1="0" y1="0" x2="0" y2="-60"/><line x1="0" y1="0" x2="52" y2="30"/><line x1="0" y1="0" x2="-52" y2="30"/></g>
+    </g>
+    <text y="104" text-anchor="middle" font-family="'Be Vietnam Pro',sans-serif" font-weight="700" font-size="18.5" fill="#1F1B1A">02 Beige Contour</text>
+    <text y="128" text-anchor="middle" font-family="'Be Vietnam Pro',sans-serif" font-size="13" fill="#6E6058">Upright · Neutral · Deep Brown</text>
+    <text y="148" text-anchor="middle" font-family="'Montserrat',sans-serif" font-size="11" fill="#9A8A81">#F0DAC7 · #D9B293 · #9D745A</text>
+  </g>
+  <!-- 03 Multi Effect -->
+  <g transform="translate(752,118)">
+    <g filter="url(#panSh)">
+      <circle r="70" fill="#2A2625"/>
+      <circle r="63" fill="#FAF7F4"/>
+      <path d="M0 0 L0 -60 A60 60 0 0 1 52 30 Z" fill="#F4F1EE"/>
+      <path d="M0 0 L52 30 A60 60 0 0 1 -52 30 Z" fill="#EEAEBA"/>
+      <path d="M0 0 L-52 30 A60 60 0 0 1 0 -60 Z" fill="#C4ABD9"/>
+      <g stroke="#FAF7F4" stroke-width="2.6"><line x1="0" y1="0" x2="0" y2="-60"/><line x1="0" y1="0" x2="52" y2="30"/><line x1="0" y1="0" x2="-52" y2="30"/></g>
+    </g>
+    <text y="104" text-anchor="middle" font-family="'Be Vietnam Pro',sans-serif" font-weight="700" font-size="18.5" fill="#1F1B1A">03 Multi Effect</text>
+    <text y="128" text-anchor="middle" font-family="'Be Vietnam Pro',sans-serif" font-size="13" fill="#6E6058">Lavender · Pure White · Coral Pink</text>
+    <text y="148" text-anchor="middle" font-family="'Montserrat',sans-serif" font-size="11" fill="#9A8A81">#C4ABD9 · #F4F1EE · #EEAEBA</text>
+  </g>
+</svg>
