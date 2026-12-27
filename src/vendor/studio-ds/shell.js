@@ -27,13 +27,27 @@ export const DEFAULT_APPS = [
  */
 export const STUDIO_APPS_KEY = 'actsone_studio_apps';
 const PAGES_ORIGIN = 'https://actsonevnteam.github.io';
+const LEGACY_PAGES_HOST = 'marketingactsonevn-dot.github.io';
 // Hub advertises the actual build base. Sibling apps on Pages use the Hub project path.
 const hubPath = '/marketingactsonevn-dot.github.io/';
-export const STUDIO_REGISTRY_PATH = (typeof document !== 'undefined' &&
-  document.querySelector('link[rel="alternate"][title="Studio Suite Registry"]')?.getAttribute('href')) ||
-  ((typeof location !== 'undefined' && location.origin === PAGES_ORIGIN ? hubPath : '/') + 'studio-registry.json');
+const advertisedRegistry = typeof document !== 'undefined'
+  ? document.querySelector('link[rel="alternate"][title="Studio Suite Registry"]')?.getAttribute('href')
+  : '';
+export const STUDIO_REGISTRY_PATH = (advertisedRegistry &&
+  !(typeof location !== 'undefined' && location.origin === PAGES_ORIGIN && advertisedRegistry === '/studio-registry.json'))
+  ? advertisedRegistry
+  : ((typeof location !== 'undefined' && location.origin === PAGES_ORIGIN ? hubPath : '/') + 'studio-registry.json');
 let registryApps = null;
 let registryLoad = null;
+
+function isLegacyPagesUrl(url) {
+  if (typeof url !== 'string' || !url) return false;
+  try {
+    return new URL(url, typeof location !== 'undefined' ? location.href : PAGES_ORIGIN).hostname === LEGACY_PAGES_HOST;
+  } catch {
+    return false;
+  }
+}
 
 function cachedApps() {
   try {
@@ -118,13 +132,13 @@ export function getStudioApps(options = {}) {
   }
 
   return base.map((app) => {
+    const fallbackUrl = DEFAULT_APPS.find((entry) => entry.id === app.id)?.url || app.url;
     let url = app.url;
-    if (typeof location !== 'undefined' && location.origin === PAGES_ORIGIN) {
-      // Discard obsolete URLs cached before the organization transfer.
-      if (url.startsWith('https://marketingactsonevn-dot.github.io/') || (app.id === 'hub' && url === '/'))
-        url = DEFAULT_APPS.find((entry) => entry.id === app.id)?.url || url;
+    // Discard obsolete URLs cached before the organization transfer (from any origin or old root Hub path on Pages).
+    if (isLegacyPagesUrl(url) || (typeof location !== 'undefined' && location.origin === PAGES_ORIGIN && app.id === 'hub' && url === '/')) {
+      url = fallbackUrl;
     }
-    if (storedMap && typeof storedMap[app.id] === 'string' && storedMap[app.id]) url = storedMap[app.id];
+    if (storedMap && typeof storedMap[app.id] === 'string' && storedMap[app.id] && !isLegacyPagesUrl(storedMap[app.id])) url = storedMap[app.id];
     if (globalMap && typeof globalMap[app.id] === 'string' && globalMap[app.id]) url = globalMap[app.id];
     if (urlOverrides && typeof urlOverrides[app.id] === 'string' && urlOverrides[app.id]) url = urlOverrides[app.id];
     if (app.id === 'hub' && hubUrl) url = hubUrl;
